@@ -1,0 +1,436 @@
+{
+ "lab": "drive",
+ "labName": "The Driving yard",
+ "verdict": "NOT YET",
+ "judged": false,
+ "build": "5244d69ba917",
+ "seed": 1990,
+ "when": "2026-12-17 12:56 UTC",
+ "faults": [
+  {
+   "id": "F01",
+   "source": "machine",
+   "kind": "cab-under-ground",
+   "title": "The cab sinks into the ground",
+   "detail": "a wheel of the cab is 0.15 m under the drawn ground (the land)",
+   "where": "3 places; the worst around x 85, y 65 on the map (x east, y north, metres)",
+   "count": 247,
+   "scripts": [
+    "drive-owner-list",
+    "drive-edges"
+   ],
+   "firstStep": 636,
+   "label": "list line 11: 17 Dec: the mouse on the keyboard must turn the camera round the car too",
+   "worst": 0.8061349052370318,
+   "picture": "pictures/P05-cab-under-ground.jpg",
+   "replay": "replays/P05-cab-under-ground.json"
+  },
+  {
+   "id": "F02",
+   "source": "machine",
+   "kind": "camera-jump",
+   "title": "The camera jumps",
+   "detail": "the camera jumped 8.3 m in one step while Frank hardly moved",
+   "where": "2 places; the worst around x -33, y 81 on the map (x east, y north, metres)",
+   "count": 18,
+   "scripts": [
+    "drive-edges",
+    "drive-out-and-in",
+    "drive-pause-save-mash"
+   ],
+   "firstStep": 6655,
+   "label": "the yard's east edge (yard edge), head-on at full throttle",
+   "worst": null,
+   "picture": "pictures/P20-camera-jump.jpg",
+   "replay": "replays/P20-camera-jump.json"
+  },
+  {
+   "id": "F03",
+   "source": "machine",
+   "kind": "prompt-wrong-buttons",
+   "title": "The screen names the wrong buttons",
+   "detail": "on the pad, the screen says \"Driving yard: — Reset [F4] / pad RB\" (a keyboard key or an Xbox button, not the DualSense's)",
+   "where": "on the screen, in 6 different texts",
+   "count": 2025,
+   "scripts": [
+    "drive-owner-list",
+    "drive-basics-pad",
+    "drive-basics-keys",
+    "drive-camera",
+    "drive-out-and-in",
+    "drive-pause-save-mash",
+    "drive-edges"
+   ],
+   "firstStep": 34,
+   "label": "list line 9: 17 Dec: the right stick did not move the camera in the cab",
+   "worst": null,
+   "picture": "pictures/P02-prompt-wrong-buttons.jpg",
+   "replay": "replays/P02-prompt-wrong-buttons.json"
+  },
+  {
+   "id": "F04",
+   "source": "machine",
+   "kind": "words-overlap",
+   "title": "Words on screen lie over each other",
+   "detail": "words lie over other words: \"AGet out\" and \"Driving yardSix drills in the driving st\"",
+   "where": "on the screen; the words \"AGet out | Driving yardSix drills in the driving study's car on the yar\"",
+   "count": 20,
+   "scripts": [
+    "drive-pause-save-mash"
+   ],
+   "firstStep": 1095,
+   "label": "hold everything at once",
+   "worst": null,
+   "picture": "pictures/P16-words-overlap.jpg",
+   "replay": "replays/P16-words-overlap.json"
+  },
+  {
+   "id": "F05",
+   "source": "machine",
+   "kind": "cannot-get-out",
+   "title": "Frank cannot get out of the cab",
+   "detail": "on flat ground: on the pad (the prompt shows \"nothing\"), pressing Triangle, the DualSense's usual get-out button (it moved the cab instead: a Reset?); then Cross (it moved the cab instead: a Reset?); then Square (it moved the cab instead: a Reset?); then Circle (it moved the cab instead: a Reset?) did not get Frank out of the cab",
+   "where": "around x 70, y 67 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "drive-owner-list"
+   ],
+   "firstStep": 1285,
+   "label": "list line 13: getting out of the cab by the pad, as the prompt shows",
+   "worst": null,
+   "picture": "pictures/P06-cannot-get-out.jpg",
+   "replay": "replays/P06-cannot-get-out.json"
+  },
+  {
+   "id": "F06",
+   "source": "machine",
+   "kind": "cannot-get-in",
+   "title": "Frank cannot get back into the cab",
+   "detail": "on flat ground: on the pad, Frank could not get back into the cab (prompt: [A] Get in car two, by the driver's door)",
+   "where": "around x 21, y 42 on the map (x east, y north, metres)",
+   "count": 2,
+   "scripts": [
+    "drive-out-and-in"
+   ],
+   "firstStep": 295,
+   "label": "on flat ground: on foot beside the cab",
+   "worst": null,
+   "picture": "pictures/P10-cannot-get-in.jpg",
+   "replay": "replays/P10-cannot-get-in.json"
+  },
+  {
+   "id": "F07",
+   "source": "machine",
+   "kind": "cannot-get-in",
+   "title": "Frank cannot get back into the cab",
+   "detail": "on a slope: on the keyboard, Frank could not get back into the cab (prompt: [E] Get in car two, by the driver's door)",
+   "where": "around x 40, y 26 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "drive-owner-list"
+   ],
+   "firstStep": 2183,
+   "label": "on a slope: on foot beside the cab",
+   "worst": null,
+   "picture": "pictures/P07-cannot-get-in.jpg",
+   "replay": "replays/P07-cannot-get-in.json"
+  },
+  {
+   "id": "F08",
+   "source": "machine",
+   "kind": "cannot-get-in",
+   "title": "Frank cannot get back into the cab",
+   "detail": "on a slope of 7 in 100 (flags 3): on the keyboard, Frank could not get back into the cab (prompt: [E] Get in car two, by the driver's door)",
+   "where": "around x 20, y 42 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "drive-out-and-in"
+   ],
+   "firstStep": 978,
+   "label": "on a slope of 7 in 100 (flags 3): on foot beside the cab",
+   "worst": null,
+   "picture": "pictures/P12-cannot-get-in.jpg",
+   "replay": "replays/P12-cannot-get-in.json"
+  },
+  {
+   "id": "F09",
+   "source": "machine",
+   "kind": "cannot-get-in",
+   "title": "Frank cannot get back into the cab",
+   "detail": "against the wall of the snooker hall: on the keyboard, Frank could not get back into the cab (prompt: [E] Get in car two, by the driver's door)",
+   "where": "around x 21, y 28 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "drive-out-and-in"
+   ],
+   "firstStep": 1607,
+   "label": "against the wall of the snooker hall: on foot beside the cab",
+   "worst": null,
+   "picture": "pictures/P14-cannot-get-in.jpg",
+   "replay": "replays/P14-cannot-get-in.json"
+  },
+  {
+   "id": "F10",
+   "source": "machine",
+   "kind": "reset-wrong",
+   "title": "Reset does not put him back at the start",
+   "detail": "Reset (Triangle) left the cab 45.4 m from the yard's start",
+   "where": "around x 15, y 87 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "drive-basics-pad"
+   ],
+   "firstStep": 1009,
+   "label": "pad: reset",
+   "worst": null,
+   "picture": "pictures/P08-reset-wrong.jpg",
+   "replay": "replays/P08-reset-wrong.json"
+  }
+ ],
+ "looks": [
+  {
+   "listLine": 15,
+   "question": "Is anything dark or slab-like hanging under the rear bumper, down to the ground? Describe what is under the rear bumper.",
+   "picture": "keyframes/drive-owner-list-000.jpg"
+  },
+  {
+   "listLine": 16,
+   "question": "Look through the side windows at the seats. Is anything on or by the back seat a plain grey box or a placeholder rather than a real seat, cushion or object?",
+   "picture": "keyframes/drive-owner-list-001.jpg"
+  },
+  {
+   "listLine": 17,
+   "question": "Look at the whole cab from the side. Is anything broken, floating, sunk, missing, or obviously a placeholder?",
+   "picture": "keyframes/drive-owner-list-002.jpg"
+  }
+ ],
+ "camera": [
+  {
+   "where": "in the cab at rest (list line 9)",
+   "device": "pad",
+   "turnedDeg": 282,
+   "expectedDeg": 298
+  },
+  {
+   "where": "in the cab while driving (list line 10)",
+   "device": "pad",
+   "turnedDeg": 548,
+   "expectedDeg": 596
+  },
+  {
+   "where": "in the cab while driving (list line 11)",
+   "device": "mouse",
+   "turnedDeg": 37,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "in the cab at rest",
+   "device": "pad",
+   "turnedDeg": 272,
+   "expectedDeg": 298
+  },
+  {
+   "where": "in the cab while driving",
+   "device": "pad",
+   "turnedDeg": 417,
+   "expectedDeg": 450
+  },
+  {
+   "where": "in the cab, right stick up then down",
+   "device": "pad",
+   "heights": [
+    1.81,
+    0.59,
+    3.52
+   ]
+  },
+  {
+   "where": "in the cab at rest",
+   "device": "mouse",
+   "turnedDeg": 48,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "in the cab while driving",
+   "device": "mouse",
+   "turnedDeg": 49,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "on flat ground, on foot beside the cab",
+   "device": "pad",
+   "turnedDeg": 211,
+   "expectedDeg": 223
+  }
+ ],
+ "perf": [
+  {
+   "script": "drive-owner-list",
+   "stepMed": 0.2,
+   "stepMax": 4.2,
+   "stepSpikes": 0,
+   "drawMed": 5.8,
+   "drawP99": 13862.9,
+   "drawMax": 13862.9
+  },
+  {
+   "script": "drive-basics-pad",
+   "stepMed": 0.2,
+   "stepMax": 7.2,
+   "stepSpikes": 0,
+   "drawMed": 5.6,
+   "drawP99": 12830.4,
+   "drawMax": 12830.4
+  },
+  {
+   "script": "drive-basics-keys",
+   "stepMed": 0.2,
+   "stepMax": 4.3,
+   "stepSpikes": 0,
+   "drawMed": 5.2,
+   "drawP99": 18191.8,
+   "drawMax": 18191.8
+  },
+  {
+   "script": "drive-camera",
+   "stepMed": 0.2,
+   "stepMax": 3.8,
+   "stepSpikes": 0,
+   "drawMed": 8.4,
+   "drawP99": 18472.2,
+   "drawMax": 18472.2
+  },
+  {
+   "script": "drive-out-and-in",
+   "stepMed": 0.3,
+   "stepMax": 4.2,
+   "stepSpikes": 0,
+   "drawMed": 5.1,
+   "drawP99": 17142,
+   "drawMax": 17142
+  },
+  {
+   "script": "drive-pause-save-mash",
+   "stepMed": 0.1,
+   "stepMax": 4.2,
+   "stepSpikes": 0,
+   "drawMed": 6.2,
+   "drawP99": 15241.9,
+   "drawMax": 15241.9
+  },
+  {
+   "script": "drive-edges",
+   "stepMed": 0,
+   "stepMax": 8,
+   "stepSpikes": 0,
+   "drawMed": 4.5,
+   "drawP99": 912,
+   "drawMax": 14783.6
+  }
+ ],
+ "model": {
+  "on": false,
+  "stub": false,
+  "budget": 10,
+  "usd": 0,
+  "calls": 0,
+  "errors": [],
+  "stopped": null,
+  "byModel": {},
+  "tokens": {
+   "in": 0,
+   "out": 0
+  }
+ },
+ "estimate": {
+  "frames": 873,
+  "screenUsd": 10.72,
+  "confirmUsd": 1.18,
+  "verdictUsd": 0.04,
+  "freeUsdPerMinute": 0.71,
+  "totalWith3MinFreePlay": 14.07
+ },
+ "scripts": [
+  {
+   "name": "drive-owner-list",
+   "device": "pad",
+   "steps": 2199,
+   "trips": 397,
+   "notes": [
+    "could not get out for an on-foot camera check",
+    "list line 18: no such view \"scene-light\""
+   ]
+  },
+  {
+   "name": "drive-basics-pad",
+   "device": "pad",
+   "steps": 1010,
+   "trips": 87,
+   "notes": []
+  },
+  {
+   "name": "drive-basics-keys",
+   "device": "keyboard",
+   "steps": 846,
+   "trips": 54,
+   "notes": []
+  },
+  {
+   "name": "drive-camera",
+   "device": "pad",
+   "steps": 707,
+   "trips": 58,
+   "notes": []
+  },
+  {
+   "name": "drive-out-and-in",
+   "device": "pad",
+   "steps": 1608,
+   "trips": 150,
+   "notes": []
+  },
+  {
+   "name": "drive-pause-save-mash",
+   "device": "pad",
+   "steps": 1488,
+   "trips": 209,
+   "notes": []
+  },
+  {
+   "name": "drive-edges",
+   "device": "pad",
+   "steps": 44338,
+   "trips": 3191,
+   "notes": [
+    "could not reach the run-up to the yard's north edge (best 58 m away from a way point)",
+    "could not reach the run-up to the yard's west edge (best 16 m away from a way point)",
+    "could not reach the run-up to the yard's east edge (best 88 m away from a way point)",
+    "could not reach the run-up to the yard's east edge (best 95 m away from a way point)",
+    "could not reach the run-up to a slope of 7 in 100 (flags 3) (best 85 m away from a way point)",
+    "could not reach the run-up to a slope of 7 in 100 (flags 3) (best 92 m away from a way point)",
+    "could not reach the run-up to a slope of 6 in 100 (flags 8) (best 76 m away from a way point)",
+    "could not reach the run-up to a slope of 6 in 100 (flags 8) (best 115 m away from a way point)",
+    "could not reach the run-up to a slope of 3 in 100 (the land) (best 95 m away from a way point)",
+    "could not reach the run-up to a slope of 3 in 100 (the land) (best 102 m away from a way point)",
+    "could not reach the run-up to ground 0.45 m above the yard (setts 68) (best 102 m away from a way point)",
+    "could not reach the run-up to ground 0.45 m above the yard (setts 68) (best 109 m away from a way point)",
+    "could not reach the run-up to ground 0.42 m above the yard (the land) (best 97 m away from a way point)",
+    "could not reach the run-up to ground 0.42 m above the yard (the land) (best 105 m away from a way point)",
+    "could not reach the run-up to the kerb of The Quay (best 86 m away from a way point)",
+    "could not reach the run-up to the kerb of The Quay (best 92 m away from a way point)",
+    "no clear straight run-up to the kerb of Quay Street from any side",
+    "could not reach the run-up to the kerb of Quay Street (best 152 m away from a way point)",
+    "could not reach the run-up to the wall of the snooker hall (best 59 m away from a way point)",
+    "could not reach the run-up to the wall of the snooker hall (best 59 m away from a way point)",
+    "could not reach the run-up to the wall of the landing shelter (best 73 m away from a way point)",
+    "could not reach the run-up to the wall of the landing shelter (best 73 m away from a way point)",
+    "could not reach the run-up to the sea quay (west) (best 80 m away from a way point)",
+    "could not reach the run-up to the sea quay (west) (best 80 m away from a way point)",
+    "could not reach the run-up to a lamp post (lamp_quay_road_1) (best 81 m away from a way point)",
+    "could not reach the run-up to a lamp post (lamp_quay_road_1) (best 81 m away from a way point)",
+    "could not reach the run-up to a lamp post (lamp_quay_road_2) (best 82 m away from a way point)",
+    "could not reach the run-up to a lamp post (lamp_quay_road_2) (best 82 m away from a way point)"
+   ]
+  }
+ ]
+}

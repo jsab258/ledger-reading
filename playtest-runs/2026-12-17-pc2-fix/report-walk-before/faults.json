@@ -1,0 +1,597 @@
+{
+ "lab": "walk",
+ "labName": "The walking lab (Walking and camera)",
+ "verdict": "NOT YET",
+ "judged": false,
+ "build": "a8eaf200814a",
+ "seed": 1990,
+ "when": "2026-12-17 10:59 UTC",
+ "faults": [
+  {
+   "id": "F01",
+   "source": "machine",
+   "kind": "frank-in-solid",
+   "title": "Frank stands inside a wall or building",
+   "detail": "Frank stands inside a lamp post",
+   "where": "around x 75, y 5 on the map (x east, y north, metres)",
+   "count": 12,
+   "scripts": [
+    "walk-drill-turns"
+   ],
+   "firstStep": 37,
+   "label": "getting to the walking lab",
+   "worst": null,
+   "picture": "pictures/P19-frank-in-solid.jpg",
+   "replay": "replays/P19-frank-in-solid.json"
+  },
+  {
+   "id": "F02",
+   "source": "machine",
+   "kind": "frank-under-ground",
+   "title": "Frank's feet sink into the ground",
+   "detail": "Frank's feet are 0.52 m under the drawn ground (yard ground)",
+   "where": "2 places; the worst around x 76, y 21 on the map (x east, y north, metres)",
+   "count": 8,
+   "scripts": [
+    "walk-drill-recentre"
+   ],
+   "firstStep": 4557,
+   "label": "Camera re-centre: the door d_qs_6_yardgate (door)",
+   "worst": 0.5199999809265137,
+   "picture": null,
+   "replay": null
+  },
+  {
+   "id": "F03",
+   "source": "machine",
+   "kind": "camera-jump",
+   "title": "The camera jumps",
+   "detail": "the camera jumped 7.3 m in one step while Frank hardly moved",
+   "where": "around x 86, y 5 on the map (x east, y north, metres)",
+   "count": 3,
+   "scripts": [
+    "walk-drill-recentre"
+   ],
+   "firstStep": 77,
+   "label": "Camera re-centre: done properly",
+   "worst": null,
+   "picture": null,
+   "replay": null
+  },
+  {
+   "id": "F04",
+   "source": "machine",
+   "kind": "prompt-wrong-buttons",
+   "title": "The screen names the wrong buttons",
+   "detail": "on the pad, the screen says \"Tight rooms At the door: wait for the prompt, then press E to go in — Reset [R] / pad Y\" (a keyboard key or an Xbox button, not the DualSense's)",
+   "where": "on the screen, in 32 different texts",
+   "count": 1375,
+   "scripts": [
+    "walk-drill-rooms",
+    "walk-owner-list",
+    "walk-drill-pace",
+    "walk-drill-doors",
+    "walk-drill-turns",
+    "walk-drill-recentre"
+   ],
+   "firstStep": 52,
+   "label": "Tight rooms: done properly",
+   "worst": null,
+   "picture": "pictures/P27-prompt-wrong-buttons.jpg",
+   "replay": "replays/P27-prompt-wrong-buttons.json"
+  },
+  {
+   "id": "F05",
+   "source": "machine",
+   "kind": "black-frame",
+   "title": "The picture goes black",
+   "detail": "the picture stayed 99% black for three drawn frames",
+   "where": "on the screen",
+   "count": 6,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 3725,
+   "label": "Tight rooms: the wall of 4 Quay Street (wall)",
+   "worst": null,
+   "picture": "pictures/P36-black-frame.jpg",
+   "replay": "replays/P36-black-frame.json"
+  },
+  {
+   "id": "F06",
+   "source": "machine",
+   "kind": "black-frame",
+   "title": "The picture goes black",
+   "detail": "the picture stayed 99% black for three drawn frames",
+   "where": "on the screen",
+   "count": 3,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 6915,
+   "label": "Tight rooms: the kerb of Quay Street (kerb)",
+   "worst": null,
+   "picture": "pictures/P43-black-frame.jpg",
+   "replay": "replays/P43-black-frame.json"
+  },
+  {
+   "id": "F07",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 97% near black, mean brightness 1 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-owner-list"
+   ],
+   "firstStep": 63,
+   "label": "list line 7: the right stick turns the camera all the way round on foot",
+   "worst": null,
+   "picture": "pictures/P03-too-dark.jpg",
+   "replay": "replays/P03-too-dark.json"
+  },
+  {
+   "id": "F08",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 86% near black, mean brightness 6 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-pace"
+   ],
+   "firstStep": 63,
+   "label": "Pace: done properly",
+   "worst": null,
+   "picture": "pictures/P04-too-dark.jpg",
+   "replay": "replays/P04-too-dark.json"
+  },
+  {
+   "id": "F09",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 98% near black, mean brightness 1 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-pace"
+   ],
+   "firstStep": 1173,
+   "label": "Pace: done badly (backwards, spinning, reset mid-way)",
+   "worst": null,
+   "picture": "pictures/P14-too-dark.jpg",
+   "replay": "replays/P14-too-dark.json"
+  },
+  {
+   "id": "F10",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 90% near black, mean brightness 5 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-pace"
+   ],
+   "firstStep": 3357,
+   "label": "Pace: the door d_quay_3 (door)",
+   "worst": null,
+   "picture": "pictures/P17-too-dark.jpg",
+   "replay": "replays/P17-too-dark.json"
+  },
+  {
+   "id": "F11",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 81% near black, mean brightness 8 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-turns"
+   ],
+   "firstStep": 39,
+   "label": "getting to the walking lab",
+   "worst": null,
+   "picture": "pictures/P22-too-dark.jpg",
+   "replay": "replays/P22-too-dark.json"
+  },
+  {
+   "id": "F12",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 86% near black, mean brightness 2 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 62,
+   "label": "Tight rooms: done properly",
+   "worst": null,
+   "picture": "pictures/P30-too-dark.jpg",
+   "replay": "replays/P30-too-dark.json"
+  },
+  {
+   "id": "F13",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 81% near black, mean brightness 4 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 3031,
+   "label": "Tight rooms: done badly (backwards, spinning, reset mid-way)",
+   "worst": null,
+   "picture": "pictures/P35-too-dark.jpg",
+   "replay": "replays/P35-too-dark.json"
+  },
+  {
+   "id": "F14",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 86% near black, mean brightness 2 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 3909,
+   "label": "Tight rooms: a corner of Mickey's (corner)",
+   "worst": null,
+   "picture": "pictures/P37-too-dark.jpg",
+   "replay": "replays/P37-too-dark.json"
+  },
+  {
+   "id": "F15",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 89% near black, mean brightness 2 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 5445,
+   "label": "Tight rooms: the door d_qs_5 (door)",
+   "worst": null,
+   "picture": "pictures/P40-too-dark.jpg",
+   "replay": "replays/P40-too-dark.json"
+  },
+  {
+   "id": "F16",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 90% near black, mean brightness 2 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 7039,
+   "label": "Tight rooms: a slope of 10 in 100 (flags 54) (slope)",
+   "worst": null,
+   "picture": "pictures/P44-too-dark.jpg",
+   "replay": "replays/P44-too-dark.json"
+  },
+  {
+   "id": "F17",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 83% near black, mean brightness 7 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-recentre"
+   ],
+   "firstStep": 71,
+   "label": "Camera re-centre: done properly",
+   "worst": null,
+   "picture": "pictures/P60-too-dark.jpg",
+   "replay": "replays/P60-too-dark.json"
+  },
+  {
+   "id": "F18",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 87% near black, mean brightness 6 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-recentre"
+   ],
+   "firstStep": 1317,
+   "label": "Camera re-centre: the wall of 6 Quay Street (wall)",
+   "worst": null,
+   "picture": null,
+   "replay": null
+  },
+  {
+   "id": "F19",
+   "source": "machine",
+   "kind": "too-dark",
+   "title": "The picture is too dark to see what to do",
+   "detail": "the picture stayed too dark to play for three drawn frames: 88% near black, mean brightness 5 of 255",
+   "where": "on the screen",
+   "count": 1,
+   "scripts": [
+    "walk-drill-recentre"
+   ],
+   "firstStep": 2367,
+   "label": "Camera re-centre: a corner of 4 Quay Street (corner)",
+   "worst": null,
+   "picture": null,
+   "replay": null
+  },
+  {
+   "id": "F20",
+   "source": "machine",
+   "kind": "drill-not-done",
+   "title": "A drill cannot be completed by following its cues",
+   "detail": "Tight rooms: followed every cue on the pad for 45 s and the drill never said complete (stuck at goal 3: \"Turn left inside the room (hold A)\")",
+   "where": "around x 130, y 16 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "walk-drill-rooms"
+   ],
+   "firstStep": 2765,
+   "label": "Tight rooms: done properly",
+   "worst": null,
+   "picture": "pictures/P34-drill-not-done.jpg",
+   "replay": "replays/P34-drill-not-done.json"
+  },
+  {
+   "id": "F21",
+   "source": "machine",
+   "kind": "drill-not-done",
+   "title": "A drill cannot be completed by following its cues",
+   "detail": "Doors and prompts: followed every cue on the pad for 45 s and the drill never said complete (stuck at goal 1: \"A person and two doors are in reach under one prompt, the person first: E talks to the person; Tab (pad LB) opens the pick: choose the stair door\")",
+   "where": "around x 128, y 12 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "walk-drill-doors"
+   ],
+   "firstStep": 2773,
+   "label": "Doors and prompts: done properly",
+   "worst": null,
+   "picture": "pictures/P54-drill-not-done.jpg",
+   "replay": "replays/P54-drill-not-done.json"
+  }
+ ],
+ "looks": [
+  {
+   "listLine": 9,
+   "question": "Look at Frank close up. Is anything broken, sunk into the ground, floating, missing, or obviously a placeholder?",
+   "picture": "keyframes/walk-owner-list-000.jpg"
+  }
+ ],
+ "camera": [
+  {
+   "where": "on foot (list line 7)",
+   "device": "pad",
+   "turnedDeg": 437,
+   "expectedDeg": 450
+  },
+  {
+   "where": "on foot (list line 8)",
+   "device": "mouse",
+   "turnedDeg": 126,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "on foot in Pace",
+   "device": "pad",
+   "turnedDeg": 434,
+   "expectedDeg": 450
+  },
+  {
+   "where": "on foot in Pace",
+   "device": "mouse",
+   "turnedDeg": 86,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "on foot in Turns",
+   "device": "pad",
+   "turnedDeg": 435,
+   "expectedDeg": 450
+  },
+  {
+   "where": "on foot in Turns",
+   "device": "mouse",
+   "turnedDeg": 86,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "on foot in Tight rooms",
+   "device": "pad",
+   "turnedDeg": 427,
+   "expectedDeg": 450
+  },
+  {
+   "where": "on foot in Tight rooms",
+   "device": "mouse",
+   "turnedDeg": 25,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "on foot in Doors and prompts",
+   "device": "pad",
+   "turnedDeg": 437,
+   "expectedDeg": 450
+  },
+  {
+   "where": "on foot in Doors and prompts",
+   "device": "mouse",
+   "turnedDeg": 88,
+   "expectedDeg": "any clear turn"
+  },
+  {
+   "where": "on foot in Camera re-centre",
+   "device": "pad",
+   "turnedDeg": 434,
+   "expectedDeg": 450
+  },
+  {
+   "where": "on foot in Camera re-centre",
+   "device": "mouse",
+   "turnedDeg": 86,
+   "expectedDeg": "any clear turn"
+  }
+ ],
+ "perf": [
+  {
+   "script": "walk-owner-list",
+   "stepMed": 0.1,
+   "stepMax": 4.4,
+   "stepSpikes": 0,
+   "drawMed": 7.4,
+   "drawP99": 42683.4,
+   "drawMax": 42683.4
+  },
+  {
+   "script": "walk-pad-check",
+   "stepMed": 0.1,
+   "stepMax": 3.2,
+   "stepSpikes": 0,
+   "drawMed": 8,
+   "drawP99": 17541.7,
+   "drawMax": 17541.7
+  },
+  {
+   "script": "walk-drill-pace",
+   "stepMed": 0.1,
+   "stepMax": 6.4,
+   "stepSpikes": 0,
+   "drawMed": 8.6,
+   "drawP99": 18907.6,
+   "drawMax": 37063.7
+  },
+  {
+   "script": "walk-drill-turns",
+   "stepMed": 0,
+   "stepMax": 5.1,
+   "stepSpikes": 0,
+   "drawMed": 8.2,
+   "drawP99": 18929.3,
+   "drawMax": 40803.4
+  },
+  {
+   "script": "walk-drill-rooms",
+   "stepMed": 0.1,
+   "stepMax": 9.4,
+   "stepSpikes": 0,
+   "drawMed": 6.2,
+   "drawP99": 18475.8,
+   "drawMax": 54031.4
+  },
+  {
+   "script": "walk-drill-doors",
+   "stepMed": 0,
+   "stepMax": 3.6,
+   "stepSpikes": 0,
+   "drawMed": 3.7,
+   "drawP99": 22540.4,
+   "drawMax": 22540.4
+  },
+  {
+   "script": "walk-drill-recentre",
+   "stepMed": 0.1,
+   "stepMax": 15.3,
+   "stepSpikes": 0,
+   "drawMed": 8.6,
+   "drawP99": 20760.6,
+   "drawMax": 54739.9
+  }
+ ],
+ "model": {
+  "on": false,
+  "stub": false,
+  "budget": 10,
+  "usd": 0,
+  "calls": 0,
+  "errors": [],
+  "stopped": null,
+  "byModel": {},
+  "tokens": {
+   "in": 0,
+   "out": 0
+  }
+ },
+ "estimate": {
+  "frames": 482,
+  "screenUsd": 5.92,
+  "confirmUsd": 1.18,
+  "verdictUsd": 0.04,
+  "freeUsdPerMinute": 0.71,
+  "totalWith3MinFreePlay": 9.27
+ },
+ "scripts": [
+  {
+   "name": "walk-owner-list",
+   "device": "pad",
+   "steps": 243,
+   "trips": 44,
+   "notes": [
+    "list line 10: no such view \"scene-light\""
+   ]
+  },
+  {
+   "name": "walk-pad-check",
+   "device": "pad",
+   "steps": 128,
+   "trips": 0,
+   "notes": []
+  },
+  {
+   "name": "walk-drill-pace",
+   "device": "pad",
+   "steps": 5126,
+   "trips": 603,
+   "notes": []
+  },
+  {
+   "name": "walk-drill-turns",
+   "device": "pad",
+   "steps": 5975,
+   "trips": 518,
+   "notes": []
+  },
+  {
+   "name": "walk-drill-rooms",
+   "device": "pad",
+   "steps": 8105,
+   "trips": 1085,
+   "notes": [
+    "Tight rooms: could not reach a corner of Mickey's (best 8.4 m)",
+    "Tight rooms: could not reach a slope of 5 in 100 (dressing mark) (best 7.0 m)"
+   ]
+  },
+  {
+   "name": "walk-drill-doors",
+   "device": "pad",
+   "steps": 3238,
+   "trips": 578,
+   "notes": []
+  },
+  {
+   "name": "walk-drill-recentre",
+   "device": "pad",
+   "steps": 6069,
+   "trips": 620,
+   "notes": []
+  }
+ ]
+}
