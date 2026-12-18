@@ -1,0 +1,526 @@
+# Judged pictures
+
+## Sheets 1 to 10
+
+- r1-drive/pictures/P01-prompt-wrong-buttons.jpg: "A Get out" prompt is pasted onto the cab's rear bumper over the tail light and shows a pad glyph in a keyboard session.
+- r1-drive/pictures/P02-prompt-wrong-buttons.jpg: Same pad "A Get out" prompt stuck on the bumper over the tail light.
+- r1-drive/pictures/P03-list-never-say.jpg: Same "A Get out" prompt sitting on the bumper, covering the tail light.
+- r1-drive/pictures/P04-prompt-wrong-buttons.jpg: "A Get out" prompt floats over the cab's door, pad glyph shown in a keyboard session.
+- r1-drive/pictures/P05-prompt-wrong-buttons.jpg: Notice text runs under the "Driving yard" banner so words are hidden, the sentence ends in a blank ("something on ."), and "Get in car two" is odd wording.
+- r1-drive/pictures/P06-cannot-get-in.jpg: Frank stands on an empty grey yard with no cab and no prompt in view; nothing to do and nothing to look at.
+- r1-drive/pictures/P07-reset-wrong.jpg: Cab looks like it is hovering, with a detached dark shadow wedge under and behind it.
+- r1-drive/pictures/P08-prompt-wrong-buttons.jpg: "Driving yard" banner sits on top of the menu panel's top edge.
+- r1-drive/pictures/P09-words-overlap.jpg: "Driving yard" banner overlaps the menu panel's top edge.
+- r1-drive/pictures/P10-list-never-say.jpg: Menu panel is shoved to the left of the screen instead of centred, banner overlapping its frame.
+- r1-drive/pictures/P11-height-jump.jpg: "A Get out" prompt plastered over the number plate between the tail lights.
+- r1-drive/pictures/P13-camera-jump.jpg: Camera is jammed against the wall and cab roof so the view is mostly roof and brick; the caption's dented wing is not visible.
+- r1-drive/keyframes/drive-basics-keys-000.jpg: Labs menu says "Five labs" but lists six, and three entries are placeholders reading "Not built yet."
+- r1-drive/keyframes/drive-basics-keys-002.jpg: "E Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-basics-keys-004.jpg: "E Get out" prompt covers most of the plate and overlaps a tail light.
+- r1-drive/keyframes/drive-basics-pad-000.jpg: Main menu: "HOW THE TOWN WATCHES" spills past its button frame, the blurb's last word "on." is orphaned at the screen edge, and it says "Keyboard and mouse" in a pad run.
+- r1-drive/keyframes/drive-basics-pad-001.jpg: Keyboard "E Get out" glyph shown during a pad run, and it covers the number plate.
+- r1-drive/keyframes/drive-camera-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and the blurb's last word "on." dangles at the bottom edge.
+- r1-drive/keyframes/drive-camera-004.jpg: Cab is tipped at a strange angle with its roof sign half sunk, and the "A Get out" prompt floats over the wheel.
+- r1-drive/keyframes/drive-edges-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." is orphaned at the bottom edge.
+- r1-drive/keyframes/drive-edges-006.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-007.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-013.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-014.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-017.jpg: Caption says the cab has a dented wing, but the front wing in view is clean and undamaged.
+- r1-drive/keyframes/drive-edges-019.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-022.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-023.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-027.jpg: Cab drives on endless cobbles into grey fog with no horizon or buildings; the yard edge is a featureless void.
+- r1-drive/keyframes/drive-edges-028.jpg: Same featureless cobbled void at the yard edge, nothing on the horizon.
+
+## Sheets 11 to 20
+
+- r1-drive/keyframes/drive-edges-029.jpg: "A Get out" prompt covers the number plate, and the cab sits on a cobbled void fading into fog.
+- r1-drive/keyframes/drive-edges-030.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-031.jpg: Caption says the cab hit a parked car, but there is no parked car anywhere in view.
+- r1-drive/keyframes/drive-edges-034.jpg: "A Get out" prompt sits over the tail light and plate, crowding the caption below it.
+- r1-drive/keyframes/drive-edges-036.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-040.jpg: "A Get out" prompt covers the number plate, stacked right above the caption.
+- r1-drive/keyframes/drive-edges-042.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-043.jpg: Cab is clipped right through the parked green car, and the prompt covers the plate.
+- r1-drive/keyframes/drive-edges-044.jpg: Cab and parked car meshes intersect, and the prompt covers the plate.
+- r1-drive/keyframes/drive-edges-045.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-048.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-049.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-050.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-053.jpg: Caption says "The cab hits something", placeholder wording that names nothing, and the prompt floats over the wheel.
+- r1-drive/keyframes/drive-edges-054.jpg: Caption says "The cab hits something", a placeholder that does not say what was hit.
+- r1-drive/keyframes/drive-edges-058.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-060.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-061.jpg: Caption says the cab hit a parked car on an empty yard with no car in sight, and the prompt covers the plate.
+- r1-drive/keyframes/drive-edges-062.jpg: Same "hits a parked car" caption with no car in view, prompt over the plate.
+- r1-drive/keyframes/drive-edges-065.jpg: Caption says the wing is dented but the visible wing is clean, and the prompt floats over the side.
+- r1-drive/keyframes/drive-edges-066.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-067.jpg: Caption says the cab hit a wall and the bumper hangs loose, but the yard is open and the bumper is intact.
+- r1-drive/keyframes/drive-edges-068.jpg: "Hits a wall, bumper hangs loose" caption, yet no wall nearby and the bumper looks undamaged.
+- r1-drive/keyframes/drive-edges-071.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-072.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-073.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-075.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-078.jpg: Caption says the cab hit a stack of fish boxes, but no boxes are anywhere in view.
+- r1-drive/keyframes/drive-edges-079.jpg: Fish-box crash caption with no fish boxes visible.
+- r1-drive/keyframes/drive-edges-080.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-083.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-084.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-085.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-088.jpg: Caption says the cab hit a wall in the middle of an open yard, and the prompt covers the plate.
+
+## Sheets 21 to 30
+
+- r1-drive/keyframes/drive-edges-091.jpg: Caption says "The cab hits something", placeholder wording, and the prompt covers the plate.
+- r1-drive/keyframes/drive-edges-092.jpg: Caption "Tom works it clear" names a Tom who is nowhere on screen (the driver is Frank), and the prompt covers the plate.
+- r1-drive/keyframes/drive-edges-093.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-094.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-095.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-096.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-097.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-098.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-099.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-102.jpg: Caption says the cab hit a stack of fish boxes, but there are none in view.
+- r1-drive/keyframes/drive-edges-104.jpg: Fish-box crash caption with no boxes in sight, and the prompt sits over the tail light.
+- r1-drive/keyframes/drive-edges-105.jpg: Cab is sunk into the parked car, whose door sticks out at a broken angle, and the prompt covers the tail light.
+- r1-drive/keyframes/drive-edges-106.jpg: Cab and parked car meshes interpenetrate, and the prompt covers the tail light.
+- r1-drive/keyframes/drive-edges-107.jpg: Caption says the cab hit a parked car, but the only parked car is well away from it.
+- r1-drive/keyframes/drive-edges-108.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-edges-110.jpg: Camera is buried in the cab roof with the prompt pasted on it, a box floats in the air, and the "hits a wall" caption has no wall in view.
+- r1-drive/keyframes/drive-edges-111.jpg: Caption says the cab hit a wall on an open yard with no wall near, and a cardboard box seems to hover.
+- r1-drive/keyframes/drive-edges-114.jpg: Caption says the cab hit a parked car, but no car is in view.
+- r1-drive/keyframes/drive-edges-117.jpg: Caption says the cab hit a wall, but it is in the open yard with no wall near.
+- r1-drive/keyframes/drive-edges-119.jpg: "A Get out" prompt covers half the number plate.
+- r1-drive/keyframes/drive-edges-120.jpg: "Hits a wall" caption while the cab is in the open yard with nothing near.
+- r1-drive/keyframes/drive-edges-121.jpg: "Hits a parked car" caption with no parked car in view.
+- r1-drive/keyframes/drive-out-and-in-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and the blurb's last word "on." is orphaned at the bottom edge.
+- r1-drive/keyframes/drive-out-and-in-001.jpg: "A Get in car two, by the driver's door" floats in mid-air; "car two" means nothing to a player, and it shows a pad glyph where the run later uses E.
+- r1-drive/keyframes/drive-out-and-in-002.jpg: Same floating "Get in car two" prompt with a pad glyph and confusing wording.
+- r1-drive/keyframes/drive-out-and-in-003.jpg: "E Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-out-and-in-004.jpg: Glyph switched from A to E within the same run, and the "car two" wording is still confusing.
+- r1-drive/keyframes/drive-out-and-in-005.jpg: "E Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-out-and-in-006.jpg: Parked car is clipped into the cab, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-007.jpg: Frank is on foot but the old crash caption is still up, stacked under the "Get in car two" prompt, with cars overlapping.
+- r1-drive/keyframes/drive-out-and-in-008.jpg: Stale crash caption still showing while Frank walks, and the cab and parked cars overlap.
+- r1-drive/keyframes/drive-out-and-in-009.jpg: Parked car is jammed into the cab, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-010.jpg: Parked car intersects the cab, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-011.jpg: Parked car intersects the cab, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-012.jpg: Parked car intersects the cab, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-013.jpg: Parked car is pressed into the cab's side, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-014.jpg: Parked car is pressed into the cab's side, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-015.jpg: Parked car is pressed into the cab's side, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-016.jpg: Parked car is pressed into the cab's side, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-017.jpg: Parked car is pressed into the cab's side, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-018.jpg: Parked car is pressed into the cab's side, and the prompt covers the plate.
+- r1-drive/keyframes/drive-out-and-in-019.jpg: "E Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-out-and-in-020.jpg: "Get in car two, by the driver's door" floats across the cab, with wording that means nothing to a player.
+- r1-drive/keyframes/drive-out-and-in-021.jpg: Same floating "Get in car two" prompt with confusing wording.
+- r1-drive/keyframes/drive-owner-list-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+
+## Sheets 31 to 40
+
+- r1-drive/keyframes/drive-owner-list-003.jpg: Cab's nose is sunk into the quay kerb, with the headlight swallowed by the stone.
+- r1-drive/keyframes/drive-owner-list-004.jpg: The quay wall cuts straight through the cab's body.
+- r1-drive/keyframes/drive-owner-list-005.jpg: Notice text runs under the "Driving yard" banner and ends in a blank ("something on ."); the prompt says "car two".
+- r1-drive/keyframes/drive-owner-list-006.jpg: Confusing "Get in car two, by the driver's door" prompt floating over the cab.
+- r1-drive/keyframes/drive-owner-list-007.jpg: Prompt glyph flips from E to A between frames with the same input, and still says "car two".
+- r1-drive/keyframes/drive-owner-list-008.jpg: "Get in car two" prompt is shown with Frank nowhere in view.
+- r1-drive/keyframes/drive-owner-list-009.jpg: "Get in car two" prompt stays on while Frank walks away from the cab.
+- r1-drive/keyframes/drive-owner-list-011.jpg: Frank's legs sink into the quay wall as he walks along it.
+- r1-drive/keyframes/drive-owner-list-012.jpg: "Get in car two" prompt stays up while Frank walks away.
+- r1-drive/keyframes/drive-owner-list-014.jpg: Frank's foot clips into the quay wall.
+- r1-drive/keyframes/drive-owner-list-015.jpg: "Get in car two" prompt stays up while Frank walks away.
+- r1-drive/keyframes/drive-owner-list-017.jpg: Frank walks half inside the quay wall.
+- r1-drive/keyframes/drive-owner-list-019.jpg: Stray white shape poking into the bottom-left corner on an otherwise empty, dark yard.
+- r1-drive/keyframes/drive-owner-list-020.jpg: Same stray white shape in the bottom-left corner, nothing else in view.
+- r1-drive/keyframes/drive-owner-list-021.jpg: Camera is inside or flush against a black car body; the whole frame is unreadable.
+- r1-drive/keyframes/drive-owner-list-022.jpg: Camera is jammed against Frank's side, cutting him off and showing his crude low-detail model up close.
+- r1-drive/keyframes/drive-pause-save-mash-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-drive/keyframes/drive-pause-save-mash-001.jpg: Pause screen shows developer text ("its feel rows, each with its source label", "ledger.notes.LAB-DRIVE-YARD") instead of player-facing words.
+- r1-drive/keyframes/drive-pause-save-mash-002.jpg: Same developer-facing pause screen with an internal storage key printed in the notes label.
+- r1-drive/keyframes/drive-pause-save-mash-005.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/drive-pause-save-mash-006.jpg: "A Get out" prompt sits over the plate and tail light.
+- r1-drive/keyframes/drive-pause-save-mash-007.jpg: Cardboard box is clipped into the cab's boot, and the cab's nose dips oddly.
+- r1-drive/keyframes/drive-pause-save-mash-008.jpg: "Driving yard" banner overlaps the top edge of the menu panel.
+- r1-drive/keyframes/drive-pause-save-mash-009.jpg: Menu panel is shoved left of centre, with the banner overlapping its frame.
+- r1-drive/keyframes/drive-pause-save-mash-010.jpg: "Driving yard" banner overlaps the top edge of the menu panel.
+- r1-drive/keyframes/drive-pause-save-mash-011.jpg: "Driving yard" banner overlaps the top edge of the menu panel.
+- r1-drive/keyframes/feel-cab-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-drive/keyframes/feel-cab-001.jpg: "E Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-003.jpg: "A Get out" prompt covers the plate, and the glyph has switched from E to A within the same run.
+- r1-drive/keyframes/feel-cab-006.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-drive/keyframes/feel-cab-analog-002.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-004.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-007.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-008.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-009.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-012.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-014.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-cab-analog-016.jpg: "A Get out" prompt covers the number plate.
+
+## Sheets 41 to 50
+
+- r1-drive/keyframes/feel-cab-analog-018.jpg: "A Get out" prompt covers the number plate.
+- r1-drive/keyframes/feel-foot-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-drive/keyframes/feel-foot-001.jpg: Floating "A Get in car two, by the driver's door" prompt with wording that means nothing to a player.
+- r1-drive/keyframes/feel-foot-002.jpg: Same "Get in car two" prompt, now with an E glyph where the previous frame showed A.
+- r1-drive/keyframes/feel-foot-analog-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-drive/keyframes/feel-foot-analog-001.jpg: Confusing "Get in car two, by the driver's door" prompt floating over the cab.
+- r1-drive/keyframes/feel-foot-analog-002.jpg: Confusing "Get in car two" prompt floating over the cab roof.
+- r2-walk/pictures/P01-prompt-wrong-buttons.jpg: Slow walk is bound to "hold Z and W", an odd key pair; the shop on the left has no front wall, leaving a bare beige interior open to the street, and Frank fills the lower frame.
+- r2-walk/pictures/P02-list-never-say.jpg: Same "hold Z and W" instruction, a shop with its front wall missing, and a camera crowded by Frank's back.
+- r2-walk/pictures/P03-prompt-wrong-buttons.jpg: Banner talks about "dry flags" but nothing marks dry from wet paving, and the shop on the left has no front wall, its bare interior open to the street.
+- r2-walk/pictures/P04-list-never-say.jpg: Shop on the left has no front wall, and no dry or wet flags are visible despite the banner.
+- r2-walk/pictures/P05-prompt-wrong-buttons.jpg: Banner says "Wet flags ahead" but the paving looks uniformly dry, and the shop on the left is missing its front wall.
+- r2-walk/pictures/P06-list-never-say.jpg: "Wet flags ahead" with no wet paving visible, and the same shop with no front wall.
+- r2-walk/pictures/P07-prompt-wrong-buttons.jpg: Banner gives keyboard keys (Shift and W) while the door prompt shows a pad "A"; Frank is walking, not running as told.
+- r2-walk/pictures/P08-prompt-wrong-buttons.jpg: Keyboard banner and pad "A Go into Regent House" prompt on screen at once.
+- r2-walk/pictures/P09-list-never-say.jpg: Mixed keyboard banner and pad "A" door prompt.
+- r2-walk/pictures/P12-prompt-wrong-buttons.jpg: Pad "A" snooker hall prompt next to a keyboard "hold Z and W" banner; camera scrapes along the brick wall.
+- r2-walk/pictures/P13-prompt-wrong-buttons.jpg: Snooker hall is bare boxes (tables with no balls, cues or detail), Frank's head blocks the view, and the outdoor "dry flags" banner is still showing indoors.
+- r2-walk/pictures/P14-prompt-wrong-buttons.jpg: Regent House is an empty beige box with one table, and the outdoor "dry flags" banner is still up indoors.
+- r2-walk/pictures/P15-too-dark.jpg: Camera points straight down at dark asphalt with Frank cut off at the bottom; nothing readable in the frame.
+- r2-walk/pictures/P16-prompt-wrong-buttons.jpg: "Turn left: hold A" uses the same letter the game shows as its interact glyph, which is confusing.
+- r2-walk/pictures/P17-list-never-say.jpg: Same "hold A" turn instruction clashing with the "A" interact glyph.
+- r2-walk/pictures/P18-prompt-wrong-buttons.jpg: Camera swung round to face Frank, whose body fills the frame and hides the way ahead.
+- r2-walk/pictures/P19-list-never-say.jpg: Camera faces Frank head-on, so he blocks most of the view.
+- r2-walk/pictures/P20-frank-under-ground.jpg: Half the screen is a wall the camera clipped into, and Frank appears sunk into the pavement.
+- r2-walk/pictures/P21-prompt-wrong-buttons.jpg: Banner says press E but the door prompt shows "A", and the banner wraps with "Y" orphaned on its own line.
+- r2-walk/pictures/P22-prompt-wrong-buttons.jpg: "Press E" banner vs "A Go into Laverack's" prompt, with the banner's last letter wrapped alone.
+- r2-walk/pictures/P23-list-never-say.jpg: Same E vs A mismatch and orphaned "Y" in the banner.
+- r2-walk/pictures/P24-prompt-wrong-buttons.jpg: Same E vs A mismatch and orphaned "Y" in the banner.
+- r2-walk/pictures/P25-prompt-wrong-buttons.jpg: Banner says "hold A" to turn while the prompt uses "A" to leave; the camera is crammed behind Frank in a bare room and the prompt covers his head.
+- r2-walk/pictures/P26-prompt-wrong-buttons.jpg: Same A-for-two-things clash, cramped camera and bare fish shop.
+- r2-walk/pictures/P27-list-never-say.jpg: Same A-for-two-things clash, cramped camera and bare fish shop.
+- r2-walk/pictures/P28-prompt-wrong-buttons.jpg: Banner says "Press E to leave" but the prompt shows "A"; the shop interior is empty panels.
+- r2-walk/pictures/P29-list-never-say.jpg: "Press E" banner vs "A" prompt in a bare fish shop.
+- r2-walk/pictures/P30-prompt-wrong-buttons.jpg: Banner says "press E to go in" but the prompt is "A Knock at Ada's"; the camera looks down at the road with Frank cut off at the bottom.
+
+## Sheets 51 to 60
+
+- r2-walk/pictures/P31-prompt-wrong-buttons.jpg: Camera is jammed against Frank's head in a bare room, a stray brown plank juts diagonally through the space, and the banner says walk while the prompt says leave.
+- r2-walk/pictures/P32-list-never-say.jpg: Same cramped camera, stray diagonal plank and bare fish shop interior.
+- r2-walk/pictures/P33-prompt-wrong-buttons.jpg: Banner says press E but the prompt shows "A Go into Rita's" in front of the Laverack's sign, and the banner's "Y" wraps alone.
+- r2-walk/pictures/P34-prompt-wrong-buttons.jpg: "Rita's pawn" is the same bare reused room as the fish shop, with the camera crammed behind Frank.
+- r2-walk/pictures/P35-prompt-wrong-buttons.jpg: Ghost text "Talk to the woman on the radio at" shows through behind the "PICK WHICH" header, and the footer gives pad buttons while the prompt says Tab.
+- r2-walk/pictures/P36-prompt-wrong-buttons.jpg: Same ghost text overlapping the pick menu header, with pad footer and keyboard Tab prompt mixed.
+- r2-walk/pictures/P37-prompt-wrong-buttons.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P38-list-never-say.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P39-words-overlap.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P40-prompt-wrong-buttons.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P41-prompt-wrong-buttons.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P42-words-overlap.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P43-list-never-say.jpg: Ghost copy of the first option's text bleeds through behind the "PICK WHICH" header, and the menu's tiny footer is hard to read.
+- r2-walk/pictures/P44-prompt-wrong-buttons.jpg: Camera stares up into a huge lampshade, and one prompt mashes two different exits together with a slash.
+- r2-walk/pictures/P45-prompt-wrong-buttons.jpg: Lampshade fills the view, with a run-on two-exit prompt joined by a slash.
+- r2-walk/pictures/P46-list-never-say.jpg: Lampshade fills the view, with a run-on two-exit prompt joined by a slash.
+- r2-walk/pictures/P47-prompt-wrong-buttons.jpg: Scene is nearly black, the prompt joins two exits into one garbled line, and the banner shows a debug "complete" status.
+- r2-walk/pictures/P48-too-dark.jpg: Too dark to see anything but a lamp, with a garbled two-exit prompt and a debug "complete" banner.
+- r2-walk/pictures/P49-prompt-wrong-buttons.jpg: One "A" prompt crams three actions into a four-line block in mid-screen, while the banner says E is for talking.
+- r2-walk/pictures/P50-prompt-wrong-buttons.jpg: Same three-action prompt block covers the scene, and Sheila is hidden behind it.
+- r2-walk/pictures/P51-prompt-wrong-buttons.jpg: Frank's leg passes through a wooden crate.
+- r2-walk/pictures/P52-list-never-say.jpg: Frank stands inside a wooden crate.
+- r2-walk/pictures/P53-prompt-wrong-buttons.jpg: Frank stands inside a wooden crate.
+- r2-walk/pictures/P54-list-never-say.jpg: Frank stands inside a wooden crate.
+- r2-walk/pictures/P55-prompt-wrong-buttons.jpg: Camera faces side-on into a brick wall that fills half the screen and hides Frank below the shoulders.
+- r2-walk/pictures/P56-list-never-say.jpg: Same side-on wall shot hiding most of Frank.
+- r2-walk/keyframes/feel-cab-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/feel-cab-001.jpg: "E Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-003.jpg: "A Get out" prompt covers the plate, and the glyph has changed from E to A within the run.
+- r2-walk/keyframes/feel-cab-006.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/feel-cab-analog-002.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-004.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-007.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-008.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-009.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-012.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-014.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-016.jpg: "A Get out" prompt covers the number plate.
+- r2-walk/keyframes/feel-cab-analog-018.jpg: "A Get out" prompt covers the number plate.
+
+## Sheets 61 to 70
+
+- r2-walk/keyframes/feel-foot-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/feel-foot-001.jpg: Floating "A Get in car two, by the driver's door" prompt with wording that means nothing to a player.
+- r2-walk/keyframes/feel-foot-002.jpg: Same "car two" prompt, with the glyph now E where the last frame showed A.
+- r2-walk/keyframes/feel-foot-analog-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/feel-foot-analog-001.jpg: Confusing "Get in car two, by the driver's door" prompt floating over the cab.
+- r2-walk/keyframes/feel-foot-analog-002.jpg: Confusing "Get in car two" prompt floating over the cab roof.
+- r2-walk/keyframes/walk-drill-doors-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-drill-doors-001.jpg: One "E" prompt crams three actions into a five-line block that covers the middle of the screen.
+- r2-walk/keyframes/walk-drill-doors-002.jpg: Nearly black scene, a garbled two-exit prompt joined by a slash, and a debug "Doors and prompts: complete" banner.
+- r2-walk/keyframes/walk-drill-doors-003.jpg: Dark, the camera is buried in Frank's back, and the prompt joins two exits into one garbled line.
+- r2-walk/keyframes/walk-drill-doors-004.jpg: Camera is pressed against a bare wall with only the top of Frank's head showing, under a garbled two-exit prompt.
+- r2-walk/keyframes/walk-drill-doors-005.jpg: Camera clips into Frank's face, which fills the left of the frame, and a four-line, three-action prompt covers the scene.
+- r2-walk/keyframes/walk-drill-pace-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-drill-pace-001.jpg: Shopfront on the left has no front wall, so a bare beige interior and counter sit open to the street; slow walk is the odd "hold Z and W".
+- r2-walk/keyframes/walk-drill-pace-002.jpg: Building front on the left is missing, showing a bare beige box with a counter.
+- r2-walk/keyframes/walk-drill-pace-008.jpg: Camera faces Frank head-on so he blocks the view, and the shop beside him has no front wall.
+- r2-walk/keyframes/walk-drill-pace-009.jpg: Missing shopfront leaves a bare beige room and counter open to the pavement.
+- r2-walk/keyframes/walk-drill-pace-010.jpg: Frank walks straight into a building that has no front wall, its bare interior and counter fully exposed.
+- r2-walk/keyframes/walk-drill-pace-011.jpg: Frank stands inside a facade-less shop with a snooker table poking out of the open front.
+- r2-walk/keyframes/walk-drill-pace-012.jpg: Missing shopfront leaves a bare beige interior open to the street.
+- r2-walk/keyframes/walk-drill-pace-013.jpg: Frank is half inside the wall by Rinaldi's, and the window sits on a flat beige panel where a front wall should be.
+- r2-walk/keyframes/walk-drill-pace-014.jpg: Frank clips into the corner wall, beside the same floating window on a bare beige panel.
+- r2-walk/keyframes/walk-drill-pace-015.jpg: Missing shopfront leaves a bare beige interior open to the street.
+- r2-walk/keyframes/walk-drill-pace-016.jpg: Frank is wedged into the brick pillar, next to a building with no front wall.
+- r2-walk/keyframes/walk-drill-pace-017.jpg: Frank clips the brick corner, and the building on the left is an open, wall-less box.
+- r2-walk/keyframes/walk-drill-pace-018.jpg: Regent House has no front, so its staircase stands out in the open; the prompt shows pad "A" under a keyboard banner.
+- r2-walk/keyframes/walk-drill-pace-019.jpg: Frank is half inside the wall corner, and Regent House's stairs sit exposed with no front wall.
+- r2-walk/keyframes/walk-drill-pace-020.jpg: Camera clipped into a window frame that blocks half the screen.
+- r2-walk/keyframes/walk-drill-pace-021.jpg: Missing shopfront leaves a bare room and counter open to the street.
+- r2-walk/keyframes/walk-drill-pace-022.jpg: Snooker hall door stands alone in front of a building with no front wall, with a green table visible from outside.
+- r2-walk/keyframes/walk-drill-pace-023.jpg: Snooker tables sit in plain view from the street because the hall has no front wall.
+- r2-walk/keyframes/walk-drill-pace-024.jpg: Snooker hall is bare green boxes, Frank's head blocks the view, and the outdoor "dry flags" banner is still up indoors.
+- r2-walk/keyframes/walk-drill-pace-025.jpg: Camera points straight down at dark asphalt with Frank cut off at the bottom.
+- r2-walk/keyframes/walk-drill-pace-026.jpg: Missing shopfront leaves a bare beige interior and counter open to the street.
+
+## Sheets 71 to 80
+
+- r2-walk/keyframes/walk-drill-pace-027.jpg: Missing shopfront leaves a bare beige interior open to the street.
+- r2-walk/keyframes/walk-drill-pace-028.jpg: Regent House has no front wall: a window frame stands on its own and the staircase sits outside; pad "A" prompt under a keyboard banner.
+- r2-walk/keyframes/walk-drill-pace-029.jpg: Regent House is an open-fronted box with a free-standing door and exposed stairs.
+- r2-walk/keyframes/walk-drill-pace-030.jpg: Regent House interior is an empty beige box with one table, and the outdoor "dry flags" banner is still showing.
+- r2-walk/keyframes/walk-drill-pace-031.jpg: Camera points straight down at dark asphalt with Frank cut off at the bottom.
+- r2-walk/keyframes/walk-drill-pace-032.jpg: Missing shopfront leaves a bare beige interior open to the street.
+- r2-walk/keyframes/walk-drill-pace-035.jpg: Missing shopfront leaves a bare beige interior and counter open to the street.
+- r2-walk/keyframes/walk-drill-pace-038.jpg: Snooker hall has no front wall; its tables and counter are in plain view from the pavement.
+- r2-walk/keyframes/walk-drill-pace-039.jpg: Frank walks into a snooker hall that has no front wall, with a window floating in mid-air beside it.
+- r2-walk/keyframes/walk-drill-pace-040.jpg: Open-fronted snooker hall with tables visible from the street and a floating window.
+- r2-walk/keyframes/walk-drill-pace-041.jpg: Open-fronted snooker hall with tables visible from the street and a floating window.
+- r2-walk/keyframes/walk-drill-pace-042.jpg: Open-fronted snooker hall with tables visible from the street and a floating window.
+- r2-walk/keyframes/walk-drill-recentre-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-drill-recentre-001.jpg: Frank's legs are inside a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-005.jpg: Camera has swung in front of Frank, whose face and shoulder fill the lower left and block the view.
+- r2-walk/keyframes/walk-drill-recentre-006.jpg: Frank walks straight through a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-008.jpg: Camera is jammed into a brick corner; only a sliver of Frank's arm is visible.
+- r2-walk/keyframes/walk-drill-recentre-009.jpg: Camera is buried in a brick corner; the frame is nothing but wall.
+- r2-walk/keyframes/walk-drill-recentre-010.jpg: Frank stands inside a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-012.jpg: Frank is pushed half into the house wall beside the window.
+- r2-walk/keyframes/walk-drill-recentre-013.jpg: Frank's body passes into the house wall under the window.
+- r2-walk/keyframes/walk-drill-recentre-014.jpg: Frank stands inside a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-015.jpg: Frank clips into a black wheelie bin.
+- r2-walk/keyframes/walk-drill-recentre-018.jpg: Frank stands inside a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-020.jpg: Frank is running half inside the house wall.
+- r2-walk/keyframes/walk-drill-recentre-021.jpg: Frank's body sinks into the house wall under the window.
+- r2-walk/keyframes/walk-drill-recentre-022.jpg: Frank stands inside a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-023.jpg: Camera has clipped through the yard wall, which slices the frame and hides most of Frank.
+- r2-walk/keyframes/walk-drill-recentre-025.jpg: Frank is nowhere in view; the shot is an empty walled yard.
+- r2-walk/keyframes/walk-drill-recentre-026.jpg: Frank is drawn through the closed gate, ghosting behind it.
+- r2-walk/keyframes/walk-drill-recentre-027.jpg: Frank is hidden behind the gate with only the top of his head showing.
+- r2-walk/keyframes/walk-drill-recentre-028.jpg: Frank is hidden behind the gate with only his head poking over.
+- r2-walk/keyframes/walk-drill-recentre-029.jpg: Gate blocks most of Frank; the camera is on the wrong side of it.
+- r2-walk/keyframes/walk-drill-recentre-031.jpg: Camera faces a blank brick wall; Frank is out of sight.
+- r2-walk/keyframes/walk-drill-recentre-032.jpg: Frame is filled by a close-up brick wall, with no Frank.
+- r2-walk/keyframes/walk-drill-recentre-033.jpg: Frank is walking face-first into the yard wall.
+- r2-walk/keyframes/walk-drill-recentre-034.jpg: Frank is out of view; only walls and a gate are on screen.
+- r2-walk/keyframes/walk-drill-recentre-035.jpg: Frank is out of view; only walls and a gate are on screen.
+- r2-walk/keyframes/walk-drill-recentre-036.jpg: Frank is out of view; only walls and a gate are on screen.
+- r2-walk/keyframes/walk-drill-recentre-037.jpg: Frank is out of view, and the gate leans at a broken angle between the walls.
+- r2-walk/keyframes/walk-drill-recentre-040.jpg: Frank stands inside a wooden crate.
+- r2-walk/keyframes/walk-drill-recentre-041.jpg: Frank is nowhere in view; the frame is walls and rooftops.
+- r2-walk/keyframes/walk-drill-recentre-042.jpg: Camera is inside a wall; the whole screen is giant bricks.
+
+## Sheets 81 to 90
+
+- r2-walk/keyframes/walk-drill-rooms-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-drill-rooms-001.jpg: Hint banner wraps so the last letter "Y" sits alone on a second line.
+- r2-walk/keyframes/walk-drill-rooms-002.jpg: Banner says "Press E to leave" but the prompt shows "A", with the camera tucked behind Frank's head in a bare shop.
+- r2-walk/keyframes/walk-drill-rooms-003.jpg: Camera looks straight down at the road (TAXIS reads upside down), Frank is cut off at the bottom, the door prompt shows with no door in view, and the banner reads debug "complete".
+- r2-walk/keyframes/walk-drill-rooms-004.jpg: Same top-down road shot with an upside-down TAXIS marking, Frank's head at the bottom edge and no door in sight.
+- r2-walk/keyframes/walk-drill-rooms-005.jpg: Camera spins to an overhead diagonal view where Frank is a tiny blob under the prompt.
+- r2-walk/keyframes/walk-drill-rooms-006.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-007.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-008.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-009.jpg: Frank has sunk into the pavement with only his hood showing, and the kerb has black holes in it.
+- r2-walk/keyframes/walk-drill-rooms-010.jpg: Frank is almost entirely under the pavement while "A Knock at Ada's" is offered, with black gaps in the kerb.
+- r2-walk/keyframes/walk-drill-rooms-011.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-012.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-013.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-014.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-015.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-016.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-017.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-018.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-019.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-020.jpg: Camera is jammed against Frank's head, a stray plank juts diagonally through the bare room, and the banner says walk while the prompt says leave.
+- r2-walk/keyframes/walk-drill-rooms-021.jpg: Same cramped camera, stray plank and bare fish shop interior.
+- r2-walk/keyframes/walk-drill-rooms-022.jpg: "Go into Laverack's" is offered while the camera faces the houses across the road, Frank's head is cut off at the bottom and TAXIS reads upside down.
+- r2-walk/keyframes/walk-drill-rooms-023.jpg: Banner says press E but the prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-024.jpg: Banner's last letter "Y" wraps alone onto a second line.
+- r2-walk/keyframes/walk-drill-rooms-025.jpg: "A Go into Rita's" while the banner says press E, and it floats in front of the Laverack's sign.
+- r2-walk/keyframes/walk-drill-rooms-026.jpg: "A Go into Rita's" vs the press-E banner, shown against the Laverack's shopfront.
+- r2-walk/keyframes/walk-drill-rooms-027.jpg: "A Go into Rita's" vs the press-E banner, with the banner's "Y" wrapping alone.
+- r2-walk/keyframes/walk-drill-rooms-028.jpg: "A Go into Rita's" vs the press-E banner, with the banner's "Y" wrapping alone.
+- r2-walk/keyframes/walk-drill-rooms-029.jpg: Rita's pawn shop is the same bare reused room as the fish shop, with the camera crammed behind Frank.
+- r2-walk/keyframes/walk-drill-rooms-030.jpg: Same bare reused room for Rita's, and Frank's head takes up the corner.
+- r2-walk/keyframes/walk-drill-rooms-031.jpg: "Go into Rita's" is offered while the camera faces the houses opposite, with a car roof clipping the view and Frank's head at the bottom edge.
+- r2-walk/keyframes/walk-drill-rooms-032.jpg: Banner says press E but the prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-033.jpg: Banner says to wait at the door for a prompt while Frank walks in the road; its "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-034.jpg: Camera faces Frank head-on so he blocks the shopfront, and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-035.jpg: Frank stands in the taxi rank far from the door the banner talks about; the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-036.jpg: Frank stands in the taxi rank far from the door the banner talks about; the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-037.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-038.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-039.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-040.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-rooms-041.jpg: Banner says press E but the door prompt shows "A", and the banner's "Y" wraps alone.
+- r2-walk/keyframes/walk-drill-turns-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-drill-turns-001.jpg: "Turn left: hold A" uses the same letter the game shows as its interact glyph.
+- r2-walk/keyframes/walk-drill-turns-004.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-006.jpg: Camera faces Frank head-on so his body blocks the way ahead.
+- r2-walk/keyframes/walk-drill-turns-007.jpg: Frank runs straight through a blue tub on the pavement.
+- r2-walk/keyframes/walk-drill-turns-008.jpg: Frank has vanished except for a green lump at the bottom edge, and a wooden post blocks the left of the frame.
+- r2-walk/keyframes/walk-drill-turns-009.jpg: Camera is crammed against Frank and a lamppost, which cut him in half.
+- r2-walk/keyframes/walk-drill-turns-010.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-011.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-012.jpg: Frank is half inside the garden wall.
+- r2-walk/keyframes/walk-drill-turns-013.jpg: Frank's body passes into the garden wall.
+- r2-walk/keyframes/walk-drill-turns-014.jpg: Frank is nowhere in view; only a bicycle in the foreground.
+
+## Sheets 91 to 100
+
+- r2-walk/keyframes/walk-drill-turns-015.jpg: Camera has clipped into the shopfront wall, which blocks the left half of the frame, and Frank is tangled in a chair.
+- r2-walk/keyframes/walk-drill-turns-016.jpg: Camera is inside the wall, which fills most of the screen, and Frank is half swallowed by it.
+- r2-walk/keyframes/walk-drill-turns-017.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-018.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-019.jpg: Frank is half inside the garden wall, under a "hold A" turn hint that clashes with the interact glyph.
+- r2-walk/keyframes/walk-drill-turns-020.jpg: Frank is half inside the garden wall.
+- r2-walk/keyframes/walk-drill-turns-024.jpg: Frame is a close-up brick wall, with Frank nowhere in sight.
+- r2-walk/keyframes/walk-drill-turns-025.jpg: Frank is out of view; only walls and a gate are on screen.
+- r2-walk/keyframes/walk-drill-turns-026.jpg: Frank is hidden behind the gate with only the top of his head showing.
+- r2-walk/keyframes/walk-drill-turns-027.jpg: Frank is hidden behind the gate with only his head showing.
+- r2-walk/keyframes/walk-drill-turns-028.jpg: Camera clips through the wall's coping, which slices across Frank.
+- r2-walk/keyframes/walk-drill-turns-032.jpg: Camera is inside a wall; the screen is giant bricks.
+- r2-walk/keyframes/walk-drill-turns-036.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-037.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-039.jpg: Frank's head and shoulders are sunk into the garden wall, so he looks headless.
+- r2-walk/keyframes/walk-drill-turns-040.jpg: Camera is inside a wall; the whole frame is giant bricks.
+- r2-walk/keyframes/walk-drill-turns-041.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-042.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-043.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-044.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-drill-turns-045.jpg: "Turn left: hold A" clashes with the "A" interact glyph used elsewhere.
+- r2-walk/keyframes/walk-owner-list-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-owner-list-001.jpg: Building front is missing, so a bare beige room and counter sit open to the street.
+- r2-walk/keyframes/walk-owner-list-002.jpg: Camera faces Frank head-on and he fills the frame; snooker tables show through a missing building front behind him.
+- r2-walk/keyframes/walk-pad-check-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r2-walk/keyframes/walk-pad-check-001.jpg: Pad check has the face buttons scattered instead of in a diamond, tiny square and circle glyphs, an Xbox "pad Y" on a PlayStation layout, and the panel is cut off at the bottom.
+- r1-b3/pictures/P01-prompt-wrong-buttons.jpg: Pad "A Get out" prompt covers the number plate while the banner gives keyboard keys (hold W).
+- r1-b3/pictures/P02-prompt-wrong-buttons.jpg: Pad "A Get out" prompt covers the number plate while the banner gives keyboard keys (hold W).
+- r1-b3/pictures/P03-list-never-say.jpg: Pad "A Get out" prompt covers the number plate while the banner gives keyboard keys (hold W).
+- r1-b3/pictures/P04-prompt-wrong-buttons.jpg: Pad "A Get out" prompt covers the number plate while the banner gives keyboard keys (hold W).
+- r1-b3/pictures/P09-prompt-wrong-buttons.jpg: Pad "A Get out" prompt covers the number plate under a keyboard-key banner.
+- r1-b3/pictures/P10-list-never-say.jpg: Pad "A Get out" prompt covers the number plate under a keyboard-key banner.
+- r1-b3/pictures/P13-prompt-wrong-buttons.jpg: Pad "A Get out" prompt covers the number plate under a keyboard-key banner.
+- r1-b3/pictures/P14-list-never-say.jpg: Pad "A Get out" prompt covers the number plate under a keyboard-key banner.
+- r1-b3/pictures/P15-prompt-wrong-buttons.jpg: Wet road renders as a flat mirror like ice, with a hard, sharp reflection of the cab and skyline.
+- r1-b3/pictures/P16-list-never-say.jpg: Wet road is a glassy mirror sheet that looks like ice rather than rain on tarmac.
+- r1-b3/pictures/P17-prompt-wrong-buttons.jpg: Banner says a police car is behind, but no police car is anywhere in view; the prompt covers the plate.
+- r1-b3/pictures/P18-list-never-say.jpg: Chase banner mentions a police car that is not there, and the prompt covers the plate.
+- r1-b3/pictures/P19-prompt-wrong-buttons.jpg: "Chase: Keep ahead" with no pursuer anywhere on screen.
+- r1-b3/pictures/P20-list-never-say.jpg: "Chase: Keep ahead" with no pursuer anywhere on screen.
+- r1-b3/pictures/P21-prompt-wrong-buttons.jpg: Banner says press E at the door but the prompt shows pad "A", and "Get in car two" is confusing wording.
+- r1-b3/pictures/P22-prompt-wrong-buttons.jpg: Banner says press E at the door but the prompt shows pad "A", and "Get in car two" is confusing wording.
+- r1-b3/pictures/P23-list-never-say.jpg: Banner says press E at the door but the prompt shows pad "A", and "Get in car two" is confusing wording.
+- r1-b3/pictures/P24-prompt-wrong-buttons.jpg: Banner says press E at the door but the prompt shows pad "A", and "Get in car two" is confusing wording.
+
+## Sheets 101 to 110
+
+- r1-b3/pictures/P25-prompt-wrong-buttons.jpg: Banner says drive off but a pad "A Get out" prompt floats beside the cab.
+- r1-b3/pictures/P26-list-never-say.jpg: "Drive off" banner with a floating pad "A Get out" prompt beside the cab.
+- r1-b3/pictures/P27-prompt-wrong-buttons.jpg: Banner says press F to get out, while every other screen uses E or A for that.
+- r1-b3/pictures/P28-list-never-say.jpg: Get out is bound to F here but to E or A everywhere else.
+- r1-b3/pictures/P29-prompt-wrong-buttons.jpg: Banner says drive toward the quay edge, but no quay or edge is in sight; the prompt covers the plate.
+- r1-b3/pictures/P30-list-never-say.jpg: No quay edge visible despite the banner, and the prompt covers the plate.
+- r1-b3/pictures/P31-prompt-wrong-buttons.jpg: Banner says brake before the water, but there is no water in view, just an empty yard.
+- r1-b3/pictures/P32-list-never-say.jpg: "Brake before the water" with no water anywhere on screen.
+- r1-b3/pictures/P33-prompt-wrong-buttons.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/pictures/P34-list-never-say.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/pictures/P35-prompt-wrong-buttons.jpg: Two parked cars are merged into each other, and Frank is pushed into the green car's door.
+- r1-b3/keyframes/b3-chase-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-chase-001.jpg: "E Get out" covers the plate, and the banner talks about a police car behind that is not there.
+- r1-b3/keyframes/b3-chase-002.jpg: "E Get out" covers the plate, and no police car is visible despite the banner.
+- r1-b3/keyframes/b3-chase-003.jpg: Banner says a police car is behind, but the yard is empty.
+- r1-b3/keyframes/b3-chase-004.jpg: "Chase: Keep ahead" with no pursuer anywhere on screen.
+- r1-b3/keyframes/b3-chase-006.jpg: Prompt glyph has switched from E to A, covers the plate, and there is still no police car.
+- r1-b3/keyframes/b3-corners-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-corners-001.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-corners-002.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-corners-007.jpg: "A Get out" prompt covers the plate, and the glyph has switched from E to A within the run.
+- r1-b3/keyframes/b3-engine-heard-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-fare-stop-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-fare-stop-001.jpg: Confusing "Get in car two, by the driver's door" prompt floating over the cab.
+- r1-b3/keyframes/b3-fare-stop-002.jpg: Confusing "Get in car two" prompt floating over the cab.
+- r1-b3/keyframes/b3-fare-stop-003.jpg: Banner says drive off but an "A Get out" prompt floats beside the cab, after an E glyph moments earlier.
+- r1-b3/keyframes/b3-fare-stop-004.jpg: "Drive off" banner with a floating "A Get out" prompt beside the cab.
+- r1-b3/keyframes/b3-fare-stop-005.jpg: Banner says press F to get out, while the game uses E or A for that everywhere else.
+- r1-b3/keyframes/b3-fare-stop-006.jpg: Banner says press F to get out while the prompt on the cab says "A Get out", a direct contradiction.
+- r1-b3/keyframes/b3-fare-stop-007.jpg: Banner says the drill is complete but a confusing "Get in car two" prompt is still up.
+- r1-b3/keyframes/b3-handbrake-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-handbrake-001.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-handbrake-002.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-quay-edge-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-quay-edge-001.jpg: Banner says drive toward the quay edge but none is in sight, and the prompt covers the plate.
+- r1-b3/keyframes/b3-quay-edge-002.jpg: No quay edge in view despite the banner, and the prompt covers the plate.
+- r1-b3/keyframes/b3-quay-edge-003.jpg: Banner says drive toward the quay edge, but there is only empty yard ahead.
+- r1-b3/keyframes/b3-quay-edge-004.jpg: Banner says brake before the water, but no water is anywhere in view.
+- r1-b3/keyframes/b3-quay-edge-005.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-quay-edge-006.jpg: No quay edge in view despite the banner, and the prompt covers the plate.
+- r1-b3/keyframes/b3-take-a-parked-car-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-take-a-parked-car-001.jpg: The two parked cars are merged into each other, and the "Get in car two" prompt is confusing.
+- r1-b3/keyframes/b3-take-a-parked-car-002.jpg: The two parked cars interpenetrate, and Frank is pushed into the green car's side.
+- r1-b3/keyframes/b3-take-a-parked-car-003.jpg: Parked cars overlap each other and Frank stands inside the green car's door.
+- r1-b3/keyframes/b3-take-a-parked-car-005.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-wet-and-dry-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/b3-wet-and-dry-001.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/keyframes/b3-wet-and-dry-002.jpg: "E Get out" prompt covers the number plate.
+
+## Sheets 111 to 121
+
+- r1-b3/keyframes/b3-wet-and-dry-004.jpg: Wet road is a flat glassy mirror with a sharp double of the cab and skyline, more ice than rain.
+- r1-b3/keyframes/b3-wet-and-dry-005.jpg: Mirror-like wet road doubles the cab and buildings so it reads as a frozen lake.
+- r1-b3/keyframes/b3-wet-and-dry-006.jpg: "A Get out" prompt covers the plate, and the glyph has switched from E to A within the run.
+- r1-b3/keyframes/feel-cab-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/feel-cab-001.jpg: "E Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-003.jpg: "A Get out" prompt covers the plate, and the glyph has switched from E to A within the run.
+- r1-b3/keyframes/feel-cab-006.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/feel-cab-analog-002.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-004.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-007.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-008.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-009.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-012.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-014.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-016.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-cab-analog-018.jpg: "A Get out" prompt covers the number plate.
+- r1-b3/keyframes/feel-foot-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/feel-foot-001.jpg: Floating "A Get in car two, by the driver's door" prompt with wording that means nothing to a player.
+- r1-b3/keyframes/feel-foot-002.jpg: Same "car two" prompt, with the glyph now E where the last frame showed A.
+- r1-b3/keyframes/feel-foot-analog-000.jpg: Main menu: "HOW THE TOWN WATCHES" overflows its button and "on." dangles at the bottom edge.
+- r1-b3/keyframes/feel-foot-analog-001.jpg: Confusing "Get in car two, by the driver's door" prompt floating over the cab.
+- r1-b3/keyframes/feel-foot-analog-002.jpg: Confusing "Get in car two" prompt floating over the cab roof.
+
+## Summary
+
+469 of the 721 pictures have at least one fault. Many have more than one, so the counts below add up to more than 469.
+
+- Interact prompt stuck on the back of the car, covering the number plate or a tail light: 136 pictures (r1-drive/pictures/P01-prompt-wrong-buttons.jpg, r1-b3/keyframes/b3-corners-001.jpg, r1-b3/keyframes/feel-cab-analog-004.jpg).
+- Button glyphs that disagree: the banner says press E while the prompt shows pad A, the glyph flips between E and A inside one run, F is used as the get-out key, and "hold A" to turn clashes with A to interact: 91 pictures (r2-walk/pictures/P16-prompt-wrong-buttons.jpg, r2-walk/pictures/P22-prompt-wrong-buttons.jpg, r1-b3/keyframes/b3-fare-stop-006.jpg).
+- Camera trouble: inside walls, pointing straight down, crowded against Frank's back or face, or losing Frank altogether: 67 pictures (r1-drive/pictures/P13-camera-jump.jpg, r2-walk/keyframes/walk-drill-rooms-003.jpg, r2-walk/keyframes/walk-drill-recentre-005.jpg).
+- Models passing through each other: the cab inside parked cars, parked cars merged together, Frank inside walls, crates and gates: 64 pictures (r1-drive/keyframes/drive-edges-043.jpg, r2-walk/keyframes/walk-drill-pace-013.jpg, r1-b3/keyframes/b3-take-a-parked-car-002.jpg).
+- Text that overlaps, is cut off or wraps badly: notices running under the banner, a lone "Y" wrapping onto its own line, ghost text behind the PICK WHICH menu: 57 pictures (r1-drive/pictures/P09-words-overlap.jpg, r1-drive/pictures/P05-prompt-wrong-buttons.jpg, r2-walk/pictures/P33-prompt-wrong-buttons.jpg).
+- Screen text describing something that is not there: a crash into a parked car or wall with neither in view, a police car chase with no police car, a quay edge or water that never appears, wet and dry flags that look the same: 55 pictures (r1-drive/keyframes/drive-edges-114.jpg, r1-b3/keyframes/b3-chase-003.jpg, r1-b3/keyframes/b3-quay-edge-004.jpg).
+- Confusing prompt wording: "Get in car two, by the driver's door", and several exits crammed into one prompt split by slashes: 46 pictures (r1-drive/keyframes/drive-out-and-in-001.jpg, r1-b3/keyframes/feel-foot-001.jpg, r2-walk/keyframes/walk-drill-doors-002.jpg).
+- Main menu layout: "HOW THE TOWN WATCHES" is wider than its button, and the last word of the blurb ("on.") hangs off the bottom edge: 33 pictures (r1-drive/keyframes/drive-camera-000.jpg, r1-b3/keyframes/b3-corners-000.jpg, r1-b3/keyframes/feel-cab-000.jpg).
+- Buildings with no front wall, so a bare interior shows from the street and windows float in the air: 32 pictures (r2-walk/pictures/P01-prompt-wrong-buttons.jpg, r2-walk/keyframes/walk-drill-pace-002.jpg, r2-walk/keyframes/walk-drill-pace-039.jpg).
+- Ugly rendering: the wet road is a mirror that looks like ice, the cab hovers or tips over, the yard edge fades into a featureless void, stray shapes and planks poke into the frame: 26 pictures (r1-drive/pictures/P07-reset-wrong.jpg, r1-drive/keyframes/drive-edges-027.jpg, r1-b3/keyframes/b3-wet-and-dry-005.jpg).
+- Bare or reused interiors: the fish shop and Rita's are the same empty room, snooker tables have no balls, Regent House is an empty box: 19 pictures (r2-walk/pictures/P13-prompt-wrong-buttons.jpg, r2-walk/pictures/P14-prompt-wrong-buttons.jpg, r2-walk/pictures/P34-prompt-wrong-buttons.jpg).
+- Placeholder or developer text: "Not built yet" lab entries, "The cab hits something", "something on .", internal storage keys on the pause screen, debug "complete" banners: 12 pictures (r1-drive/keyframes/drive-basics-keys-000.jpg, r1-drive/keyframes/drive-edges-053.jpg, r1-drive/keyframes/drive-pause-save-mash-001.jpg).
+- Stale interface left on screen: old crash captions while on foot, the outdoor banner still up indoors, a "car two" prompt hanging on after Frank walks away: 10 pictures (r1-drive/keyframes/drive-out-and-in-007.jpg, r1-drive/keyframes/drive-owner-list-009.jpg, r2-walk/keyframes/walk-drill-pace-030.jpg).
+- Too dark to see what is happening: 4 pictures (r2-walk/pictures/P48-too-dark.jpg, r2-walk/pictures/P47-prompt-wrong-buttons.jpg, r2-walk/keyframes/walk-drill-doors-002.jpg).
+- Gamepad check screen with the face buttons scattered and Xbox and PlayStation labels mixed: 1 picture (r2-walk/keyframes/walk-pad-check-001.jpg).

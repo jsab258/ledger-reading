@@ -1,0 +1,1314 @@
+{
+ "lab": "b3",
+ "labName": "The Driving yard's six drills (B3)",
+ "verdict": "NOT YET",
+ "judged": false,
+ "build": "1ce4410b2a41",
+ "seed": 1990,
+ "when": "2026-12-17 17:55 UTC",
+ "faults": [
+  {
+   "id": "F01",
+   "source": "machine",
+   "kind": "camera-jump",
+   "title": "The camera jumps",
+   "detail": "the camera jumped 8.8 m in one step while the cab hardly moved",
+   "where": "around x 23, y 42 on the map (x east, y north, metres)",
+   "count": 1,
+   "scripts": [
+    "b3-take-a-parked-car"
+   ],
+   "firstStep": 487,
+   "label": "the yard: walking to the saloon's door (open)",
+   "worst": null,
+   "picture": "pictures/P36-camera-jump.jpg",
+   "replay": "replays/P36-camera-jump.json"
+  },
+  {
+   "id": "F02",
+   "source": "machine",
+   "kind": "prompt-wrong-buttons",
+   "title": "The screen names the wrong buttons",
+   "detail": "on the pad, the screen says \"Driving yard — Reset [F4] / pad RB\" (a keyboard key or an Xbox button, not the DualSense's)",
+   "where": "on the screen, in 20 different texts",
+   "count": 882,
+   "scripts": [
+    "b3-take-a-parked-car",
+    "feel-foot",
+    "feel-foot-analog",
+    "feel-cab",
+    "feel-cab-analog",
+    "b3-corners",
+    "b3-handbrake",
+    "b3-wet-and-dry",
+    "b3-chase",
+    "b3-fare-stop",
+    "b3-quay-edge",
+    "b3-engine-heard"
+   ],
+   "firstStep": 35,
+   "label": "the yard: out of the cab",
+   "worst": null,
+   "picture": "pictures/P33-prompt-wrong-buttons.jpg",
+   "replay": "replays/P33-prompt-wrong-buttons.json"
+  },
+  {
+   "id": "F03",
+   "source": "machine",
+   "kind": "feel-outside",
+   "title": "A feel number is outside the band measured from the reference games",
+   "detail": "W8_hfov_walk_deg measured 86.776 deg, outside the band 75 to 82 measured from the reference games (GTA V and RDR2 on-foot camera, field of view across the frame; 5 frames by the two vanishing points (readings R11 to R15))",
+   "where": "the feel table, walk",
+   "count": 1,
+   "scripts": [
+    "feel-foot"
+   ],
+   "firstStep": 0,
+   "label": "walk",
+   "picture": null,
+   "replay": null
+  },
+  {
+   "id": "F04",
+   "source": "machine",
+   "kind": "feel-outside",
+   "title": "A feel number is outside the band measured from the reference games",
+   "detail": "M10_behind_m measured 5.507 m, outside the band 5.8 to 7.1 measured from the reference games (GTA V chase camera, camera behind the car's centre, from the car's width on screen (Bravado Buffalo, about 1.905 m wide); 5 frames (readings R6 to R10))",
+   "where": "the feel table, cab-camera",
+   "count": 1,
+   "scripts": [
+    "feel-cab"
+   ],
+   "firstStep": 0,
+   "label": "cab-camera",
+   "picture": null,
+   "replay": null
+  },
+  {
+   "id": "F05",
+   "source": "machine",
+   "kind": "feel-outside",
+   "title": "A feel number is outside the band measured from the reference games",
+   "detail": "M10_hfov0_deg measured 62 deg, outside the band 75 to 83 measured from the reference games (GTA V chase camera, field of view across the frame at low speed in town; 5 frames by the two vanishing points (FEEL-REFS-2026-12-17.md, readings R1 to R5))",
+   "where": "the feel table, cab-camera",
+   "count": 1,
+   "scripts": [
+    "feel-cab"
+   ],
+   "firstStep": 0,
+   "label": "cab-camera",
+   "picture": null,
+   "replay": null
+  }
+ ],
+ "looks": [],
+ "feel": {
+  "rows": [
+   {
+    "id": "SND_engine_rise_first_gear_share",
+    "value": 6.353,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "engine heard",
+    "input": "the engine note's climb in first gear on R2 held, over its start",
+    "script": "b3-engine-heard"
+   },
+   {
+    "id": "SND_gear_change_drop_share",
+    "value": 0.037,
+    "band": [
+     0.15,
+     0.25
+    ],
+    "unit": "share",
+    "source": "5.5.5 SND-09 Test A: a change drops the note 15 to 25% (test/oracles/B3/README.md)",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "engine heard",
+    "input": "the engine note's drop at a gear change, the middle of the changes",
+    "script": "b3-engine-heard"
+   },
+   {
+    "id": "W4_walk_mps",
+    "value": 1.6,
+    "band": [
+     1.4,
+     2.2
+    ],
+    "unit": "m/s",
+    "source": "GTA V on foot, ground speed from the paving's flow under the camera over 0.05 to 0.1 s, before he stops; 1 stretch (reading R18); walk or jog not certain",
+    "note": "estimate: 1 stretch",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W1_walk_s",
+    "value": 0.117,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W2_walk_stop_s",
+    "value": 0.117,
+    "band": [
+     0.6,
+     1.2
+    ],
+    "unit": "s",
+    "source": "GTA V on foot, from steady speed to standing, by the same ground flow; 1 stop (reading R18); the player's own easing of the stick is inside this number",
+    "note": "estimate: 1 stop",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W5_cam_flat_m",
+    "value": 5.245,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W5_cam_straight_m",
+    "value": 5.398,
+    "band": [
+     4.2,
+     5.6
+    ],
+    "unit": "m",
+    "source": "GTA V on foot, camera to the walking man, from his height on screen (1.75 m taken) and the focal length; 2 frames (readings R16, R17)",
+    "note": "estimate: 2 frames, below the method's five",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W6_cam_up_m",
+    "value": 2.774,
+    "band": [
+     1.8,
+     2.4
+    ],
+    "unit": "m",
+    "source": "GTA V on foot, camera height over the man's feet, from the horizon and his height on screen; 1 frame (reading R16)",
+    "note": "estimate: 1 frame",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W7_cam_follow_tau_walk_s",
+    "value": 0.103,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W8_hfov_walk_deg",
+    "value": 86.776,
+    "band": [
+     75,
+     82
+    ],
+    "unit": "deg",
+    "source": "GTA V and RDR2 on-foot camera, field of view across the frame; 5 frames by the two vanishing points (readings R11 to R15)",
+    "note": "measured: 5 frames, two games, median 79.1",
+    "standing": "measured",
+    "verdict": "outside",
+    "drill": "walk",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W4_run_mps",
+    "value": 5.5,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "run",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W1_run_s",
+    "value": 0.133,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "run",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W2_run_stop_s",
+    "value": 0.133,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "run",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W7_cam_follow_tau_run_s",
+    "value": 0.103,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "run",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W8_hfov_run_deg",
+    "value": 86.776,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "run",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W3_turn180_s",
+    "value": 0.233,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "turn",
+    "script": "feel-foot"
+   },
+   {
+    "id": "W3_face180_s",
+    "value": 0.3,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "turn",
+    "script": "feel-foot"
+   },
+   {
+    "id": "A_walk_25_mps",
+    "value": 0,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "left stick pushed 25% forward 2.5 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_walk_50_mps",
+    "value": 0.9,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "left stick pushed 50% forward 2.5 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_walk_75_mps",
+    "value": 1.112,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "left stick pushed 75% forward 2.5 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_walk_100_mps",
+    "value": 1.6,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "left stick pushed 100% forward 2.5 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_walk_share_25",
+    "value": 0,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "speed at 25% stick over speed at full stick",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_walk_share_50",
+    "value": 0.563,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "speed at 50% stick over speed at full stick",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_walk_share_75",
+    "value": 0.695,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "walk by stick",
+    "input": "speed at 75% stick over speed at full stick",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_25_dps",
+    "value": 12.717,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "right stick 25% to the right 1 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_50_dps",
+    "value": 58.134,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "right stick 50% to the right 1 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_75_dps",
+    "value": 103.552,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "right stick 75% to the right 1 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_100_dps",
+    "value": 148.969,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "right stick 100% to the right 1 s",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_share_25",
+    "value": 0.085,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "turn rate at 25% over full stick",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_share_50",
+    "value": 0.39,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "turn rate at 50% over full stick",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "A_camturn_share_75",
+    "value": 0.695,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "camera by stick",
+    "input": "turn rate at 75% over full stick",
+    "script": "feel-foot-analog"
+   },
+   {
+    "id": "C1_jab_s",
+    "value": 0.033,
+    "band": [
+     0,
+     0.1
+    ],
+    "unit": "s",
+    "source": "melee sheet C1, key to the blow starting",
+    "note": "estimate",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-jab",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C2_jab_contact_s",
+    "value": 0.267,
+    "band": [
+     0.25,
+     0.4
+    ],
+    "unit": "s",
+    "source": "melee sheet C2, jab start to contact",
+    "note": "real jab 0.36 s [READ]",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-jab",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C2_jab_recover_s",
+    "value": 0.317,
+    "band": [
+     0.2,
+     0.4
+    ],
+    "unit": "s",
+    "source": "melee sheet C2, jab recovery after contact, freeze not counted",
+    "note": "estimate",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-jab",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C3_jab_stop_s",
+    "value": 0.05,
+    "band": [
+     0.025,
+     0.05
+    ],
+    "unit": "s",
+    "source": "melee sheet C3, jab hit-stop",
+    "note": "estimate",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-jab",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C4_jab_react_s",
+    "value": 0.6,
+    "band": [
+     0.5,
+     0.7
+    ],
+    "unit": "s",
+    "source": "melee sheet C4, light reaction",
+    "note": "KCD2 study 14",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-jab",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C1_heavy_s",
+    "value": 0.017,
+    "band": [
+     0,
+     0.1
+    ],
+    "unit": "s",
+    "source": "melee sheet C1",
+    "note": "estimate",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C2_heavy_contact_s",
+    "value": 0.683,
+    "band": [
+     0.63,
+     0.85
+    ],
+    "unit": "s",
+    "source": "melee sheet C2, heavy start to contact",
+    "note": "KCD2 study 14",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C2_heavy_recover_s",
+    "value": 0.483,
+    "band": [
+     0.35,
+     0.5
+    ],
+    "unit": "s",
+    "source": "melee sheet C2, heavy recovery after contact",
+    "note": "KCD2 study 14",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C3_heavy_stop_s",
+    "value": 0.1,
+    "band": [
+     0.06,
+     0.12
+    ],
+    "unit": "s",
+    "source": "melee sheet C3, heavy hit-stop",
+    "note": "estimate",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C4_heavy_react_s",
+    "value": 1.133,
+    "band": [
+     0.9,
+     1.3
+    ],
+    "unit": "s",
+    "source": "melee sheet C4, heavy reaction",
+    "note": "KCD2 study 14",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C10_cam_m",
+    "value": 4.274,
+    "band": [
+     3.5,
+     5
+    ],
+    "unit": "m",
+    "source": "melee sheet C10, fight camera distance",
+    "note": "his 28 Oct pick; numbers estimate",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C10_foe_in_frame",
+    "value": 1,
+    "band": [
+     0.95,
+     1
+    ],
+    "unit": "share",
+    "source": "melee sheet C10, both men in frame",
+    "note": "his 28 Oct pick",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "C10_feet_in_frame",
+    "value": 1,
+    "band": [
+     0.9,
+     1
+    ],
+    "unit": "share",
+    "source": "melee sheet C10, the other man's feet in frame",
+    "note": "his 28 Oct pick",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "fists-heavy",
+    "script": "feel-fists"
+   },
+   {
+    "id": "M5_yaw63_s",
+    "value": 0.267,
+    "band": [
+     0.15,
+     0.25
+    ],
+    "unit": "s",
+    "source": "driving sheet M5 game set, turn rate to 63% after the key at speed",
+    "note": "provisional game band",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "cab-steer-keys",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M5_centre_s",
+    "value": 0.567,
+    "band": [
+     0.4,
+     0.9
+    ],
+    "unit": "s",
+    "source": "driving sheet M5 game set, self-centre to under 5%",
+    "note": "provisional game band",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "cab-steer-keys",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M5_yaw63_stick_s",
+    "value": 0.2,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "cab-steer-stick",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M5_centre_stick_s",
+    "value": 0.267,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "cab-steer-stick",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M10_behind_m",
+    "value": 5.507,
+    "band": [
+     5.8,
+     7.1
+    ],
+    "unit": "m",
+    "source": "GTA V chase camera, camera behind the car's centre, from the car's width on screen (Bravado Buffalo, about 1.905 m wide); 5 frames (readings R6 to R10)",
+    "note": "measured: 5 frames, one game, median 6.3",
+    "standing": "measured",
+    "verdict": "outside",
+    "drill": "cab-camera",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M10_height_m",
+    "value": 1.81,
+    "band": [
+     1.65,
+     2
+    ],
+    "unit": "m",
+    "source": "GTA V chase camera, camera height over the road, from the roof's place below the horizon; 5 frames (readings R6 to R10)",
+    "note": "measured: 5 frames, one game, median 1.82",
+    "standing": "measured",
+    "verdict": "inside",
+    "drill": "cab-camera",
+    "input": "camera height over the yard (level at 0.01 m)",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M10_lag_s",
+    "value": 0.162,
+    "band": [
+     0.1,
+     0.25
+    ],
+    "unit": "s",
+    "source": "driving sheet M10 game set, position lag",
+    "note": "provisional game band",
+    "standing": "estimate",
+    "verdict": "inside",
+    "drill": "cab-camera",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M10_hfov0_deg",
+    "value": 62,
+    "band": [
+     75,
+     83
+    ],
+    "unit": "deg",
+    "source": "GTA V chase camera, field of view across the frame at low speed in town; 5 frames by the two vanishing points (FEEL-REFS-2026-12-17.md, readings R1 to R5)",
+    "note": "measured: 5 frames, one game, median 77.6",
+    "standing": "measured",
+    "verdict": "outside",
+    "drill": "cab-camera",
+    "script": "feel-cab"
+   },
+   {
+    "id": "M10_hfov30_deg",
+    "value": 68.486,
+    "band": [
+     76,
+     86
+    ],
+    "unit": "deg",
+    "source": "GTA V chase camera while moving; the speed of each frame is not known, so this is the low-speed band, never narrower, widened upward",
+    "note": "estimate: no frame at a known 30 mph",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "cab-camera",
+    "script": "feel-cab"
+   },
+   {
+    "id": "A_steer_25_dps",
+    "value": 8.408,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "left stick 25% right 1 s, coasting at about 8.4 m/s",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_steer_50_dps",
+    "value": 39.255,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "left stick 50% right 1 s, coasting at about 8.1 m/s",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_steer_75_dps",
+    "value": 56.24,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "left stick 75% right 1 s, coasting at about 7.7 m/s",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_steer_100_dps",
+    "value": 59.927,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "left stick 100% right 1 s, coasting at about 7.6 m/s",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_steer_share_25",
+    "value": 0.14,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "turn rate at 25% stick over full stick",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_steer_share_50",
+    "value": 0.655,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "turn rate at 50% stick over full stick",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_steer_share_75",
+    "value": 0.938,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "steer by stick",
+    "input": "turn rate at 75% stick over full stick",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_25_mps",
+    "value": 6.996,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "throttle by R2",
+    "input": "R2 pressed 25% of its travel 2 s from rest: speed reached",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_50_mps",
+    "value": 6.996,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "throttle by R2",
+    "input": "R2 pressed 50% of its travel 2 s from rest: speed reached",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_75_mps",
+    "value": 7.061,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "throttle by R2",
+    "input": "R2 pressed 75% of its travel 2 s from rest: speed reached",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_100_mps",
+    "value": 7.061,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "throttle by R2",
+    "input": "R2 pressed 100% of its travel 2 s from rest: speed reached",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_share_25",
+    "value": 0.991,
+    "band": [
+     0.1,
+     0.4
+    ],
+    "unit": "share",
+    "source": "his brief of 17 Dec: R2 proportional, as in GTA (a quarter press about a quarter of the pull)",
+    "note": "estimate from the brief",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "throttle by R2",
+    "input": "speed after 2 s at 25% R2 over full R2",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_share_50",
+    "value": 0.991,
+    "band": [
+     0.35,
+     0.65
+    ],
+    "unit": "share",
+    "source": "his brief of 17 Dec: half R2 about half throttle, as in GTA",
+    "note": "estimate from the brief",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "throttle by R2",
+    "input": "speed after 2 s at 50% R2 over full R2",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_thr_share_75",
+    "value": 1,
+    "band": [
+     0.6,
+     0.9
+    ],
+    "unit": "share",
+    "source": "his brief of 17 Dec: R2 proportional, as in GTA",
+    "note": "estimate from the brief",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "throttle by R2",
+    "input": "speed after 2 s at 75% R2 over full R2",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_25_mps2",
+    "value": 6.619,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "brake by L2",
+    "input": "L2 pressed 25% 1 s from about 12.2 m/s: speed lost a second",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_50_mps2",
+    "value": 6.619,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "brake by L2",
+    "input": "L2 pressed 50% 1 s from about 12.2 m/s: speed lost a second",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_75_mps2",
+    "value": 6.619,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "brake by L2",
+    "input": "L2 pressed 75% 1 s from about 12.2 m/s: speed lost a second",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_100_mps2",
+    "value": 6.619,
+    "verdict": "no reference yet",
+    "standing": "no reference yet",
+    "drill": "brake by L2",
+    "input": "L2 pressed 100% 1 s from about 12.2 m/s: speed lost a second",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_share_25",
+    "value": 1,
+    "band": [
+     0.1,
+     0.4
+    ],
+    "unit": "share",
+    "source": "his brief of 17 Dec: L2 proportional, as in GTA",
+    "note": "estimate from the brief",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "brake by L2",
+    "input": "braking at 25% L2 over full L2",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_share_50",
+    "value": 1,
+    "band": [
+     0.35,
+     0.65
+    ],
+    "unit": "share",
+    "source": "his brief of 17 Dec: half L2 about half braking, as in GTA",
+    "note": "estimate from the brief",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "brake by L2",
+    "input": "braking at 50% L2 over full L2",
+    "script": "feel-cab-analog"
+   },
+   {
+    "id": "A_brk_share_75",
+    "value": 1,
+    "band": [
+     0.6,
+     0.9
+    ],
+    "unit": "share",
+    "source": "his brief of 17 Dec: L2 proportional, as in GTA",
+    "note": "estimate from the brief",
+    "standing": "estimate",
+    "verdict": "outside",
+    "drill": "brake by L2",
+    "input": "braking at 75% L2 over full L2",
+    "script": "feel-cab-analog"
+   }
+  ],
+  "notes": [],
+  "drills": [
+   {
+    "drill": "engine heard",
+    "steps": "Corners' start, R2 held from rest up the yard, braked at its end; the note the game sets on car_engine read each logic step, the gear changes from the drive log",
+    "frames": 519
+   },
+   {
+    "drill": "walk",
+    "steps": "still 0.5 s, hold W 3 s, let go 1.5 s",
+    "frames": 302
+   },
+   {
+    "drill": "run",
+    "steps": "still 0.5 s, hold Shift and W 4 s, let go of W 1.5 s",
+    "frames": 362
+   },
+   {
+    "drill": "turn",
+    "steps": "hold Shift and W 1.5 s, then S instead of W (between the same two steps) 2.5 s",
+    "frames": 241
+   },
+   {
+    "drill": "walk by stick",
+    "steps": "left stick forward at 25, 50, 75 and 100% of its travel, 2.5 s each (speed over the last 1.5 s)",
+    "frames": 600
+   },
+   {
+    "drill": "camera by stick",
+    "steps": "right stick at 25, 50, 75 and 100% to the right, 1 s each (rate over the last two thirds)",
+    "frames": 240
+   },
+   {
+    "drill": "fists-jab",
+    "steps": "test setup: a new week's street (Frank as it starts him, carrying what it gives him); one man of the crowd put 1.0 m in front of him, made to stand still, the fight set on at the striking rung; 1 s still, tap J, 2.5 s",
+    "frames": 212
+   },
+   {
+    "drill": "fists-heavy",
+    "steps": "test setup: a new week's street (Frank as it starts him, carrying what it gives him); one man of the crowd put 1.0 m in front of him, made to stand still, the fight set on at the striking rung; 1 s still, tap U, 2.5 s",
+    "frames": 211
+   },
+   {
+    "drill": "cab-steer-keys",
+    "steps": "test setup: Reset to the yard's start, the throttle held to about 9 m/s, then let go (coasting): 0.5 s straight, hold D 1 s, let go 1.5 s (speed at the turn 9.6 m/s)",
+    "frames": 181
+   },
+   {
+    "drill": "cab-steer-stick",
+    "steps": "test setup: Reset to the yard's start, the throttle held to about 9 m/s, then let go (coasting): 0.5 s straight, left stick full right 1 s, let go 1.5 s (speed at the turn 9.6 m/s)",
+    "frames": 181
+   },
+   {
+    "drill": "cab-camera",
+    "steps": "Reset to the yard's start, still 2 s, then W held straight up the yard (80 m) and braked at its end; at speed means 12.1 to 16.8 m/s (148 steps there)",
+    "frames": 616
+   },
+   {
+    "drill": "steer by stick",
+    "steps": "Reset, R2 held to about 8 m/s, let go, then the left stick right at 25, 50, 75 and 100% for 1 s (rate over its last two thirds)",
+    "frames": 240
+   },
+   {
+    "drill": "throttle by R2",
+    "steps": "Reset, then R2 at 25, 50, 75 and 100% of its travel for 2 s from rest (the speed reached)",
+    "frames": 480
+   },
+   {
+    "drill": "brake by L2",
+    "steps": "Reset, R2 full to about 12 m/s, let go, then L2 at 25, 50, 75 and 100% for 1 s (speed lost)",
+    "frames": 480
+   }
+  ]
+ },
+ "engine": {
+  "steps": 399,
+  "silent": 0,
+  "changes": 3,
+  "perChange": [
+   {
+    "step": 314,
+    "gear": 2,
+    "dip": true,
+    "drop": 0.039
+   },
+   {
+    "step": 481,
+    "gear": 3,
+    "dip": true,
+    "drop": 0.014
+   },
+   {
+    "step": 569,
+    "gear": 2,
+    "dip": true,
+    "drop": 0.037
+   }
+  ],
+  "rise": 7.352941176470588
+ },
+ "camera": [],
+ "perf": [
+  {
+   "script": "b3-corners",
+   "stepMed": 0.4,
+   "stepMax": 4.2,
+   "stepSpikes": 0,
+   "drawMed": 4.7,
+   "drawP99": 13113.6,
+   "drawMax": 13113.6
+  },
+  {
+   "script": "b3-handbrake",
+   "stepMed": 0.4,
+   "stepMax": 4.8,
+   "stepSpikes": 0,
+   "drawMed": 5.7,
+   "drawP99": 22059.7,
+   "drawMax": 22059.7
+  },
+  {
+   "script": "b3-wet-and-dry",
+   "stepMed": 0.3,
+   "stepMax": 3.9,
+   "stepSpikes": 0,
+   "drawMed": 5,
+   "drawP99": 18896.9,
+   "drawMax": 18896.9
+  },
+  {
+   "script": "b3-chase",
+   "stepMed": 0.3,
+   "stepMax": 4,
+   "stepSpikes": 0,
+   "drawMed": 5.4,
+   "drawP99": 18736.3,
+   "drawMax": 18736.3
+  },
+  {
+   "script": "b3-fare-stop",
+   "stepMed": 0.2,
+   "stepMax": 4.8,
+   "stepSpikes": 0,
+   "drawMed": 5.6,
+   "drawP99": 18343.7,
+   "drawMax": 18343.7
+  },
+  {
+   "script": "b3-quay-edge",
+   "stepMed": 0.4,
+   "stepMax": 4.4,
+   "stepSpikes": 0,
+   "drawMed": 5.7,
+   "drawP99": 20826.4,
+   "drawMax": 20826.4
+  },
+  {
+   "script": "b3-take-a-parked-car",
+   "stepMed": 0.2,
+   "stepMax": 8.5,
+   "stepSpikes": 0,
+   "drawMed": 5.9,
+   "drawP99": 17894.9,
+   "drawMax": 17894.9
+  },
+  {
+   "script": "b3-engine-heard",
+   "stepMed": 0.3,
+   "stepMax": 4.9,
+   "stepSpikes": 0,
+   "drawMed": 6.3,
+   "drawP99": 24145.4,
+   "drawMax": 24145.4
+  },
+  {
+   "script": "feel-foot",
+   "stepMed": 0.1,
+   "stepMax": 6.2,
+   "stepSpikes": 0,
+   "drawMed": 6.1,
+   "drawP99": 28147.2,
+   "drawMax": 28147.2
+  },
+  {
+   "script": "feel-foot-analog",
+   "stepMed": 0.1,
+   "stepMax": 4.3,
+   "stepSpikes": 0,
+   "drawMed": 6.2,
+   "drawP99": 28195.6,
+   "drawMax": 28195.6
+  },
+  {
+   "script": "feel-fists",
+   "stepMed": 0.1,
+   "stepMax": 7.5,
+   "stepSpikes": 0,
+   "drawMed": 9.1,
+   "drawP99": 23316.3,
+   "drawMax": 23316.3
+  },
+  {
+   "script": "feel-cab",
+   "stepMed": 0.3,
+   "stepMax": 4.7,
+   "stepSpikes": 0,
+   "drawMed": 6.3,
+   "drawP99": 44285.1,
+   "drawMax": 44285.1
+  },
+  {
+   "script": "feel-cab-analog",
+   "stepMed": 0.4,
+   "stepMax": 4.6,
+   "stepSpikes": 0,
+   "drawMed": 5.8,
+   "drawP99": 39470.2,
+   "drawMax": 51149.5
+  }
+ ],
+ "model": {
+  "on": false,
+  "stub": false,
+  "budget": 10,
+  "usd": 0,
+  "calls": 0,
+  "errors": [],
+  "stopped": null,
+  "byModel": {},
+  "tokens": {
+   "in": 0,
+   "out": 0
+  }
+ },
+ "estimate": {
+  "frames": 77,
+  "screenUsd": 0.98,
+  "confirmUsd": 1.18,
+  "verdictUsd": 0.04,
+  "freeUsdPerMinute": 0.71,
+  "totalWith3MinFreePlay": 4.33
+ },
+ "scripts": [
+  {
+   "name": "b3-corners",
+   "device": "pad",
+   "steps": 411,
+   "trips": 139,
+   "notes": [
+    "Corners: complete in 4.9 s by its cues on the pad"
+   ]
+  },
+  {
+   "name": "b3-handbrake",
+   "device": "pad",
+   "steps": 335,
+   "trips": 81,
+   "notes": [
+    "Handbrake: complete in 3.6 s by its cues on the pad"
+   ]
+  },
+  {
+   "name": "b3-wet-and-dry",
+   "device": "pad",
+   "steps": 398,
+   "trips": 107,
+   "notes": [
+    "Wet and dry: complete in 4.6 s by its cues on the pad",
+    "Wet and dry: 246 moving rows, 121 at wetness 0.4 and 125 at 1.0; 0 off the grip rule"
+   ]
+  },
+  {
+   "name": "b3-chase",
+   "device": "pad",
+   "steps": 400,
+   "trips": 104,
+   "notes": [
+    "Chase: complete in 4.6 s by its cues on the pad",
+    "Chase: the police car came within 12.2 m of the cab"
+   ]
+  },
+  {
+   "name": "b3-fare-stop",
+   "device": "pad",
+   "steps": 533,
+   "trips": 174,
+   "notes": [
+    "Fare stop: complete in 6.8 s by its cues on the pad"
+   ]
+  },
+  {
+   "name": "b3-quay-edge",
+   "device": "pad",
+   "steps": 398,
+   "trips": 102,
+   "notes": [
+    "Quay edge: complete in 4.5 s by its cues on the pad"
+   ]
+  },
+  {
+   "name": "b3-take-a-parked-car",
+   "device": "pad",
+   "steps": 706,
+   "trips": 105,
+   "notes": [
+    "took the saloon (open); seated in yard_parked_open; it moved 9.9 m on 2 s of R2"
+   ]
+  },
+  {
+   "name": "b3-engine-heard",
+   "device": "pad",
+   "steps": 570,
+   "trips": 75,
+   "notes": [
+    "engine: 3 gear changes; the note climbed 635% in first gear; drops at the changes 4%, 1%, 4%; dips heard 3 of 3"
+   ]
+  },
+  {
+   "name": "feel-foot",
+   "device": "keyboard",
+   "steps": 1468,
+   "trips": 127,
+   "notes": []
+  },
+  {
+   "name": "feel-foot-analog",
+   "device": "pad",
+   "steps": 1579,
+   "trips": 159,
+   "notes": []
+  },
+  {
+   "name": "feel-fists",
+   "device": "keyboard",
+   "steps": 1720,
+   "trips": 0,
+   "notes": []
+  },
+  {
+   "name": "feel-cab",
+   "device": "keyboard",
+   "steps": 1667,
+   "trips": 164,
+   "notes": []
+  },
+  {
+   "name": "feel-cab-analog",
+   "device": "pad",
+   "steps": 3618,
+   "trips": 365,
+   "notes": []
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+## Sheets 1 to 10
+- q1-b3/pictures/P01-prompt-wrong-buttons.jpg: the "Get out" prompt shows a gamepad A button in a keyboard game and sits stuck on the cab's boot over the number plate.
+- q1-b3/pictures/P02-prompt-wrong-buttons.jpg: the "Get out" prompt shows a gamepad A button while the banner gives keyboard keys, and it covers the boot and number plate.
+- q1-b3/pictures/P03-list-never-say.jpg: a gamepad "A Get out" prompt sits on the boot while the banner says to hold W and accelerate.
+- q1-b3/pictures/P04-prompt-wrong-buttons.jpg: the "Get out" prompt shows a gamepad A button while the banner gives keyboard keys, and it covers the number plate.
+- q1-b3/pictures/P07-prompt-wrong-buttons.jpg: the banner says "Turn left" but the cab is clearly heading off to the right.
+- q1-b3/pictures/P08-list-never-say.jpg: the banner says "Turn left" but the cab is clearly heading off to the right.
+- q1-b3/pictures/P09-prompt-wrong-buttons.jpg: the "Get out" prompt shows a gamepad A button while the banner says to hold W, and it sits on the boot.
+- q1-b3/pictures/P10-list-never-say.jpg: the "Get out" prompt shows a gamepad A button while the banner says to hold W, and it sits on the boot.
+- q1-b3/pictures/P11-prompt-wrong-buttons.jpg: the banner says "Handbrake turn" but the cab is going dead straight.
+- q1-b3/pictures/P12-list-never-say.jpg: the banner says "Handbrake turn" but the cab is going dead straight.
+- q1-b3/pictures/P13-prompt-wrong-buttons.jpg: the banner says to drive on but a gamepad "A Get out" prompt is stuck on the boot.
+- q1-b3/pictures/P14-list-never-say.jpg: the banner says to drive on but a gamepad "A Get out" prompt is stuck on the boot.
+- q1-b3/pictures/P17-prompt-wrong-buttons.jpg: the banner talks about "the police car behind" but there is no police car anywhere, and a gamepad "A Get out" prompt shows instead.
+- q1-b3/pictures/P18-list-never-say.jpg: the banner talks about "the police car behind" but there is no police car, and a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/pictures/P19-prompt-wrong-buttons.jpg: the banner says "Chase: Keep ahead" but there is nobody to keep ahead of, just an empty yard.
+- q1-b3/pictures/P20-list-never-say.jpg: the banner says "Chase: Keep ahead" but there is no pursuer in sight.
+- q1-b3/pictures/P21-prompt-wrong-buttons.jpg: the banner says to press E but the prompt shows a gamepad A, and "car two" makes no sense with only one car there.
+- q1-b3/pictures/P22-prompt-wrong-buttons.jpg: the banner says to press E but the prompt shows a gamepad A, and "Get in car two" is confusing with only one car.
+- q1-b3/pictures/P23-list-never-say.jpg: the banner says to press E but the prompt shows a gamepad A, and "car two" is confusing.
+- q1-b3/pictures/P24-prompt-wrong-buttons.jpg: the banner says to press E but the prompt shows a gamepad A, and "car two" is confusing.
+- q1-b3/pictures/P25-prompt-wrong-buttons.jpg: the banner says "Drive off" but a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/pictures/P26-list-never-say.jpg: the banner says "Drive off" but a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/pictures/P27-prompt-wrong-buttons.jpg: the banner says to press F to get out but no get-out prompt appears.
+- q1-b3/pictures/P28-list-never-say.jpg: the banner says to press F to get out but no get-out prompt appears.
+- q1-b3/pictures/P29-prompt-wrong-buttons.jpg: the banner says to drive toward the quay edge but there is no quay or water, just flat tarmac, plus a gamepad "A Get out" prompt.
+- q1-b3/pictures/P30-list-never-say.jpg: the banner says "Drive toward the quay edge" but there is no quay in sight, plus a gamepad "A Get out" prompt.
+- q1-b3/pictures/P31-prompt-wrong-buttons.jpg: the banner says "Brake before the water" but there is no water anywhere.
+- q1-b3/pictures/P32-list-never-say.jpg: the banner says "Brake before the water" but there is no water anywhere.
+- q1-b3/pictures/P33-prompt-wrong-buttons.jpg: the get-out key here is E, but the banner elsewhere says F, and the prompt covers the number plate.
+- q1-b3/pictures/P34-list-never-say.jpg: the get-out key here is E, but the fare stop says F, and the prompt covers the number plate.
+- q1-b3/pictures/P35-prompt-wrong-buttons.jpg: "Get in the parked car" shows a gamepad A button in a keyboard game, and the brown car behind seems to be pushed into the green one.
+- q1-b3/pictures/P36-camera-jump.jpg: a gamepad "A Get out" prompt covers the plate, and a dark car is cut off by the left edge, right up against the camera.
+- q1-b3/keyframes/b3-chase-000.jpg: on the title menu the "How the town watches" button is wider than the rest and out of line, and the blurb's last word "on." is cut off at the bottom.
+- q1-b3/keyframes/b3-chase-001.jpg: the chase says "the police car behind" but there is no police car, and an "E Get out" prompt shows while you are told to drive off.
+- q1-b3/keyframes/b3-chase-002.jpg: no police car anywhere in the chase, and an "E Get out" prompt sits on the boot.
+- q1-b3/keyframes/b3-chase-003.jpg: the banner promises a police car behind but the yard is empty.
+- q1-b3/keyframes/b3-chase-004.jpg: "Chase: Keep ahead" with no pursuer anywhere.
+- q1-b3/keyframes/b3-chase-005.jpg: "Chase: complete" but no chase ever happened, as no police car ever appeared.
+- q1-b3/keyframes/b3-chase-006.jpg: the chase restarts with no police car, and now the "Get out" prompt shows a gamepad A instead of E.
+- q1-b3/keyframes/b3-corners-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-corners-001.jpg: an "E Get out" prompt sits on the boot over the plate while the banner says to hold W.
+- q1-b3/keyframes/b3-corners-002.jpg: an "E Get out" prompt sits on the boot over the plate while the banner says to hold W.
+- q1-b3/keyframes/b3-corners-003.jpg: the banner says "Turn right" but the cab is going straight.
+- q1-b3/keyframes/b3-corners-004.jpg: the banner says "Turn right" but the cab is going straight.
+- q1-b3/keyframes/b3-corners-005.jpg: the banner says "Turn left" but the cab is heading to the right.
+- q1-b3/keyframes/b3-corners-007.jpg: the "Get out" prompt now shows a gamepad A, where the same lab showed E a moment earlier.
+- q1-b3/keyframes/b3-engine-heard-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-engine-heard-002.jpg: the banner says "Turn right" but the cab is going straight.
+- q1-b3/keyframes/b3-engine-heard-003.jpg: the banner says "Turn right" but the cab is going straight on cobbles.
+- q1-b3/keyframes/b3-fare-stop-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-fare-stop-001.jpg: "Get in car two" is confusing with only one car in the yard.
+- q1-b3/keyframes/b3-fare-stop-002.jpg: "Get in car two" is confusing with only one car in the yard.
+- q1-b3/keyframes/b3-fare-stop-003.jpg: the banner says "Drive off" but a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/keyframes/b3-fare-stop-004.jpg: the banner says "Drive off" but a gamepad "A Get out" prompt sits on the boot.
+
+## Sheets 11 to 20
+- q1-b3/keyframes/b3-fare-stop-006.jpg: a gamepad "A Get out" prompt sits right over the number plate and hides it completely.
+- q1-b3/keyframes/b3-fare-stop-007.jpg: it says "Fare stop: complete" but no fare ever appeared, and "by the driver's door" shows while the man stands at the cab's left side, which is the passenger side.
+- q1-b3/keyframes/b3-handbrake-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-handbrake-001.jpg: an "E Get out" prompt is stuck on the boot over the plate while the banner says to accelerate.
+- q1-b3/keyframes/b3-handbrake-002.jpg: an "E Get out" prompt is stuck on the boot over the plate while the banner says to accelerate.
+- q1-b3/keyframes/b3-handbrake-004.jpg: the banner says "Handbrake turn" but the cab is going dead straight.
+- q1-b3/keyframes/b3-quay-edge-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-quay-edge-001.jpg: the banner says to drive toward the quay edge but there is no quay or water, and an "E Get out" prompt covers the plate.
+- q1-b3/keyframes/b3-quay-edge-002.jpg: the banner says to drive toward the quay edge but there is no quay or water, and an "E Get out" prompt covers the plate.
+- q1-b3/keyframes/b3-quay-edge-003.jpg: the banner says to drive toward the quay edge but there is only open tarmac.
+- q1-b3/keyframes/b3-quay-edge-004.jpg: the banner says "Brake before the water" but there is no water anywhere.
+- q1-b3/keyframes/b3-quay-edge-005.jpg: it says "Quay edge: complete" but no quay was ever shown, and a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/keyframes/b3-quay-edge-006.jpg: the banner says to drive toward the quay edge but there is no quay, and a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/keyframes/b3-take-a-parked-car-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-take-a-parked-car-001.jpg: "Get in car two" (gamepad A) is confusing with three cars on screen, the cab's roof is jammed into the bottom-right corner of the camera, and the brown car is pushed into the green one.
+- q1-b3/keyframes/b3-take-a-parked-car-002.jpg: "Get in the parked car" shows a gamepad A in a keyboard game, and the brown car behind overlaps the green one.
+- q1-b3/keyframes/b3-take-a-parked-car-003.jpg: the man's body passes through the green car's open door and side, and the brown car overlaps the green one.
+- q1-b3/keyframes/b3-take-a-parked-car-004.jpg: a dark car is cut off by the left edge right against the camera, and the banner still just says "Driving yard".
+- q1-b3/keyframes/b3-take-a-parked-car-005.jpg: a gamepad "A Get out" prompt covers the stolen car's number plate.
+- q1-b3/keyframes/b3-wet-and-dry-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/b3-wet-and-dry-001.jpg: the banner says to drive on but an "E Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/b3-wet-and-dry-002.jpg: the banner says to drive on but an "E Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/b3-wet-and-dry-006.jpg: the banner says to drive on but a gamepad "A Get out" prompt sits on the boot.
+- q1-b3/keyframes/feel-cab-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/feel-cab-001.jpg: an "E Get out" prompt sits on the boot over the number plate.
+- q1-b3/keyframes/feel-cab-002.jpg: the cab leans over hard and its rear left corner digs into the tarmac.
+- q1-b3/keyframes/feel-cab-003.jpg: a gamepad "A Get out" prompt sits on the boot, where the frame before showed E.
+- q1-b3/keyframes/feel-cab-005.jpg: the yard's edge shows on the right as a flat cut-off slab, with a lone building floating out beyond it.
+- q1-b3/keyframes/feel-cab-006.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/feel-cab-analog-001.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-002.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-004.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-007.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-008.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-009.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-012.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-014.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-016.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-b3/keyframes/feel-cab-analog-018.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+
+## Sheets 21 to 30
+- q1-b3/keyframes/feel-fists-001.jpg: this is the fist-fight lab, but it shows only an empty flyover of the pier, with no fighters, no HUD and nothing to explain why.
+- q1-b3/keyframes/feel-fists-002.jpg: the fist-fight lab shows a pier flyover with no fight and no on-screen explanation.
+- q1-b3/keyframes/feel-fists-003.jpg: the camera clips right through the ferry's wheelhouse and railings in the foreground, and there is still no fight.
+- q1-b3/keyframes/feel-fists-004.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-b3/keyframes/feel-fists-005.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-b3/keyframes/feel-fists-006.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-b3/keyframes/feel-fists-007.jpg: "THE NEWSAGENT: Mind the step" is spoken with nobody anywhere near, and there is no opponent in this fists lab.
+- q1-b3/keyframes/feel-fists-008.jpg: a brown parcel or case sticks out sideways through the man's shoulder, and there is no one to fight.
+- q1-b3/keyframes/feel-fists-009.jpg: a brown parcel or case sticks out sideways through the man's shoulder, and there is no one to fight.
+- q1-b3/keyframes/feel-foot-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/feel-foot-001.jpg: "Get in car two" uses a gamepad A, and which car is "two" is unclear with two cars on screen.
+- q1-b3/keyframes/feel-foot-002.jpg: "Get in car two" is unclear, the cab is half cut off by the bottom-right corner, and a second car is cut off on the left.
+- q1-b3/keyframes/feel-foot-analog-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-b3/keyframes/feel-foot-analog-001.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear.
+- q1-b3/keyframes/feel-foot-analog-002.jpg: "Get in car two" shows a gamepad A, and the cab is cut off by the bottom-right corner.
+- q1-b3/keyframes/feel-foot-analog-003.jpg: "Get in car two" shows a gamepad A, and the cab is cut off by the bottom-right corner.
+- q1-b3/keyframes/feel-foot-analog-004.jpg: the cab is jammed into the bottom-right corner, cut in half with its roof sign chopped off.
+- q1-drive/pictures/P01-prompt-wrong-buttons.jpg: a gamepad "A Get out" prompt floats over the cab's boot in a keyboard game.
+- q1-drive/pictures/P02-prompt-wrong-buttons.jpg: a gamepad "A Get out" prompt floats over the cab's boot in a keyboard game.
+- q1-drive/pictures/P03-list-never-say.jpg: a gamepad "A Get out" prompt floats over the cab's boot in a keyboard game.
+- q1-drive/pictures/P04-prompt-wrong-buttons.jpg: a gamepad "A Get out" prompt is pinned on the cab's rear door.
+- q1-drive/pictures/P05-height-jump.jpg: the cab's bonnet is buried inside a giant plant pot that is bigger than the car.
+- q1-drive/pictures/P06-prompt-wrong-buttons.jpg: the camera is stuck facing a blank dark brick wall with no man or car in view, yet a gamepad "Get in car two" prompt shows.
+- q1-drive/pictures/P07-prompt-wrong-buttons.jpg: the cab is tipped nose-up with its near front wheel pressed into the cobbles, the man's head pokes up behind its roof, and the prompt shows a gamepad A.
+- q1-drive/pictures/P08-cab-under-ground.jpg: the cab's wheels sink into the cobbles, so the tyre bottoms are hidden below the ground.
+- q1-drive/pictures/P09-too-dark.jpg: the whole screen is a dark brick wall, with no man or car visible, just a floating "Get in car two" prompt.
+- q1-drive/pictures/P10-cannot-get-in.jpg: the cab is sliced off by the left edge, and no get-in prompt shows even though he has just walked away from it.
+- q1-drive/pictures/P11-camera-jump.jpg: the man merges into the cab's near-side door, which is the passenger side, while the prompt says "by the driver's door".
+- q1-drive/pictures/P12-prompt-wrong-buttons.jpg: the Driving Yard menu text ("Six drills in the driving study's car on the yard's hardstanding... Nothing here is a deed") reads garbled and confusing.
+- q1-drive/pictures/P13-words-overlap.jpg: the Driving Yard menu text is garbled jargon ("driving study's car", "Nothing here is a deed"), and the banner is still showing behind the menu.
+- q1-drive/pictures/P14-list-never-say.jpg: the Driving Yard menu sits off to the left and its text is garbled jargon about "the driving study's car" and "deeds".
+- q1-drive/pictures/P15-height-jump.jpg: a gamepad "A Get out" prompt sits on the boot over the number plate.
+- q1-drive/pictures/P17-height-jump.jpg: a gamepad "A Get out" prompt sits on the boot over the number plate.
+- q1-drive/pictures/P18-height-jump.jpg: the camera sits almost on the cab's boot, so only the roof sign and rear window show, and a bicycle balances on top of a wall in the background.
+- q1-drive/pictures/P19-cab-under-ground.jpg: the cab tilts nose-up and its rear bumper sinks below the cobbles.
+- q1-drive/pictures/P20-cab-under-ground.jpg: the cab is tilted with its rear sunk into the ground, and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/pictures/P21-height-jump.jpg: the cab is buried in the cobbles with only its roof showing, and a white piece of bumper pokes up through the ground near the camera.
+- q1-drive/pictures/P22-height-jump.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/pictures/P24-cab-under-ground.jpg: the cab's back end sinks through the kerb and pavement, and its side passes into the wall.
+- q1-drive/pictures/P25-cab-in-solid.jpg: the cab is driven into the brick wall with dustbins passing through its bonnet, and the camera is jammed against the windscreen.
+- q1-drive/pictures/P26-camera-jump.jpg: the camera is jammed against the cab's boot with the number plate cut off, and dustbins stick through the cab's side.
+- q1-drive/pictures/P27-too-dark.jpg: the cab stands on its nose, stuck halfway into the brick wall, showing only its black underside.
+- q1-drive/pictures/P28-cab-floating.jpg: the cab hangs vertically in the brick wall, floating above the pavement.
+- q1-drive/pictures/P29-height-jump.jpg: the camera is pressed against the cab's side window, the roof sign scrapes the wall, and a gamepad "A Get out" prompt floats on the door.
+- q1-drive/pictures/P30-height-jump.jpg: the subtitle says the cab hit something and has a dented wing, but there is nothing near it and the cab looks spotless, plus a gamepad "A Get out" prompt.
+- q1-drive/pictures/P31-height-jump.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-basics-keys-000.jpg: in the Labs menu the "Walking and camera" tab overlaps "Driving yard", it says "Five labs" but lists six, and three show "(not built yet)" placeholders.
+- q1-drive/keyframes/drive-basics-keys-002.jpg: an "E Get out" prompt sits on the boot over the plate.
+
+## Sheets 31 to 40
+- q1-drive/keyframes/drive-basics-keys-004.jpg: an "E Get out" prompt sits on the boot over the plate, and the cab is tilted.
+- q1-drive/keyframes/drive-basics-pad-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/drive-basics-pad-001.jpg: an "E Get out" prompt sits on the boot over the plate, but this is the gamepad run.
+- q1-drive/keyframes/drive-camera-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/drive-camera-001.jpg: a gamepad "A Get out" prompt is pinned on the cab's rear door.
+- q1-drive/keyframes/drive-edges-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/drive-edges-007.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-014.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-016.jpg: the subtitle says the cab hit a wall and dented a wing, but the cab is unmarked, and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-017.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-018.jpg: the subtitle names "Tom", who is never introduced, and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-019.jpg: the "A Get out" prompt half covers the number plate, and the subtitle names an unexplained "Tom".
+- q1-drive/keyframes/drive-edges-020.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-024.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-025.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-026.jpg: the gamepad "A Get out" prompt covers half the number plate.
+- q1-drive/keyframes/drive-edges-027.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-028.jpg: the yard runs out into a featureless grey void, with one lone hut hanging at the right edge.
+- q1-drive/keyframes/drive-edges-029.jpg: the yard runs out into a featureless grey void, with one lone hut and a raised slab edge hanging at the right.
+- q1-drive/keyframes/drive-edges-030.jpg: the cab drives on an endless cobbled plain into blank grey fog, with nothing on the horizon.
+- q1-drive/keyframes/drive-edges-031.jpg: the cab drives on an endless cobbled plain into blank grey fog, with nothing on the horizon.
+- q1-drive/keyframes/drive-edges-034.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-036.jpg: the subtitle says "The cab hits a parked car" but there is no parked car anywhere.
+- q1-drive/keyframes/drive-edges-040.jpg: the gamepad "A Get out" prompt hides the number plate completely.
+- q1-drive/keyframes/drive-edges-041.jpg: the camera has dropped onto the cab's roof, looking down at the rear window, with the rest of the car out of view.
+
+## Sheets 41 to 50
+- q1-drive/keyframes/drive-edges-045.jpg: a bicycle balances in mid-air on top of the yard wall.
+- q1-drive/keyframes/drive-edges-046.jpg: a big bicycle is perched on top of the yard wall as if floating.
+- q1-drive/keyframes/drive-edges-047.jpg: a bicycle floats on top of the yard wall, and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-048.jpg: the camera has dropped onto the cab's roof, so the rear window fills the screen and the car is cut off.
+- q1-drive/keyframes/drive-edges-051.jpg: the subtitle says the wing is dented but the cab is spotless, and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-054.jpg: the subtitle says "The cab hits something" but nothing is touching it, and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-055.jpg: the subtitle names an unexplained "Tom", and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-056.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-057.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-058.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-059.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-060.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-061.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-062.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-063.jpg: the green car's nose passes into the cab's front wing instead of crumpling against it.
+- q1-drive/keyframes/drive-edges-064.jpg: the subtitle says "The cab hits a parked car" but there is no parked car in sight.
+- q1-drive/keyframes/drive-edges-066.jpg: the "A Get out" prompt has slid sideways over the rear light, and the "dented wing" subtitle doesn't match the unmarked cab.
+- q1-drive/keyframes/drive-edges-067.jpg: the subtitle says "The cab hits a wall" but the cab is in the open with no wall anywhere near.
+- q1-drive/keyframes/drive-edges-069.jpg: the cab is tipped over sideways on the kerb, with its bumper skirt sticking out like a blade, and the prompt sits at the rear wheel.
+- q1-drive/keyframes/drive-edges-070.jpg: the cab is tipped over sideways on the kerb, with its bumper skirt sticking out like a blade, and the prompt sits at the rear wheel.
+- q1-drive/keyframes/drive-edges-071.jpg: the subtitle says the cab hit something, yet it sits in clear space, and the subtitle box covers the cab's number plate.
+- q1-drive/keyframes/drive-edges-076.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-080.jpg: a gamepad "A Get out" prompt hangs off the rear wing, and the "dented wing" subtitle doesn't match the unmarked cab.
+- q1-drive/keyframes/drive-edges-083.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-086.jpg: the cab's front rides up onto the low wall and through a bin, with the nose inside the wall.
+- q1-drive/keyframes/drive-edges-087.jpg: the cab is half up the low wall with a bin passing through its front wing.
+- q1-drive/keyframes/drive-edges-088.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-092.jpg: the cab has sunk into the cobbles behind the low wall, with only its roof showing, and a white sliver of bumper pokes up near the camera.
+- q1-drive/keyframes/drive-edges-093.jpg: the gamepad "A Get out" prompt completely hides the number plate.
+- q1-drive/keyframes/drive-edges-094.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-098.jpg: a gamepad "A Get out" prompt floats off the side of the tilted cab's rear.
+- q1-drive/keyframes/drive-edges-099.jpg: a gamepad "A Get out" prompt floats on the cab's rear wing.
+- q1-drive/keyframes/drive-edges-100.jpg: the camera is jammed onto the cab's roof, so the car is cut off at the bottom of the screen.
+- q1-drive/keyframes/drive-edges-104.jpg: the subtitle says "The cab hits a wall" but the cab is in open space with no wall near it.
+
+## Sheets 51 to 60
+- q1-drive/keyframes/drive-edges-106.jpg: a gamepad "A Get out" prompt has drifted off the plate onto the rear light.
+- q1-drive/keyframes/drive-edges-107.jpg: two subtitle boxes stack on top of each other over the cab, together with a gamepad "A Get out" prompt.
+- q1-drive/keyframes/drive-edges-108.jpg: the subtitle names an unexplained "Tom", and a gamepad "A Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-edges-109.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-110.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-111.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-112.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-113.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-114.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-120.jpg: the cab stands vertically, stuck halfway into the brick wall, with its black underside facing the camera.
+- q1-drive/keyframes/drive-edges-121.jpg: the camera is jammed against the cab's side window, and the cab is pushed into the brick wall.
+- q1-drive/keyframes/drive-edges-122.jpg: the camera is inside the tipped-up cab's rear, a huge rear light fills the corner, and the roof sign pokes into the wall.
+- q1-drive/keyframes/drive-edges-129.jpg: the red car's nose passes straight into the cab's rear wing with no damage.
+- q1-drive/keyframes/drive-edges-130.jpg: the red car's bonnet is merged into the cab, the camera sits inside the red car, and a gamepad "A Get out" prompt floats in the middle.
+- q1-drive/keyframes/drive-edges-134.jpg: a gamepad "A Get out" prompt floats on the cab's rear door.
+- q1-drive/keyframes/drive-edges-138.jpg: the camera points straight down past the cab's roof at blank tarmac, and the subtitle says it hit a wall where there is none.
+- q1-drive/keyframes/drive-edges-139.jpg: the camera points straight down past the cab's roof at blank tarmac, and the subtitle says it hit a wall where there is none.
+- q1-drive/keyframes/drive-edges-140.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-edges-141.jpg: the subtitle says "The cab hits a parked car" but there is no car anywhere, plus a gamepad "A Get out" prompt.
+- q1-drive/keyframes/drive-edges-142.jpg: the subtitle says "The cab hits a parked car" but the yard is empty, plus a gamepad "A Get out" prompt.
+- q1-drive/keyframes/drive-edges-145.jpg: the subtitle says "The cab hits a wall" but the cab is in open space, plus a gamepad "A Get out" prompt.
+- q1-drive/keyframes/drive-edges-148.jpg: the subtitle says "The cab hits a wall" but there is no wall near the cab.
+- q1-drive/keyframes/drive-edges-149.jpg: the green car's front is buried in the cab's side, and a gamepad "A Get out" prompt floats on the boot.
+- q1-drive/keyframes/drive-edges-150.jpg: the same "hits a parked car" subtitle shows twice, stacked, and the green car sinks into the cab's side.
+- q1-drive/keyframes/drive-edges-151.jpg: the subtitle says "The cab hits a parked car" but no car is anywhere near.
+- q1-drive/keyframes/drive-out-and-in-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/drive-out-and-in-001.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear.
+- q1-drive/keyframes/drive-out-and-in-002.jpg: "Get in car two" shows a gamepad A, and the label "car two" means nothing to a player.
+- q1-drive/keyframes/drive-out-and-in-003.jpg: an "E Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-out-and-in-004.jpg: "Get in car two" is confusing with three cars on screen.
+- q1-drive/keyframes/drive-out-and-in-005.jpg: an "E Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/drive-out-and-in-006.jpg: the cab is sunk into the green car behind it, so the two bodies overlap.
+- q1-drive/keyframes/drive-out-and-in-007.jpg: the cab is jammed into the side of the green car, and a cab-crash subtitle shows while the man is on foot.
+- q1-drive/keyframes/drive-out-and-in-008.jpg: the cab's front is inside the green car's body, and the cab-crash subtitle shows while walking.
+- q1-drive/keyframes/drive-out-and-in-009.jpg: the cab and the green car overlap, one passing through the other.
+- q1-drive/keyframes/drive-out-and-in-010.jpg: the cab and the green car overlap, one passing through the other.
+- q1-drive/keyframes/drive-out-and-in-011.jpg: the cab and the green car overlap, one passing through the other.
+- q1-drive/keyframes/drive-out-and-in-012.jpg: the cab and the green car overlap, one passing through the other.
+
+## Sheets 61 to 70
+- q1-drive/keyframes/drive-out-and-in-013.jpg: the cab's right side is pushed into the green car next to it, and an "E Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-out-and-in-014.jpg: the green car is pressed into the cab's flank, and an "E Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-out-and-in-015.jpg: the green car is pressed into the cab's flank, and an "E Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-out-and-in-016.jpg: the green car is pressed into the cab's flank, and an "E Get out" prompt sits on the boot.
+- q1-drive/keyframes/drive-out-and-in-019.jpg: an "E Get out" prompt floats off the cab's rear corner.
+- q1-drive/keyframes/drive-out-and-in-020.jpg: the man's body passes into the cab's side door, and "Get in car two" makes no sense with one car.
+- q1-drive/keyframes/drive-out-and-in-021.jpg: the man is half inside the cab's side, and "Get in car two" makes no sense with one car.
+- q1-drive/keyframes/drive-owner-list-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/drive-owner-list-001.jpg: a gamepad "A Get out" prompt floats on the cab's rear door.
+- q1-drive/keyframes/drive-owner-list-004.jpg: the cab's nose is buried inside a giant plant pot bigger than the car.
+- q1-drive/keyframes/drive-owner-list-005.jpg: "Get in car two" uses a gamepad A, the cab is tipped at an odd angle, and the man stands against its front wing.
+- q1-drive/keyframes/drive-owner-list-006.jpg: "Get in car two" is confusing, and only the man's head shows, poking up behind the cab's roof.
+- q1-drive/keyframes/drive-owner-list-007.jpg: the same prompt has flipped from E to a gamepad A, and "car two" is confusing.
+- q1-drive/keyframes/drive-owner-list-008.jpg: "Get in car two" shows a gamepad A, and only the man's head shows behind the roof.
+- q1-drive/keyframes/drive-owner-list-009.jpg: the camera faces a dark wall, and the cab is a flattened white sliver squashed against it at the left edge.
+- q1-drive/keyframes/drive-owner-list-012.jpg: the man walks through the back of the cab, with his legs inside its rear wheel.
+- q1-drive/keyframes/drive-owner-list-015.jpg: the man walks through the cab's rear end, and the cab is tilted against the wall.
+- q1-drive/keyframes/drive-owner-list-018.jpg: the man is inside the cab's rear end, and the cab is tilted against the wall.
+- q1-drive/keyframes/drive-owner-list-022.jpg: the camera is down at ground level, the top half of the screen is solid black, and the man has vanished.
+- q1-drive/keyframes/drive-owner-list-023.jpg: the camera is at the man's knees, so his head and body are cut off and the cobbles fill the screen.
+- q1-drive/keyframes/drive-owner-list-024.jpg: two thirds of the screen is black void above a strip of cobbles, with no man in view.
+- q1-drive/keyframes/drive-pause-save-mash-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/drive-pause-save-mash-001.jpg: the pause screen shows developer text ("its feel rows, each with its source label", "62 deg design value", "ledger.notes.LAB-DRIVE-YARD").
+- q1-drive/keyframes/drive-pause-save-mash-002.jpg: the pause screen shows developer text ("feel rows", "design value", "ledger.notes.LAB-DRIVE-YARD").
+- q1-drive/keyframes/drive-pause-save-mash-005.jpg: the gamepad "A Get out" prompt covers part of the number plate.
+- q1-drive/keyframes/drive-pause-save-mash-006.jpg: an "E Get out" prompt floats on the rear door, where the frame before said A.
+- q1-drive/keyframes/drive-pause-save-mash-007.jpg: the roof sign hovers skewed above the roof, and a gamepad "A Get out" prompt floats on the door.
+- q1-drive/keyframes/drive-pause-save-mash-008.jpg: the Driving Yard menu text is garbled jargon ("the driving study's car", "Nothing here is a deed").
+- q1-drive/keyframes/drive-pause-save-mash-009.jpg: the Driving Yard menu text is garbled jargon ("the driving study's car", "Nothing here is a deed").
+- q1-drive/keyframes/drive-pause-save-mash-010.jpg: the Driving Yard menu text is garbled jargon ("the driving study's car", "Nothing here is a deed").
+- q1-drive/keyframes/drive-pause-save-mash-011.jpg: the Driving Yard menu text is garbled jargon ("the driving study's car", "Nothing here is a deed").
+- q1-drive/keyframes/feel-cab-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/feel-cab-001.jpg: an "E Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-003.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-006.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/feel-cab-analog-001.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-002.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+
+## Sheets 71 to 80
+- q1-drive/keyframes/feel-cab-analog-004.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-007.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-008.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-009.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-012.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-014.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-016.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-cab-analog-018.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-drive/keyframes/feel-fists-000.jpg: the fist-fight lab opens on an empty pier flyover with no fighters and no HUD.
+- q1-drive/keyframes/feel-fists-001.jpg: the fist-fight lab shows only a pier flyover, with no fight and no explanation.
+- q1-drive/keyframes/feel-fists-002.jpg: the fist-fight lab shows only a pier flyover, with no fight and no explanation.
+- q1-drive/keyframes/feel-fists-003.jpg: the camera clips through the ferry's funnel and wheelhouse in the foreground, and there is no fight.
+- q1-drive/keyframes/feel-fists-004.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-drive/keyframes/feel-fists-005.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-drive/keyframes/feel-fists-006.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-drive/keyframes/feel-fists-007.jpg: "THE NEWSAGENT: Mind the step" is spoken with nobody near, and a brown case floats in the air beside the man.
+- q1-drive/keyframes/feel-fists-008.jpg: a brown case sticks out sideways through the man's shoulder, and there is no one to fight.
+- q1-drive/keyframes/feel-fists-009.jpg: a brown case sticks out sideways through the man's shoulder, and there is no one to fight.
+- q1-drive/keyframes/feel-foot-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/feel-foot-001.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear with two cars on screen.
+- q1-drive/keyframes/feel-foot-002.jpg: "Get in car two" is unclear, and the cab is cut off by the bottom-right corner.
+- q1-drive/keyframes/feel-foot-analog-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-drive/keyframes/feel-foot-analog-001.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear.
+- q1-drive/keyframes/feel-foot-analog-002.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear.
+- q1-drive/keyframes/feel-foot-analog-003.jpg: "Get in car two" shows a gamepad A, and the cab is cut off by the bottom-right corner.
+- q1-drive/keyframes/feel-foot-analog-004.jpg: the cab is jammed into the bottom-right corner, half out of frame, with its roof sign cut off.
+- q1-walk/pictures/P05-prompt-wrong-buttons.jpg: the banner says "Wet flags ahead" but the paving stones look bone dry.
+- q1-walk/pictures/P06-list-never-say.jpg: the banner says "Wet flags ahead" but the paving stones look bone dry.
+- q1-walk/pictures/P07-prompt-wrong-buttons.jpg: "Go into Regent House" shows a gamepad A while the banner gives keyboard keys and says to run on.
+- q1-walk/pictures/P08-prompt-wrong-buttons.jpg: "Go into Regent House" shows a gamepad A while the banner gives keyboard keys.
+- q1-walk/pictures/P09-list-never-say.jpg: "Go into Regent House" shows a gamepad A while the banner gives keyboard keys.
+- q1-walk/pictures/P12-prompt-wrong-buttons.jpg: "Go into the snooker hall" (gamepad A) shows at a blank brick wall with no door, and the man's shoulder sinks into the wall.
+- q1-walk/pictures/P13-prompt-wrong-buttons.jpg: the camera is jammed behind the man's head in a dark brick box, the banner still talks about dry flags outside, and the prompt shows a gamepad A.
+- q1-walk/pictures/P14-too-dark.jpg: the scene is dim and murky, and the man's head blocks the middle of the screen in a featureless brick room.
+- q1-walk/pictures/P15-prompt-wrong-buttons.jpg: "Leave Regent House: the hall by the street door" reads garbled, it is unclear whether this is the snooker hall or Regent House, and the camera is stuck behind his head.
+- q1-walk/pictures/P16-too-dark.jpg: the room is a dark, featureless brick box with the man's head blocking the view, and the exit prompt is garbled.
+
+## Sheets 81 to 90
+- q1-walk/pictures/P19-prompt-wrong-buttons.jpg: the camera is on the wrong side of a brick wall, which fills the screen, and only the man's head pokes up behind it.
+- q1-walk/pictures/P20-list-never-say.jpg: the camera is stuck behind a brick wall with only the top of the man's head visible over it.
+- q1-walk/pictures/P21-prompt-wrong-buttons.jpg: the banner says to press E but the prompt shows a gamepad A, the banner wraps with a stray "Y" on its own line, and a lamp post blots out the C in "MICKEY'S".
+- q1-walk/pictures/P22-prompt-wrong-buttons.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A, and a stray "Y" wraps onto the banner's second line.
+- q1-walk/pictures/P23-list-never-say.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A, and a stray "Y" wraps onto the banner's second line.
+- q1-walk/pictures/P24-prompt-wrong-buttons.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A, and a stray "Y" wraps onto the banner's second line.
+- q1-walk/pictures/P25-prompt-wrong-buttons.jpg: "inside Laverack's fish shop" is an empty brick corridor with no shop at all, and the banner's "hold A" clashes with the A-button exit prompt.
+- q1-walk/pictures/P26-prompt-wrong-buttons.jpg: the fish shop interior is a bare brick box (placeholder), and the banner's "hold A" key clashes with the gamepad A prompt.
+- q1-walk/pictures/P27-list-never-say.jpg: the fish shop interior is a bare brick box (placeholder), and the banner's "hold A" key clashes with the gamepad A prompt.
+- q1-walk/pictures/P28-prompt-wrong-buttons.jpg: the camera points straight down onto the top of the man's head, and "Go into Laverack's" (gamepad A) still shows after "Tight rooms: complete".
+- q1-walk/pictures/P29-list-never-say.jpg: the camera is directly overhead on the man's head, and a gamepad "Go into Laverack's" prompt shows after the drill is complete.
+- q1-walk/pictures/P30-prompt-wrong-buttons.jpg: the fish shop is an empty brick corridor with no fittings, and the camera is jammed behind the man's head.
+- q1-walk/pictures/P31-list-never-say.jpg: the fish shop is an empty brick corridor with no fittings, and the camera is jammed behind the man's head.
+- q1-walk/pictures/P32-prompt-wrong-buttons.jpg: the banner says to press E but "Go into Rita's" shows a gamepad A, and no sign for any "Rita's" is visible, only Laverack's.
+- q1-walk/pictures/P33-prompt-wrong-buttons.jpg: "Leave Rita's pawn: the shop by the street door" is garbled, and the pawn shop is an empty brick box.
+- q1-walk/pictures/P34-too-dark.jpg: "Rita's pawn" is a dim, empty brick box with no shop in it, and the exit prompt text is garbled.
+- q1-walk/pictures/P35-prompt-wrong-buttons.jpg: in the "Pick which" box, ghost text ("lk to the woman on the radio at") shows through the heading, and it gives gamepad D-pad/A/B help in a keyboard game.
+- q1-walk/pictures/P36-prompt-wrong-buttons.jpg: ghost text shows through the "Pick which" heading, and the box gives gamepad D-pad/A/B help next to a Tab prompt.
+- q1-walk/pictures/P37-prompt-wrong-buttons.jpg: ghost text shows through the "Pick which" heading, and the box gives gamepad D-pad/A/B help next to a Tab prompt.
+- q1-walk/pictures/P38-list-never-say.jpg: ghost text shows through the "Pick which" heading, and the box gives gamepad D-pad/A/B help next to a Tab prompt.
+- q1-walk/pictures/P39-words-overlap.jpg: ghost lines ("...to the woman on the radio at", "The stair") overlap the "Pick which" heading and row 2, and the prompt now says LB while the banner says Tab.
+- q1-walk/pictures/P40-prompt-wrong-buttons.jpg: ghost text overlaps the "Pick which" box, and the prompt shows LB while the banner says Tab.
+- q1-walk/pictures/P41-prompt-wrong-buttons.jpg: ghost text overlaps the "Pick which" box, and the prompt shows LB while the banner says Tab.
+- q1-walk/pictures/P42-words-overlap.jpg: ghost text ("to the woman on the radio at", "The stair") overlaps the "Pick which" heading and second row, and the prompt shows LB.
+- q1-walk/pictures/P43-list-never-say.jpg: ghost text overlaps the "Pick which" heading and second row, and the prompt shows LB while the banner says Tab.
+- q1-walk/pictures/P44-prompt-wrong-buttons.jpg: two prompts are mashed into one box with a slash ("Through the door to Mickey's office... / Up the stair to The flat..."), and the camera is jammed into a corner behind his head.
+- q1-walk/pictures/P45-prompt-wrong-buttons.jpg: two prompts are crammed into one slash-joined box, and the camera is wedged in a corner behind the man's head.
+- q1-walk/pictures/P46-list-never-say.jpg: two prompts are crammed into one slash-joined box, and the camera is wedged in a corner behind the man's head.
+- q1-walk/pictures/P47-camera-jump.jpg: the camera is inside a wall corner, so a dark slab covers half the screen and the man is barely visible, while the prompt still shows under "complete".
+- q1-walk/pictures/P48-prompt-wrong-buttons.jpg: the camera is inside the wall, with a dark slab over half the screen and the man a sliver at the edge, and a slash-joined prompt shows after "complete".
+- q1-walk/pictures/P49-prompt-wrong-buttons.jpg: the camera is inside the walls and ceiling, a woman's head and shoulders sit on top of a cabinet, and a three-part slash-joined prompt fills the middle.
+- q1-walk/pictures/P50-prompt-wrong-buttons.jpg: the camera is wedged in a corner, and a three-part slash-joined prompt ("Talk to Sheila Dunn (a word) / Through the door...") covers the view.
+- q1-walk/pictures/P55-prompt-wrong-buttons.jpg: the camera is behind the sea wall, which fills the lower half, with only the man's head showing above it.
+- q1-walk/pictures/P56-list-never-say.jpg: the camera is behind the sea wall, which fills the lower half, with only the man's head showing above it.
+- q1-walk/keyframes/feel-cab-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/feel-cab-001.jpg: an "E Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-003.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-006.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/feel-cab-analog-001.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-002.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-004.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+
+## Sheets 91 to 100
+- q1-walk/keyframes/feel-cab-analog-007.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-008.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-009.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-012.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-014.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-016.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-cab-analog-018.jpg: a gamepad "A Get out" prompt sits on the boot over the plate.
+- q1-walk/keyframes/feel-fists-000.jpg: the fist-fight lab shows only an empty pier flyover, with no fighters and no HUD.
+- q1-walk/keyframes/feel-fists-001.jpg: the fist-fight lab shows only an empty pier flyover, with no fighters and no HUD.
+- q1-walk/keyframes/feel-fists-002.jpg: the fist-fight lab shows only an empty pier flyover, with no fighters and no HUD.
+- q1-walk/keyframes/feel-fists-003.jpg: the camera clips through the ferry's funnel and wheelhouse in the foreground, and there is no fight.
+- q1-walk/keyframes/feel-fists-004.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-walk/keyframes/feel-fists-005.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-walk/keyframes/feel-fists-006.jpg: the fist-fight lab shows only a ferry on the water, with no fighters and no HUD.
+- q1-walk/keyframes/feel-fists-007.jpg: "THE NEWSAGENT: Mind the step" is spoken with nobody near, and a brown case floats beside the man.
+- q1-walk/keyframes/feel-fists-008.jpg: a brown case sticks out sideways through the man's shoulder, and there is no one to fight.
+- q1-walk/keyframes/feel-fists-009.jpg: a brown case sticks out sideways through the man's shoulder, and there is no one to fight.
+- q1-walk/keyframes/feel-foot-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/feel-foot-001.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear with two cars on screen.
+- q1-walk/keyframes/feel-foot-002.jpg: "Get in car two" is unclear, and the cab is cut off by the bottom-right corner.
+- q1-walk/keyframes/feel-foot-analog-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/feel-foot-analog-001.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear.
+- q1-walk/keyframes/feel-foot-analog-002.jpg: "Get in car two" shows a gamepad A, and which car is "two" is unclear.
+- q1-walk/keyframes/feel-foot-analog-003.jpg: "Get in car two" shows a gamepad A, and the cab is cut off by the bottom-right corner.
+- q1-walk/keyframes/feel-foot-analog-004.jpg: the cab is jammed into the bottom-right corner, half out of frame, with its roof sign cut off.
+- q1-walk/keyframes/walk-drill-doors-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/walk-drill-doors-001.jpg: three prompts are mashed into one slash-joined box ("Talk to the woman... / Through the door... / Through the door..."), which is hard to read.
+- q1-walk/keyframes/walk-drill-doors-002.jpg: the camera is inside a wall corner with a dark slab over half the screen, the man is barely visible, and a slash-joined prompt shows after "complete".
+- q1-walk/keyframes/walk-drill-doors-003.jpg: the camera is inside a wall corner with a dark slab over half the screen, the man is barely visible, and a slash-joined prompt shows after "complete".
+- q1-walk/keyframes/walk-drill-doors-004.jpg: the camera is up in the ceiling corner, a blank wall slab fills the screen, and the man is a sliver at the edge.
+- q1-walk/keyframes/walk-drill-doors-005.jpg: the camera is wedged in a corner, and a three-part slash-joined prompt covers the view.
+- q1-walk/keyframes/walk-drill-pace-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/walk-drill-pace-010.jpg: the man walks face-first into the brick wall of the terrace, with his face sinking into it.
+- q1-walk/keyframes/walk-drill-pace-013.jpg: the man is half inside the corner of Rinaldi's café front.
+
+## Sheets 101 to 110
+- q1-walk/keyframes/walk-drill-pace-014.jpg: the man is pushed half into the wall at the corner of Rinaldi's café.
+- q1-walk/keyframes/walk-drill-pace-016.jpg: the man walks into the terrace wall, with his arm and shoulder sinking into the brick.
+- q1-walk/keyframes/walk-drill-pace-018.jpg: "Go into Regent House" shows a gamepad A button while the banner gives keyboard keys.
+- q1-walk/keyframes/walk-drill-pace-019.jpg: the man is wedged half inside the wall beside the window.
+- q1-walk/keyframes/walk-drill-pace-020.jpg: the man runs straight through a lamp post, which passes through his body.
+- q1-walk/keyframes/walk-drill-pace-022.jpg: "Go into the snooker hall" (gamepad A) shows at a blank brick wall with no door, and the man is pressed into the wall.
+- q1-walk/keyframes/walk-drill-pace-023.jpg: "Go into the snooker hall" (gamepad A) shows at a blank wall with no door, and the man is half inside it.
+- q1-walk/keyframes/walk-drill-pace-024.jpg: the snooker hall is a dark, empty brick box, the camera is jammed behind his head, and the banner still talks about dry flags outside.
+- q1-walk/keyframes/walk-drill-pace-025.jpg: the camera looks straight down on the top of the man's head, and a gamepad "Go into the snooker hall" prompt shows.
+- q1-walk/keyframes/walk-drill-pace-028.jpg: "Go into Regent House" shows a gamepad A button in a keyboard game.
+- q1-walk/keyframes/walk-drill-pace-029.jpg: "Go into Regent House" shows a gamepad A button in a keyboard game.
+- q1-walk/keyframes/walk-drill-pace-030.jpg: Regent House's interior is an empty brick box with the camera jammed behind his head, and "Leave Regent House: the hall by the street door" is garbled.
+- q1-walk/keyframes/walk-drill-pace-031.jpg: the camera looks straight down on the top of the man's head, and a gamepad "Go into Regent House" prompt shows.
+- q1-walk/keyframes/walk-drill-pace-033.jpg: the banner says to walk slowly on the flags but the man is strolling down the middle of the road.
+- q1-walk/keyframes/walk-drill-pace-034.jpg: the banner says to walk on the flags but the man is in the middle of the road, and the "Meridian Ferry" sign is cut off.
+- q1-walk/keyframes/walk-drill-pace-036.jpg: the banner says to walk slowly on the flags but the man is out in the road.
+- q1-walk/keyframes/walk-drill-pace-039.jpg: "Go into the snooker hall" shows a gamepad A button, and bins block the bottom of the view.
+- q1-walk/keyframes/walk-drill-pace-040.jpg: the man walks right through a black dustbin, which sits inside his legs.
+- q1-walk/keyframes/walk-drill-pace-041.jpg: the camera looks straight down on the top of the man's head, which is disorienting.
+- q1-walk/keyframes/walk-drill-recentre-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/walk-drill-recentre-001.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-003.jpg: the camera is behind the sea wall, which fills the lower half, with only the man's head showing above it.
+- q1-walk/keyframes/walk-drill-recentre-005.jpg: the camera is behind the sea wall and the man can't be seen at all.
+- q1-walk/keyframes/walk-drill-recentre-006.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-008.jpg: the camera is in a back yard on the wrong side of the wall, and the man is hidden except for a sliver at the left.
+- q1-walk/keyframes/walk-drill-recentre-009.jpg: the man's legs pass through the top of the yard wall, as if he is walking through it.
+- q1-walk/keyframes/walk-drill-recentre-010.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-011.jpg: the man is now inside a closed, walled back yard he could only have reached by passing through the wall.
+- q1-walk/keyframes/walk-drill-recentre-012.jpg: the man is half buried in the house wall under the window.
+- q1-walk/keyframes/walk-drill-recentre-013.jpg: the man runs into the house wall, with his body sinking into the brick.
+- q1-walk/keyframes/walk-drill-recentre-014.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-015.jpg: the man walks into a black dustbin, which merges into his side.
+- q1-walk/keyframes/walk-drill-recentre-016.jpg: the camera is stuck in an empty back yard on the wrong side of the wall, and the man is nowhere to be seen.
+- q1-walk/keyframes/walk-drill-recentre-017.jpg: the camera is stuck in an empty back yard on the wrong side of the wall, and the man is nowhere to be seen.
+- q1-walk/keyframes/walk-drill-recentre-018.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-020.jpg: the man is half sunk into the house wall under the window, still running.
+- q1-walk/keyframes/walk-drill-recentre-021.jpg: the man is half sunk into the house wall under the window, still running.
+- q1-walk/keyframes/walk-drill-recentre-022.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-025.jpg: the top of the wall slices through the middle of the screen, and the man is half hidden behind it.
+- q1-walk/keyframes/walk-drill-recentre-026.jpg: the camera shows an empty back lane with no man anywhere in view.
+- q1-walk/keyframes/walk-drill-recentre-031.jpg: the camera is behind a yard wall, with only the top of the man's head visible over it.
+
+## Sheets 111 to 120
+- q1-walk/keyframes/walk-drill-recentre-032.jpg: the camera shows only empty back-lane walls, with the man nowhere in view.
+- q1-walk/keyframes/walk-drill-recentre-034.jpg: the camera is behind a yard wall that slices across the screen, and the man is half hidden behind it.
+- q1-walk/keyframes/walk-drill-recentre-035.jpg: the man is hidden behind a wall and gate, so the screen shows only brickwork.
+- q1-walk/keyframes/walk-drill-recentre-036.jpg: a wall-top cuts diagonally across the screen, and the man is hidden behind it except for a speck.
+- q1-walk/keyframes/walk-drill-recentre-040.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-recentre-041.jpg: the camera is on the wrong side of the long wall, and only a green blob of the man pokes over it.
+- q1-walk/keyframes/walk-drill-recentre-042.jpg: the camera faces a long brick wall with no man visible at all.
+- q1-walk/keyframes/walk-drill-recentre-043.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-rooms-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/walk-drill-rooms-001.jpg: the banner wraps badly, leaving "Y" alone on a second line, and a lamp post blots out the C in "MICKEY'S".
+- q1-walk/keyframes/walk-drill-rooms-002.jpg: Laverack's fish shop inside is an empty brick corridor (placeholder), and the exit prompt shows a gamepad A while the banner says E.
+- q1-walk/keyframes/walk-drill-rooms-003.jpg: the camera looks straight down on his head, and "Go into Laverack's" (gamepad A) still shows under "Tight rooms: complete".
+- q1-walk/keyframes/walk-drill-rooms-004.jpg: the overhead camera is tilted, and the man stands inside a pile of crates that pass through his body.
+- q1-walk/keyframes/walk-drill-rooms-005.jpg: the overhead camera is skewed, the man is buried among the crates, and the prompt shows a gamepad A while the banner says E.
+- q1-walk/keyframes/walk-drill-rooms-006.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-007.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-008.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-009.jpg: the camera points straight down at the pavement from high up, and the man is just a tiny blob at the kerb.
+- q1-walk/keyframes/walk-drill-rooms-010.jpg: the camera points straight down at bare pavement and road, with the man barely a speck.
+- q1-walk/keyframes/walk-drill-rooms-011.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-012.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-014.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-015.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-016.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-017.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-018.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-019.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-020.jpg: the fish shop interior is a bare brick corridor, the camera is jammed behind his head, and the prompt shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-021.jpg: the fish shop interior is a bare brick corridor, the camera is jammed behind his head, and the prompt shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-022.jpg: the camera is overhead, the man stands inside a crate, and the prompt shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-023.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-025.jpg: the banner says to press E but "Go into Rita's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-026.jpg: the banner says to press E but "Go into Rita's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-027.jpg: the man passes through the side of the phone box, and "Go into Rita's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-028.jpg: the man passes through the side of the phone box, and "Go into Rita's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-029.jpg: Rita's pawn shop is an empty brick box, and "Leave Rita's pawn: the shop by the street door" is garbled.
+- q1-walk/keyframes/walk-drill-rooms-030.jpg: Rita's pawn shop is an empty brick box, and the exit prompt is garbled and shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-031.jpg: the man is pressed into the front of the silver car, whose hatch sticks straight up, seen from overhead.
+- q1-walk/keyframes/walk-drill-rooms-035.jpg: the man walks into the blue car's front wing.
+- q1-walk/keyframes/walk-drill-rooms-036.jpg: the man is half inside the blue car's bonnet.
+- q1-walk/keyframes/walk-drill-rooms-037.jpg: the banner says to press E but "Go into Laverack's" shows a gamepad A.
+- q1-walk/keyframes/walk-drill-rooms-038.jpg: the camera is pressed against Laverack's shopfront, so a giant "MONGER" sign fills the left third of the screen.
+- q1-walk/keyframes/walk-drill-rooms-039.jpg: the camera is pressed against the shopfront, with a giant blurred "MONGER" sign filling the left of the screen.
+- q1-walk/keyframes/walk-drill-rooms-040.jpg: the camera is pressed against the shopfront, with a giant blurred "MONGER" sign filling the left of the screen.
+- q1-walk/keyframes/walk-drill-rooms-041.jpg: the camera is pressed against the shopfront, with a giant blurred "MONGER" sign filling the left of the screen.
+- q1-walk/keyframes/walk-drill-turns-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+
+## Sheets 121 to 129
+- q1-walk/keyframes/walk-drill-turns-003.jpg: the camera is in a back yard behind the wall, and the man shows only as a dot of head over the wall-top.
+- q1-walk/keyframes/walk-drill-turns-007.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-008.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-009.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-010.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-011.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-turns-013.jpg: the camera is stuck in an empty back yard facing a wall corner, and the man is nowhere to be seen.
+- q1-walk/keyframes/walk-drill-turns-014.jpg: the camera is stuck in an empty back yard facing a wall corner, and the man is nowhere to be seen.
+- q1-walk/keyframes/walk-drill-turns-016.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-017.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-018.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-019.jpg: overhead camera, with a lamp post going straight through the man's body.
+- q1-walk/keyframes/walk-drill-turns-020.jpg: the man walks through a wooden crate, which sits around his legs.
+- q1-walk/keyframes/walk-drill-turns-022.jpg: the camera is stuck in an empty back yard facing a wall corner, and the man is nowhere to be seen.
+- q1-walk/keyframes/walk-drill-turns-023.jpg: the camera is stuck in an empty back yard facing a wall corner, and the man is nowhere to be seen.
+- q1-walk/keyframes/walk-drill-turns-025.jpg: the camera faces a long wall and a parked bike, with no man in view.
+- q1-walk/keyframes/walk-drill-turns-028.jpg: a yard gate and wall hide the man completely except the top of his head.
+- q1-walk/keyframes/walk-drill-turns-029.jpg: a yard gate and wall hide the man completely except the top of his head.
+- q1-walk/keyframes/walk-drill-turns-030.jpg: a yard gate and wall hide the man completely except the top of his head.
+- q1-walk/keyframes/walk-drill-turns-032.jpg: the man walks through a bicycle, with its frame passing through his legs.
+- q1-walk/keyframes/walk-drill-turns-033.jpg: a wall-top slices down the middle of the screen, and the man is half hidden behind it.
+- q1-walk/keyframes/walk-drill-turns-042.jpg: the camera faces a long brick wall with no man visible at all.
+- q1-walk/keyframes/walk-drill-turns-043.jpg: the camera faces a long brick wall with no man visible at all.
+- q1-walk/keyframes/walk-owner-list-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/walk-owner-list-002.jpg: the camera is jammed right in front of the man, so his figure fills the screen, and his coat shows a torn, untextured patch at the hip.
+- q1-walk/keyframes/walk-pad-check-000.jpg: on the title menu the "How the town watches" button is wider and misaligned, and the blurb's "on." is clipped at the bottom.
+- q1-walk/keyframes/walk-pad-check-001.jpg: the pad button check panel talks about browsers ("DualSense in Chrome or Edge") in a game the menu calls keyboard-and-mouse, and the drills list is cut off at the bottom.
+
+## Summary
+All 129 sheets were viewed. 503 pictures have at least one problem. Many pictures show more than one, so the counts below overlap. Each count is the number of lines above that mention the problem.
+
+- "Get out" prompt on the cab's boot, sitting on or hiding the number plate, usually with a gamepad A in a keyboard-and-mouse game. Some frames show E, so the glyph flips between A and E from frame to frame: 150 pictures (93 mention the hidden plate). Examples: q1-b3/pictures/P01-prompt-wrong-buttons.jpg, q1-b3/keyframes/b3-corners-007.jpg, q1-b3/keyframes/feel-cab-003.jpg
+- Other prompts showing gamepad A while the banner says E ("Get in car two", "Go into Laverack's / Rita's / Regent House / the snooker hall", exit prompts): 76. Examples: q1-b3/pictures/P22-prompt-wrong-buttons.jpg, q1-walk/keyframes/walk-drill-rooms-006.jpg, q1-walk/keyframes/walk-drill-pace-018.jpg
+- Prompts showing LB or D-pad hints where the banner says Tab or a key: 10. Examples: q1-drive/keyframes/drive-basics-keys-000.jpg, q1-walk/pictures/P35-prompt-wrong-buttons.jpg, q1-walk/pictures/P36-prompt-wrong-buttons.jpg
+- "Get in car two" is a confusing label (flagged as confusing on 6; the prompt appears on 29). Examples: q1-b3/pictures/P22-prompt-wrong-buttons.jpg, q1-b3/keyframes/b3-fare-stop-001.jpg, q1-b3/keyframes/b3-fare-stop-002.jpg
+- Title menu: the "How the town watches" button is wider and out of line, and the blurb's last word "on." is clipped: 33 (every *-000 keyframe). Examples: q1-b3/keyframes/b3-chase-000.jpg, q1-walk/keyframes/walk-drill-rooms-000.jpg, q1-walk/keyframes/walk-pad-check-000.jpg
+- Banner names something not on screen (a police car or chase, the quay edge or water, a fare): about 35 (police 11, quay/water 20, fare 8). Examples: q1-b3/pictures/P17-prompt-wrong-buttons.jpg, q1-b3/pictures/P29-prompt-wrong-buttons.jpg, q1-b3/keyframes/b3-fare-stop-000.jpg
+- Banner direction doesn't match what the cab is doing (turn left/right, handbrake turn): 13. Examples: q1-b3/pictures/P07-prompt-wrong-buttons.jpg, q1-b3/pictures/P08-list-never-say.jpg, q1-b3/pictures/P11-prompt-wrong-buttons.jpg
+- "Wet/dry flags" banner doesn't match the paving, or talks about the flags while the man is indoors or in the road: 8, plus 3 where he walks down the middle of the road. Examples: q1-b3/keyframes/b3-wet-and-dry-000.jpg, q1-walk/keyframes/walk-drill-pace-024.jpg, q1-walk/keyframes/walk-drill-pace-033.jpg
+- Crash subtitles that don't match the scene ("hits a wall" or "hits a parked car" with nothing near, a "dented wing" on a clean cab, an unexplained "Tom", the same line twice, stacked lines): 26. Examples: q1-drive/pictures/P30-height-jump.jpg, q1-drive/keyframes/drive-edges-016.jpg, q1-drive/keyframes/drive-edges-018.jpg
+- Cab sinks into or is buried in the ground, or is tilted with its rear sunk: 19. Examples: q1-drive/pictures/P05-height-jump.jpg, q1-drive/pictures/P08-cab-under-ground.jpg, q1-drive/pictures/P19-cab-under-ground.jpg
+- Cab stuck inside solid things (vertical in a brick wall, nose in a giant planter, up on a low wall, through bins): 10. Examples: q1-drive/pictures/P24-cab-under-ground.jpg, q1-drive/pictures/P25-cab-in-solid.jpg, q1-drive/keyframes/drive-edges-086.jpg
+- Cars passing through each other (green or red car merged into the cab): 20. Examples: q1-b3/keyframes/b3-take-a-parked-car-003.jpg, q1-drive/keyframes/drive-edges-063.jpg, q1-drive/keyframes/drive-edges-129.jpg
+- The man walks through the cab: 11. Examples: q1-drive/pictures/P11-camera-jump.jpg, q1-drive/pictures/P26-camera-jump.jpg, q1-drive/keyframes/drive-edges-063.jpg
+- The man half inside walls and shopfronts: 30. Examples: q1-walk/keyframes/walk-drill-pace-016.jpg, q1-walk/keyframes/walk-drill-recentre-012.jpg, q1-walk/keyframes/walk-drill-recentre-020.jpg
+- The man walks through props (crates, bins, lamp posts, a bicycle, a phone box, car bonnets): 35. Examples: q1-walk/keyframes/walk-drill-recentre-001.jpg, q1-walk/keyframes/walk-drill-turns-007.jpg, q1-walk/keyframes/walk-drill-rooms-027.jpg
+- Brown case sticking through the man's shoulder: 8. Examples: q1-b3/keyframes/feel-fists-008.jpg, q1-b3/keyframes/feel-fists-009.jpg, q1-drive/keyframes/feel-fists-007.jpg
+- Camera jammed or blocked (on the cab's roof or boot, inside walls, behind a wall or gate, wrong side of a yard wall, at knee height, black void, facing a blank wall, pressed against the "MONGER" sign): about 80. Examples: q1-b3/keyframes/b3-take-a-parked-car-001.jpg, q1-drive/keyframes/drive-edges-028.jpg, q1-walk/keyframes/walk-drill-rooms-038.jpg
+- The player can't be seen at all, or only the top of his head shows: 31. Examples: q1-walk/keyframes/walk-drill-recentre-005.jpg, q1-walk/keyframes/walk-drill-turns-013.jpg, q1-walk/keyframes/walk-drill-turns-042.jpg
+- Camera pointing straight down from overhead: 22. Examples: q1-drive/keyframes/drive-edges-138.jpg, q1-walk/keyframes/walk-drill-pace-025.jpg, q1-walk/keyframes/walk-drill-rooms-009.jpg
+- Too dark to read the scene: 15. Examples: q1-b3/pictures/P36-camera-jump.jpg, q1-b3/keyframes/b3-take-a-parked-car-004.jpg, q1-drive/pictures/P06-prompt-wrong-buttons.jpg
+- Fist-fight lab shows only a pier and ferry flyover with no fight and no HUD, the camera clips through the ferry, and "THE NEWSAGENT" speaks with nobody near: 21. Examples: q1-b3/keyframes/feel-fists-001.jpg, q1-b3/keyframes/feel-fists-007.jpg, q1-walk/keyframes/feel-fists-007.jpg
+- The yard ends in a grey void or endless cobbles: 10. Examples: q1-b3/keyframes/b3-engine-heard-003.jpg, q1-drive/pictures/P07-prompt-wrong-buttons.jpg, q1-drive/pictures/P08-cab-under-ground.jpg
+- A bicycle floats on top of the wall: 4. Examples: q1-drive/pictures/P18-height-jump.jpg, q1-drive/keyframes/drive-edges-045.jpg, q1-drive/keyframes/drive-edges-046.jpg
+- Placeholder interiors: the fish shop, pawn shop, snooker hall and Regent House are empty, dark brick boxes with the camera behind his head: 17. Examples: q1-walk/keyframes/walk-drill-rooms-002.jpg, q1-walk/keyframes/walk-drill-rooms-029.jpg, q1-walk/keyframes/walk-drill-pace-030.jpg
+- Garbled prompt or menu text ("Leave Rita's pawn: the shop by the street door", the jargon in the Driving Yard menu): 14. Examples: q1-drive/pictures/P12-prompt-wrong-buttons.jpg, q1-walk/keyframes/walk-drill-rooms-029.jpg, q1-walk/keyframes/walk-drill-pace-030.jpg
+- Developer or placeholder text on screen (the Labs menu says "Five labs" but lists six with "(not built yet)" entries and overlapping tabs; the pause screen shows "ledger.notes.LAB-DRIVE-YARD" and "62 deg design value"; the pad check talks about a DualSense in Chrome or Edge and is cut off): 4. Examples: q1-drive/keyframes/drive-basics-keys-000.jpg, q1-drive/keyframes/drive-pause-save-mash-001.jpg, q1-walk/keyframes/walk-pad-check-001.jpg
+- Several prompts mashed into one box with slashes: 10. Examples: q1-walk/pictures/P44-prompt-wrong-buttons.jpg, q1-walk/pictures/P45-prompt-wrong-buttons.jpg, q1-walk/pictures/P46-list-never-say.jpg
+- Ghost text showing through the "Pick which" box: 9. Examples: q1-walk/pictures/P35-prompt-wrong-buttons.jpg, q1-walk/pictures/P36-prompt-wrong-buttons.jpg, q1-walk/pictures/P37-prompt-wrong-buttons.jpg
+- Banner wraps, leaving a stray "Y" alone on a second line: 5. Examples: q1-walk/pictures/P21-prompt-wrong-buttons.jpg, q1-walk/pictures/P22-prompt-wrong-buttons.jpg, q1-walk/keyframes/walk-drill-rooms-001.jpg
+- Door prompt shows at a blank wall with no door: 3. Examples: q1-walk/pictures/P12-prompt-wrong-buttons.jpg, q1-walk/keyframes/walk-drill-pace-022.jpg, q1-walk/keyframes/walk-drill-pace-023.jpg
