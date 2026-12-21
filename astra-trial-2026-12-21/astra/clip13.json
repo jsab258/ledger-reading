@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip13.mp4",
+ "file_id": "file-58acYquBQp65K7xeAWA9Yj",
+ "seconds": 16.8,
+ "usage": {
+  "input_tokens": 9194,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 406,
+  "output_tokens_details": {
+   "reasoning_tokens": 25
+  },
+  "total_tokens": 9600
+ },
+ "video_reads": 8,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":8.0,\"what\":\"The driving yard reset prompt says 'pad RB', which is an Xbox button name. It should say R1 for the DualSense.\",\"sure\":\"high\"},{\"start\":0.2,\"end\":8.0,\"what\":\"The character's blue trousers repeatedly poke through the lower part of his green coat as he walks. When he stops at about 3.4 seconds, a large blue patch remains visible through the side of the coat.\",\"sure\":\"high\"}]}"
+}

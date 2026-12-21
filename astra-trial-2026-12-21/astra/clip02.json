@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip02.mp4",
+ "file_id": "file-5BM6xopQizWwKHG2KppPWL",
+ "seconds": 17.4,
+ "usage": {
+  "input_tokens": 13622,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 467,
+  "output_tokens_details": {
+   "reasoning_tokens": 18
+  },
+  "total_tokens": 14089
+ },
+ "video_reads": 6,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":1.4,\"end\":2.6,\"what\":\"The player keeps doing a walking animation against the closed cab-office door without moving forwards, making him look as though he is walking on the spot.\",\"sure\":\"high\"},{\"start\":2.6,\"end\":4.2,\"what\":\"Two people suddenly appear behind the counter when the player enters Mickey's. The same counter was visibly unstaffed through the large shop window immediately before entering.\",\"sure\":\"high\"},{\"start\":2.6,\"end\":4.2,\"what\":\"The tall object against the right-hand wall looks like a solid grey placeholder box, with no visible doors, drawers, handles or other details to identify it.\",\"sure\":\"medium\"},{\"start\":2.6,\"end\":4.2,\"what\":\"The interaction prompt combines talking to Sheila and leaving the office under a single Cross button, with no clear indication of which action is currently selected.\",\"sure\":\"medium\"},{\"start\":4.2,\"end\":6.2,\"what\":\"The walking drill instruction remains on screen while the conversation menu is open. It still tells the player to walk forwards and use Triangle to reset, while the conversation menu assigns Triangle to entering their own words.\",\"sure\":\"high\"}]}"
+}

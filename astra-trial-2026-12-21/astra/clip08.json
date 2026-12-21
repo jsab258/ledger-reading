@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip08.mp4",
+ "file_id": "file-6YgP3cTeryWX5gV2qXuuPu",
+ "seconds": 17.9,
+ "usage": {
+  "input_tokens": 10734,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 417,
+  "output_tokens_details": {
+   "reasoning_tokens": 16
+  },
+  "total_tokens": 11151
+ },
+ "video_reads": 8,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":4.6,\"what\":\"The reset prompt says 'pad Y', an Xbox button name. The DualSense equivalent is Triangle.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":3.6,\"what\":\"A flat, sharply rectangular dark patch sticks out beneath the back of the car and moves with it, looking like a separate piece of scenery rather than a natural shadow.\",\"sure\":\"medium\"},{\"start\":3.6,\"end\":4.6,\"what\":\"The car progressively sinks through the cobbled ground as it drives. The exhaust and rear bumper disappear beneath the paving, which reaches the number plate and rear lights by the end.\",\"sure\":\"high\"}]}"
+}

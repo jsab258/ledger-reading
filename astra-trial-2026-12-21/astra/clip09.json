@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip09.mp4",
+ "file_id": "file-CWDGLgjEQYsuN6oyMnGmFC",
+ "seconds": 26.9,
+ "usage": {
+  "input_tokens": 11730,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 607,
+  "output_tokens_details": {
+   "reasoning_tokens": 35
+  },
+  "total_tokens": 12337
+ },
+ "video_reads": 12,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":6.1,\"what\":\"The character's trousers poke through the lower part of his green coat. The coat hem looks like a separate rigid ring around his hips, particularly when he runs.\",\"sure\":\"high\"},{\"start\":2.2,\"end\":6.1,\"what\":\"The character slides across the yard much faster than his legs are moving. His running animation looks unusually slow, with his feet skating along the ground and both feet hanging in the air for long stretches.\",\"sure\":\"high\"}]}"
+}

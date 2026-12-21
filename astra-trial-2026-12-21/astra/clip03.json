@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip03.mp4",
+ "file_id": "file-VeEQeB4ikvCY84Y916mzDh",
+ "seconds": 19.4,
+ "usage": {
+  "input_tokens": 10432,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 568,
+  "output_tokens_details": {
+   "reasoning_tokens": 8
+  },
+  "total_tokens": 11000
+ },
+ "video_reads": 6,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":0.1,\"what\":\"The main menu description runs off the bottom of the screen, cutting off the last line, 'on.'\",\"sure\":\"high\"},{\"start\":0.0,\"end\":0.1,\"what\":\"The main menu says 'Keyboard and mouse' despite the player using a DualSense pad.\",\"sure\":\"medium\"},{\"start\":0.3,\"end\":0.6,\"what\":\"The Walking and Camera instructions say 'pad Y' for reset, even though the button checker recognises the DualSense. It should say Triangle.\",\"sure\":\"high\"},{\"start\":0.3,\"end\":0.6,\"what\":\"The drills list is cut off at the bottom of the panel, leaving only a thin strip of the next button visible below TURNS.\",\"sure\":\"high\"},{\"start\":0.6,\"end\":3.1,\"what\":\"The Turns drill prompt says 'hold A' and 'Reset [R] / pad Y' rather than giving DualSense controls. There is no Y button on the DualSense.\",\"sure\":\"high\"},{\"start\":0.6,\"end\":0.8,\"what\":\"The drill briefly shows a brightly lit street and taxi before the camera abruptly snaps to a completely different, almost black stretch of waterfront.\",\"sure\":\"high\"},{\"start\":0.7,\"end\":3.1,\"what\":\"The gameplay view is so dark that the player character, pavement and surrounding street are almost impossible to see. Most of the scene looks black apart from the skyline and the HUD.\",\"sure\":\"high\"},{\"start\":0.7,\"end\":0.9,\"what\":\"A large lamppost initially obscures the player character in the centre of the camera view.\",\"sure\":\"medium\"}]}"
+}

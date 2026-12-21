@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip06.mp4",
+ "file_id": "file-UEe9AUna3ZMZ54hHpJwHjg",
+ "seconds": 18.0,
+ "usage": {
+  "input_tokens": 9911,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 460,
+  "output_tokens_details": {
+   "reasoning_tokens": 62
+  },
+  "total_tokens": 10371
+ },
+ "video_reads": 8,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":8.6,\"what\":\"The driving yard reset prompt shows the keyboard key F4 instead of a DualSense button.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":8.6,\"what\":\"The character's blue trousers poke through his green coat during the walking animation. When he stops at about 3.2 seconds, a large blue patch remains visible through the side of the coat.\",\"sure\":\"high\"}]}"
+}

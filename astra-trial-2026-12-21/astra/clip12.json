@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip12.mp4",
+ "file_id": "file-4n1wCFSa33ubREKPSyqN5r",
+ "seconds": 22.9,
+ "usage": {
+  "input_tokens": 11899,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 591,
+  "output_tokens_details": {
+   "reasoning_tokens": 24
+  },
+  "total_tokens": 12490
+ },
+ "video_reads": 10,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.4,\"end\":1.6,\"what\":\"The cab has a conspicuous flat, hard-edged black rectangle underneath it instead of a natural-looking shadow.\",\"sure\":\"high\"},{\"start\":1.6,\"end\":1.7,\"what\":\"Frank instantly appears outside the cab on the passenger side, despite having been seated on the right. The camera snaps sideways and upwards, with no door opening or getting-out animation.\",\"sure\":\"high\"},{\"start\":1.6,\"end\":1.7,\"what\":\"The Triangle 'Get out' prompt is still displayed when Frank is already standing outside the cab.\",\"sure\":\"high\"},{\"start\":1.7,\"end\":4.1,\"what\":\"The prompt says 'Get in car two, by the driver's door' even though Frank is standing beside the cab's left-hand passenger door. The reference to 'car two' is also unclear.\",\"sure\":\"medium\"},{\"start\":1.9,\"end\":4.1,\"what\":\"The DualSense prompts suddenly change to keyboard keys: R1 becomes F4 for Reset and Cross becomes E for getting into the car.\",\"sure\":\"high\"}]}"
+}

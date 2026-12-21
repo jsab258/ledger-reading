@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip16.mp4",
+ "file_id": "file-8LSskzJAds92hWD9w6DvAk",
+ "seconds": 18.1,
+ "usage": {
+  "input_tokens": 8764,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 506,
+  "output_tokens_details": {
+   "reasoning_tokens": 8
+  },
+  "total_tokens": 9270
+ },
+ "video_reads": 8,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":5.6,\"what\":\"The reset prompt says 'pad Y', an Xbox button name. It should say Triangle for the DualSense.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":2.3,\"what\":\"A flat, sharply rectangular dark patch follows directly underneath the car, looking like a floating shadow plate rather than a natural shadow.\",\"sure\":\"medium\"},{\"start\":2.4,\"end\":3.1,\"what\":\"The taxi sinks into the rising cobbled road instead of driving up it. The bumper, boot, windows and finally the roof sign disappear beneath the paving.\",\"sure\":\"high\"},{\"start\":3.1,\"end\":3.7,\"what\":\"The taxi is completely hidden by the road. The chase camera moves straight into the cobbles until their enlarged texture fills almost the entire view.\",\"sure\":\"high\"},{\"start\":3.7,\"end\":5.6,\"what\":\"The camera passes through the road and reveals the taxi driving underneath it. A huge black underside of the road hangs overhead, blocking the sky and most of the town for the rest of the clip.\",\"sure\":\"high\"}]}"
+}

@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip07.mp4",
+ "file_id": "file-WWUSVdmKT6xmLr6kfui5Fn",
+ "seconds": 17.9,
+ "usage": {
+  "input_tokens": 8972,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 483,
+  "output_tokens_details": {
+   "reasoning_tokens": 16
+  },
+  "total_tokens": 9455
+ },
+ "video_reads": 8,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":6.1,\"what\":\"The driving-yard reset instruction says 'pad RB', which is an Xbox button name. It should say R1 for the DualSense.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":6.1,\"what\":\"The car has a conspicuous flat, dark rectangular shadow underneath it, with straight edges and square corners that make it look like a black mat moving with the car.\",\"sure\":\"high\"},{\"start\":0.6,\"end\":2.4,\"what\":\"The 'A Get out' prompt shows an Xbox A button instead of the DualSense Cross button.\",\"sure\":\"high\"},{\"start\":3.6,\"end\":6.1,\"what\":\"The 'A Get out' prompt reappears after the reset, again showing an Xbox A button instead of the DualSense Cross button.\",\"sure\":\"high\"}]}"
+}

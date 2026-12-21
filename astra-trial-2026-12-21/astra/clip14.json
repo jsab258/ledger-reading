@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip14.mp4",
+ "file_id": "file-TWKoQoVnZkAzB48DhESLb5",
+ "seconds": 18.2,
+ "usage": {
+  "input_tokens": 11641,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 597,
+  "output_tokens_details": {
+   "reasoning_tokens": 21
+  },
+  "total_tokens": 12238
+ },
+ "video_reads": 6,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":3.4,\"what\":\"The car is sunk into the cobbled yard. Its wheels and lower rear body are completely buried, with the paving cutting across the body just below the rear lights.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":3.4,\"what\":\"The brick wall ahead appears to float above the yard, with a visible gap underneath through which the scenery beyond can be seen.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":5.6,\"what\":\"The reset instruction reads 'Reset [R] / pad Y'. Y is an Xbox button label, not the DualSense's Triangle.\",\"sure\":\"high\"},{\"start\":0.4,\"end\":1.2,\"what\":\"The 'Get out' prompt shows an Xbox A button instead of the DualSense Cross button.\",\"sure\":\"high\"},{\"start\":1.2,\"end\":2.2,\"what\":\"The 'Get out' prompt unexpectedly switches from A to the keyboard key E despite the player using a DualSense.\",\"sure\":\"high\"},{\"start\":2.2,\"end\":5.6,\"what\":\"The 'Get out' prompt switches back to the Xbox A button rather than showing the DualSense Cross button.\",\"sure\":\"high\"},{\"start\":3.4,\"end\":5.6,\"what\":\"The entire nearby yard abruptly disappears around the stationary car. The cobbles, wall and surrounding objects vanish, leaving a vast, nearly black surface with only distant buildings visible. The car's previously buried lower body suddenly becomes visible.\",\"sure\":\"high\"},{\"start\":3.4,\"end\":5.6,\"what\":\"A large, featureless black slab covers the centre of the car's lower rear and extends off the bottom of the screen, looking like unfinished or misplaced geometry.\",\"sure\":\"medium\"}]}"
+}

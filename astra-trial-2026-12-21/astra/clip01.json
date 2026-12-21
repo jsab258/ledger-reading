@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip01.mp4",
+ "file_id": "file-UU8VZUExMcycJUpTLRe71U",
+ "seconds": 24.2,
+ "usage": {
+  "input_tokens": 12131,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 735,
+  "output_tokens_details": {
+   "reasoning_tokens": 18
+  },
+  "total_tokens": 12866
+ },
+ "video_reads": 8,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":2.6,\"what\":\"The door prompt says 'A Go into Mickey\u2019s' instead of showing the DualSense Cross button. The instructions above it also tell the player to press the keyboard's E key.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":6.2,\"what\":\"The reset instruction shows keyboard R and Xbox 'pad Y' instead of the DualSense Triangle button.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":2.6,\"what\":\"The reset instruction wraps awkwardly, leaving the single letter Y stranded on a second line.\",\"sure\":\"high\"},{\"start\":1.6,\"end\":2.6,\"what\":\"The character keeps taking walking steps against the closed office door without moving forward.\",\"sure\":\"medium\"},{\"start\":2.4,\"end\":2.8,\"what\":\"The office counter looks unstaffed through the shop window, but two people suddenly appear behind it when the view switches indoors.\",\"sure\":\"medium\"},{\"start\":2.6,\"end\":6.2,\"what\":\"The walking instruction says 'hold W' even though the player is using a DualSense pad.\",\"sure\":\"high\"},{\"start\":2.6,\"end\":4.2,\"what\":\"The indoor interaction prompts use Xbox A and LB for talking, leaving and picking an action instead of DualSense Cross and L1.\",\"sure\":\"high\"},{\"start\":2.6,\"end\":4.2,\"what\":\"The talk and leave actions are run together under one button prompt, with no clear indication of which action is currently selected.\",\"sure\":\"medium\"},{\"start\":2.6,\"end\":4.2,\"what\":\"A large featureless grey rectangular block stands against the right-hand office wall, looking like an unfinished placeholder for a cabinet.\",\"sure\":\"medium\"},{\"start\":4.2,\"end\":6.2,\"what\":\"The conversation menu gives keyboard-only controls, including Up, Down, Enter, Tab, L and F2, with no DualSense button equivalents.\",\"sure\":\"high\"},{\"start\":4.2,\"end\":6.2,\"what\":\"The instruction to walk inside the room stays on screen while the conversation menu is open, even though the player is now choosing dialogue.\",\"sure\":\"medium\"}]}"
+}

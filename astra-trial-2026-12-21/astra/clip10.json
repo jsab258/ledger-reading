@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip10.mp4",
+ "file_id": "file-4KeHzD72yxBDbydJMLBfbd",
+ "seconds": 24.0,
+ "usage": {
+  "input_tokens": 8416,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 654,
+  "output_tokens_details": {
+   "reasoning_tokens": 20
+  },
+  "total_tokens": 9070
+ },
+ "video_reads": 12,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":0.3,\"what\":\"The Reset prompt flickers between the keyboard key F4 and the DualSense R1 button.\",\"sure\":\"high\"},{\"start\":1.3,\"end\":1.4,\"what\":\"The Reset prompt briefly switches from R1 to the keyboard key F4.\",\"sure\":\"high\"},{\"start\":1.6,\"end\":1.7,\"what\":\"Both control prompts switch to keyboard keys: F4 for Reset and F for Get out, instead of R1 and Triangle.\",\"sure\":\"high\"},{\"start\":1.8,\"end\":2.3,\"what\":\"The Reset prompt repeatedly flickers between F4 and R1 while the pause menu is open and as the drill resumes.\",\"sure\":\"high\"},{\"start\":2.2,\"end\":2.3,\"what\":\"The Get out prompt briefly shows the keyboard key F instead of Triangle.\",\"sure\":\"high\"}]}"
+}

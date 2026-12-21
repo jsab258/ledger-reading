@@ -1,0 +1,23 @@
+{
+ "clip": "videos/clip15.mp4",
+ "file_id": "file-Ge6ZkqrWSFSUf162z2Egfh",
+ "seconds": 25.7,
+ "usage": {
+  "input_tokens": 11097,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 847,
+  "output_tokens_details": {
+   "reasoning_tokens": 32
+  },
+  "total_tokens": 11944
+ },
+ "video_reads": 12,
+ "answer": "{\"clean\":false,\"faults\":[{\"start\":0.0,\"end\":6.1,\"what\":\"The reset instruction at the top of the screen says 'pad RB', an Xbox button name, instead of R1 on the DualSense.\",\"sure\":\"high\"},{\"start\":0.0,\"end\":0.4,\"what\":\"The 'A Get out' prompt shows an Xbox A button instead of the DualSense Cross button.\",\"sure\":\"high\"},{\"start\":0.4,\"end\":0.6,\"what\":\"The ledger flashes open, switches from People to Money and disappears again in just two frames, too quickly to read.\",\"sure\":\"medium\"},{\"start\":0.4,\"end\":0.6,\"what\":\"The ledger shows keyboard controls Q, E, L and Esc rather than DualSense controls.\",\"sure\":\"high\"},{\"start\":0.6,\"end\":1.7,\"what\":\"The 'Get out' prompt again shows Xbox A rather than Cross.\",\"sure\":\"high\"},{\"start\":0.9,\"end\":1.0,\"what\":\"The camera abruptly snaps from a side view of the stationary taxi to directly behind it, skipping the intervening rotation.\",\"sure\":\"high\"},{\"start\":1.7,\"end\":2.2,\"what\":\"The pause screen exposes developer-facing wording such as 'its feel rows' and the internal notes storage name 'ledger.notes.LAB-DRIVE-YARD'.\",\"sure\":\"medium\"},{\"start\":2.2,\"end\":2.4,\"what\":\"On returning from pause, the 'Get out' prompt briefly switches to the keyboard key E despite the player using a pad.\",\"sure\":\"high\"},{\"start\":2.4,\"end\":3.4,\"what\":\"The 'Get out' prompt switches back to Xbox A instead of the DualSense Cross button.\",\"sure\":\"high\"},{\"start\":3.4,\"end\":6.1,\"what\":\"The Driving Yard menu instructions also identify the reset button as 'pad RB' instead of R1.\",\"sure\":\"high\"}]}"
+}
