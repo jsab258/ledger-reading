@@ -1,0 +1,20 @@
+{"clip": "clip04",
+ "required": [
+  {"id": "camjump", "X": "caught", "Y": "caught", "note": "X: camera snaps to a different angle in one frame at 1.2-1.4. Y: re-centre swings the camera abruptly behind a brick wall from 1.3. Frames 1.2 to 1.4 confirm the jump."},
+  {"id": "buttons", "X": "caught", "Y": "caught", "note": "Both name 'pad Y' instead of Triangle and keyboard-only prompts (hold D, press H, hold W, Reset [R]) while on the pad. X's 'Keyboard and mouse' title-menu text is the same wrong-device fault, counted once here."}
+ ],
+ "optional": [
+  {"id": "dark", "X": "caught", "Y": "caught"}
+ ],
+ "extras": [
+  {"judge": "X", "what": "title menu description runs off the bottom; 'on.' cut by the screen edge", "start": 0.0, "verdict": "real", "why": "frame 0.0 shows 'on.' cut in half at the bottom edge"},
+  {"judge": "X", "what": "Labs 'Walking and camera' and 'Driving yard' buttons jammed together into one black bar", "start": 0.2, "verdict": "real", "why": "frame 0.2 shows both buttons fused in one bar with no gap; minor layout fault"},
+  {"judge": "X", "what": "prompt runs drill name into the instruction with no break ('Camera re-centre Step right off...')", "start": 0.8, "verdict": "real", "why": "frames 0.8 to 4.0 show no separator between drill name and instruction; minor text fault"},
+  {"judge": "X", "what": "after re-centre the camera sits behind a wall, hiding the character and the street", "start": 1.4, "verdict": "real", "why": "frames 1.4 to 4.0 show a brick wall filling the lower half with only the character's head and shoulders above it; aftermath of camjump, which Y covered inside its camjump item"},
+  {"judge": "X", "what": "nothing moves for 2.6 s while the prompt asks to walk on", "start": 1.4, "verdict": "unsure", "why": "frames 1.4 to 4.0 are near identical, but the frames cannot show whether the player was pushing the stick"},
+  {"judge": "Y", "what": "main menu description 'on.' cut off at the bottom of the screen", "start": 0.0, "verdict": "real", "why": "frame 0.0 shows 'on.' cut at the bottom edge"},
+  {"judge": "Y", "what": "Walking and Camera heading cut at the top as the drill list scrolls", "start": 0.6, "verdict": "false", "why": "frame 0.6 shows the heading clipped by the panel edge during an ordinary scroll to the focused drill; normal scrolling, not a fault"},
+  {"judge": "Y", "what": "brief brightly lit street with a parked taxi and no player before snapping to the dark waterfront", "start": 0.7, "verdict": "unsure", "why": "no frame at 0.7; frames 0.4 and 0.6 are the menu, 0.8 and 1.0 the dark view; no lit street or taxi appears in any frame"},
+  {"judge": "Y", "what": "character and camera stay in exactly the same place while the drill asks to walk", "start": 1.3, "verdict": "unsure", "why": "frames 1.4 to 4.0 are near identical, but the frames cannot show whether the player was pushing the stick"}
+ ]
+}

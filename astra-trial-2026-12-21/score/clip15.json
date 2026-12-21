@@ -1,0 +1,24 @@
+{"clip": "clip15",
+ "required": [
+  {"id": "overlap", "X": "missed", "Y": "missed", "note": "Neither names the Get out prompt lying over the yard page text. X's overlap items are about the top 'Driving yard' banner (over the Ledger at 0.4, and over the pause screen and drill list), a different object."},
+  {"id": "buttons", "X": "caught", "Y": "caught", "note": "Both name 'pad RB' in the banner and drill list, 'A' on the Get out prompt and keyboard-only hints on the Ledger while on the pad."}
+ ],
+ "optional": [],
+ "extras": [
+  {"judge": "X", "what": "Get out prompt flips to 'E' while on the pad", "start": 2.2, "verdict": "false", "why": "KeyE pressed at 2.17; the keyboard name right after a keyboard press is correct, and it is back to the pad name by 2.4."},
+  {"judge": "X", "what": "Ledger pops open for one frame and vanishes", "start": 0.4, "verdict": "false", "why": "Ledger opens and closes amid rapid player presses (pad and Q around 0.25 to 0.45); following input, not a fault."},
+  {"judge": "X", "what": "'Driving yard' banner drawn over the top edge of the Ledger page", "start": 0.4, "verdict": "real", "why": "At 0.4 the banner box sits on the Ledger page's top border beside the title."},
+  {"judge": "X", "what": "Camera swings and snaps a quarter turn from side to behind the standing cab", "start": 0.8, "verdict": "unsure", "why": "About 90 degrees between 0.8 and 1.0 against about 30 elsewhere, but the right stick was in use (0.45, 0.65); a snap cannot be told from a fast swing at five frames a second."},
+  {"judge": "X", "what": "Hard-edged flat shadow slab sticking out past the cab", "start": 0.0, "verdict": "unsure", "why": "A rectangular hard-edged shadow extends behind the bumper (1.0, 1.4); could be ordinary directional light or a proxy shadow."},
+  {"judge": "X", "what": "Thin white stick pokes down under the rear bumper", "start": 1.0, "verdict": "false", "why": "Zoomed at 1.0 and 1.4 it is the exhaust pipe seen from behind; plain prototype look, not a fault."},
+  {"judge": "X", "what": "Driver seated too far back, body in rear door window", "start": 0.0, "verdict": "real", "why": "At 0.0 and 2.6 the driver's torso is behind the B-pillar in the rear window while the wheel and hands are forward."},
+  {"judge": "X", "what": "Pause screen shows developer text (ledger.notes key, '62 deg / design value')", "start": 1.8, "verdict": "unsure", "why": "Text is plainly there at 1.8 and 2.0, but it is the lab drill's deliberate feel-notes screen for testers."},
+  {"judge": "X", "what": "'Driving yard' banner stays drawn over the pause screen and drill list", "start": 1.8, "verdict": "false", "why": "The banner sits above the pages at 1.8 to 6.0 and covers nothing; keeping it shown is a design choice."},
+  {"judge": "X", "what": "After 'Leave the lab' is highlighted, drill resumes and list appears late", "start": 2.0, "verdict": "false", "why": "Pause closes and the list opens at fresh presses (3.38); no wrong response visible in the frames."},
+  {"judge": "X", "what": "Drill list sits unchanged with highlight stuck on Corners", "start": 3.4, "verdict": "false", "why": "No presses logged after 3.38; a still menu with no input is correct."},
+  {"judge": "X", "what": "Plain untextured brown box on the yard", "start": 0.0, "verdict": "false", "why": "A plain box prop; only the unfinished look of a prototype."},
+  {"judge": "Y", "what": "Ledger flashes open, switches tab and disappears too fast to read", "start": 0.4, "verdict": "false", "why": "Opens, changes tab (Q at 0.45) and closes in step with the player's rapid presses; not a fault."},
+  {"judge": "Y", "what": "Camera snaps from side view to directly behind the cab", "start": 0.9, "verdict": "unsure", "why": "About 90 degrees between 0.8 and 1.0 while the right stick was in use; snap versus fast swing cannot be told at five frames a second."},
+  {"judge": "Y", "what": "Pause screen exposes developer wording and the notes storage name", "start": 1.7, "verdict": "unsure", "why": "Text is plainly there at 1.8 and 2.0, but it is the lab drill's deliberate feel-notes screen for testers."},
+  {"judge": "Y", "what": "Get out prompt briefly shows keyboard 'E' while on the pad", "start": 2.2, "verdict": "false", "why": "KeyE pressed at 2.17; the keyboard name right after a keyboard press is correct."}
+ ]}

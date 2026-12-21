@@ -1,0 +1,18 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 6.0, "what": "The banner at the top of the screen reads 'Reset [F4] / pad RB': a keyboard key and an Xbox button name (RB) instead of the DualSense's R1, shown the whole clip while the player is on the pad.", "sure": "high"},
+{"start": 0.0, "end": 3.2, "what": "The prompt under the cab says 'A Get out': A is an Xbox button, not a DualSense one (should be Cross, Circle, Square or Triangle).", "sure": "high"},
+{"start": 2.2, "end": 2.4, "what": "The prompt flips to 'E Get out' for a moment, showing a keyboard key while the player uses the pad, then flips back to 'A'.", "sure": "high"},
+{"start": 3.4, "end": 6.0, "what": "The Driving yard drill list text says 'Reset (F4, or pad RB)': keyboard key plus Xbox button name instead of the DualSense's R1.", "sure": "high"},
+{"start": 0.4, "end": 0.6, "what": "The Ledger book pops open for a single frame and vanishes again straight away, a flash of a full-screen menu over the driving view.", "sure": "medium"},
+{"start": 0.4, "end": 0.6, "what": "The Ledger page shows keyboard controls only: 'Q' and 'E' beside the tabs and 'L or Esc: close', 'A letter: jump' at the bottom, while the player uses the pad.", "sure": "high"},
+{"start": 0.4, "end": 0.6, "what": "The 'Driving yard' banner sits on top of the Ledger page, covering the top edge of the page next to the title.", "sure": "high"},
+{"start": 0.0, "end": 1.6, "what": "With the cab standing still, the camera swings back and forth around it and snaps about a quarter turn in one step, from a side view to straight behind the car (0.8 to 1.0 s).", "sure": "medium"},
+{"start": 0.0, "end": 3.2, "what": "The cab's shadow is a hard-edged flat dark slab that sticks out well past the car's outline, most visible behind the rear bumper when seen from behind.", "sure": "medium"},
+{"start": 1.0, "end": 1.4, "what": "A thin white stick pokes down from under the rear bumper towards the ground.", "sure": "low"},
+{"start": 0.0, "end": 3.2, "what": "The driver looks seated too far back: his body shows in the rear door window behind the pillar while his hands reach forward to the wheel.", "sure": "low"},
+{"start": 1.8, "end": 2.2, "what": "The pause screen shows developer text to the player: 'kept for this drill under ledger.notes.LAB-DRIVE-YARD' and a raw '62 deg / design value' row.", "sure": "medium"},
+{"start": 1.8, "end": 2.2, "what": "The 'Driving yard' banner stays drawn over the pause screen and later over the drill list instead of hiding with the game view.", "sure": "low"},
+{"start": 2.0, "end": 3.4, "what": "After the highlight moves to 'Leave the lab', the pause screen closes and the drill carries on for over a second with the cab standing still before the drill list appears, so the choice seems to answer late or wrongly.", "sure": "low"},
+{"start": 3.4, "end": 6.0, "what": "The drill list then sits unchanged for over two and a half seconds with the highlight stuck on 'Corners'; nothing on it responds.", "sure": "low"},
+{"start": 0.0, "end": 3.2, "what": "A plain untextured brown box sits on the yard, looking like a stand-in block rather than a real object.", "sure": "low"}
+]}

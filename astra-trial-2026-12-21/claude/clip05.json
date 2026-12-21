@@ -1,0 +1,10 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 5.4, "what": "The banner at the top says \"Reset [R] / pad Y\" the whole clip. Y is an Xbox button name; on the DualSense it should say Triangle (or whichever DualSense button resets).", "sure": "high"},
+{"start": 1.2, "end": 2.0, "what": "The on-screen prompt reads \"A Get out\". A is an Xbox button name, not a DualSense one (Cross, Circle, Square or Triangle).", "sure": "high"},
+{"start": 0.8, "end": 1.6, "what": "The driver sits in the back half of the cab, behind the middle door pillar, with his hands held up in mid-air well short of the steering wheel. Nobody is at the wheel while the cab drives.", "sure": "high"},
+{"start": 3.2, "end": 4.6, "what": "Seen from the other side, the driver again sits in the rear door's window, a full seat behind the steering wheel, his fists waving in the air instead of holding the wheel.", "sure": "high"},
+{"start": 4.2, "end": 4.6, "what": "The camera swings right up against a building corner: a black drainpipe fills the middle of the screen and blocks the cab, the brick wall is pressed against the lens on the right, and a plain pale block slides across the bottom corner. The camera does not keep clear of the wall.", "sure": "high"},
+{"start": 0.0, "end": 1.0, "what": "The caption says the cab hits a wall and has a dented wing, but no crash is seen and no dent shows on any wing of the cab as it turns all the way round.", "sure": "low"},
+{"start": 0.0, "end": 5.4, "what": "Inside the cab the seats and headrests are plain grey blocks rather than real seats, visible through every window.", "sure": "low"},
+{"start": 2.4, "end": 3.2, "what": "Looking away from the town, the view is just a flat dark ground ending in a straight line against a blank grey sky, like the edge of an empty test map.", "sure": "low"}
+]}

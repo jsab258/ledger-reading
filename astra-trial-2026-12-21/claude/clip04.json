@@ -1,0 +1,12 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 0.2, "what": "On the title menu the description text under the buttons runs off the bottom of the screen: the last word 'on.' is cut in half by the screen edge.", "sure": "high"},
+{"start": 0.0, "end": 0.2, "what": "The title menu tells the player 'Keyboard and mouse' although the player is using the DualSense pad.", "sure": "medium"},
+{"start": 0.2, "end": 0.4, "what": "On the Labs page the 'Walking and camera' and 'Driving yard' buttons are jammed together with no gap, so they read as one black bar.", "sure": "low"},
+{"start": 0.4, "end": 0.8, "what": "The Walking and camera page says 'Reset (R, or pad Y)'. Y is not a DualSense button; it should say Triangle.", "sure": "high"},
+{"start": 0.8, "end": 4.0, "what": "The on-screen prompt shows only keyboard keys (hold D, Press H, hold W, Reset [R]) and 'pad Y' while the player is on the pad. There are no DualSense names such as Triangle or the sticks.", "sure": "high"},
+{"start": 0.8, "end": 4.0, "what": "The prompt runs the drill name straight into the instruction with no break ('Camera re-centre Step right off...', 'Camera re-centre Walk on...'), so it reads as one garbled sentence.", "sure": "low"},
+{"start": 0.8, "end": 1.2, "what": "The street is so dark and grainy that the player character and the pavement can hardly be made out.", "sure": "medium"},
+{"start": 1.2, "end": 1.4, "what": "When re-centre is pressed the camera snaps to a completely different angle in one frame instead of swinging round smoothly behind the character.", "sure": "medium"},
+{"start": 1.4, "end": 4.0, "what": "After the re-centre the camera ends up facing a wall or kerb side-on, with the character hidden behind it and only the top of the head showing. The view is blocked and the street is no longer visible.", "sure": "high"},
+{"start": 1.4, "end": 4.0, "what": "For 2.6 seconds nothing moves: the character stays in the same spot and the camera stays frozen while the prompt asks the player to walk on along the pavement. The character looks stuck or the walk input does nothing.", "sure": "medium"}
+]}

@@ -1,0 +1,21 @@
+{"clip": "clip11",
+ "required": [
+  {"id": "noexit", "X": "missed", "Y": "missed", "note": "Neither judge says the get-out press did nothing. X only says the car stood still and throttle or steering might not have worked, which is a different action."},
+  {"id": "buttons", "X": "caught", "Y": "caught", "note": "Both name 'pad Y' on the reset banner, the Xbox A on the Get out prompt, and keyboard E shown at 0.4 s while on pad."},
+  {"id": "slab", "X": "caught", "Y": "missed", "note": "X: the lower rear of the car reads as a big flat black shape (the near-black slab). Y does not mention it."}
+ ],
+ "optional": [
+  {"id": "boxes", "X": "caught", "Y": "missed"}
+ ],
+ "extras": [
+  {"judge": "X", "what": "Main menu description runs off the bottom edge, 'on.' cut in half", "start": 0.0, "verdict": "real", "why": "Frame 0.0 shows 'on.' clipped by the bottom edge"},
+  {"judge": "X", "what": "Main menu description says 'Keyboard and mouse' while the player is on the pad", "start": 0.0, "verdict": "unsure", "why": "Text is there, but it is a static description of input, not a button prompt; may be stale or intended"},
+  {"judge": "X", "what": "Labs buttons Walking and Camera and Driving Yard jammed together, gold highlight runs into the second", "start": 0.2, "verdict": "real", "why": "Frame 0.2 shows no gap and the Driving Yard box cutting the gold outline"},
+  {"judge": "X", "what": "Get out prompt back to keyboard E from 2.0 s while the player is on the pad (part of the flipping item)", "start": 2.0, "verdict": "false", "why": "Player switched to keyboard at 1.87 s (KeyA), so E is correct; the rest of that item counts under buttons"},
+  {"judge": "X", "what": "Car stays completely still; throttle or steering may have done nothing", "start": 0.4, "verdict": "unsure", "why": "Car is indeed still in all frames, but nothing shows the player tried to drive; speculative"},
+  {"judge": "Y", "what": "Main menu description runs into the bottom of the screen, 'on.' cut", "start": 0.0, "verdict": "real", "why": "Frame 0.0 shows 'on.' clipped by the bottom edge"},
+  {"judge": "Y", "what": "Main menu says 'Keyboard and mouse' while the player uses a DualSense", "start": 0.0, "verdict": "unsure", "why": "Text is there, but it is a static description of input, not a button prompt; may be stale or intended"},
+  {"judge": "Y", "what": "Driving Yard button covers the right edge of the gold outline around Walking and Camera", "start": 0.1, "verdict": "real", "why": "Frame 0.2 shows the overlap and no gap"},
+  {"judge": "Y", "what": "Get out prompt switches back to keyboard E from 2.1 s, no DualSense prompt", "start": 2.1, "verdict": "false", "why": "Keyboard name shown right after the keyboard press at 1.87 s is correct"}
+ ]
+}

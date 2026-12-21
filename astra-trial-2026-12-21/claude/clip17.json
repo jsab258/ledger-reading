@@ -1,0 +1,8 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 6.0, "what": "The banner at the top reads 'Reset [R] / pad Y': Y is an Xbox button name, not the DualSense's (it should say Triangle).", "sure": "high"},
+{"start": 5.8, "end": 6.0, "what": "The 'Get out' prompt shows an 'A' button, an Xbox name; on the DualSense it should be Cross.", "sure": "high"},
+{"start": 2.2, "end": 6.0, "what": "The taxi has sunk into the cobbled ground: no wheels are visible and the lower body, bumper and sills are buried below the cobbles while it drives and turns, so it glides like a boat half under the surface.", "sure": "high"},
+{"start": 0.0, "end": 2.2, "what": "The back of the taxi below the boot is a plain flat black block with a dark flat slab under it instead of a bumper, exhaust and wheels; no tyres are visible.", "sure": "medium"},
+{"start": 5.6, "end": 6.0, "what": "The camera suddenly lurches in close and low behind the car within a fraction of a second (the car roughly doubles in size between frames), a jarring snap rather than a smooth follow.", "sure": "medium"},
+{"start": 0.0, "end": 1.4, "what": "The hut on the far right looks to hover above the ground in the fog, with its base not meeting the yard's edge.", "sure": "low"}
+]}

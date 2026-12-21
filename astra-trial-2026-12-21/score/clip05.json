@@ -1,0 +1,17 @@
+{"clip": "clip05",
+ "required": [
+  {"id": "camsolid", "X": "caught", "Y": "caught", "note": "Both name the camera swinging into the building corner (drainpipe and brick wall filling the view) at 4.1 to 4.6, inside the widened span 2.8 to 6.5."},
+  {"id": "buttons", "X": "caught", "Y": "caught", "note": "Both name 'pad Y' in the reset banner and the 'A Get out' prompt as Xbox names while on the pad."}
+ ],
+ "optional": [
+  {"id": "slab", "X": "missed", "Y": "caught"},
+  {"id": "boxes", "X": "caught", "Y": "missed"}
+ ],
+ "extras": [
+  {"judge": "X", "what": "driver sits behind the middle pillar, hands in mid-air short of the wheel (listed twice, 0.8 to 1.6 and 3.2 to 4.6, counted once)", "start": 0.8, "verdict": "real", "why": "At 1.2, 1.8, 3.6 and 4.0 the driver is plainly a seat behind the wheel with his hands held in the air."},
+  {"judge": "X", "what": "caption says the cab hit a wall with a dented wing but no crash or dent is seen", "start": 0.0, "verdict": "unsure", "why": "The crash may have come before the clip; the wheel arches show stepped edges on both sides, so whether a dent is shown cannot be told."},
+  {"judge": "X", "what": "view away from town is flat dark ground ending in a straight line against blank grey sky", "start": 2.4, "verdict": "false", "why": "At 2.4 to 2.8 it is the bare edge of the empty driving yard: the plain unfinished look of a prototype, not a fault."},
+  {"judge": "Y", "what": "wheels do not rotate as the cab moves", "start": 0.0, "verdict": "unsure", "why": "At five frames a second an evenly spaced ring of rim holes looks alike at any turn, so rotation cannot be judged from these frames."},
+  {"judge": "Y", "what": "driver sits too far back, hands short of the wheel (listed twice, 0.6 to 1.9 and 3.3 to 4.7, counted once)", "start": 0.6, "verdict": "real", "why": "At 1.2, 1.8, 3.6 and 4.0 the driver is plainly behind the front door pillar with his hands in the air."}
+ ]
+}

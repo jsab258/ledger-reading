@@ -1,0 +1,11 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 0.2, "what": "On the main menu the description text under the buttons runs off the bottom of the screen: the last word 'on.' is cut in half by the screen edge.", "sure": "high"},
+{"start": 0.0, "end": 0.2, "what": "The main menu description tells the player 'Keyboard and mouse' although the player is on the DualSense pad.", "sure": "medium"},
+{"start": 0.2, "end": 0.4, "what": "In the Labs menu the 'WALKING AND CAMERA' and 'DRIVING YARD' buttons are jammed against each other with no gap, and the gold highlight frame of the first button runs into the second.", "sure": "medium"},
+{"start": 0.4, "end": 4.0, "what": "The banner at the top reads 'Reset [R] / pad Y': a keyboard key and an Xbox button name instead of the DualSense Triangle.", "sure": "high"},
+{"start": 0.8, "end": 2.0, "what": "The get-out prompt on the car shows 'A Get out', an Xbox button name, instead of the DualSense button (e.g. Triangle or Circle).", "sure": "high"},
+{"start": 0.4, "end": 4.0, "what": "The get-out prompt keeps flipping between button styles with nothing changing on screen: keyboard 'E' at 0.4 s, Xbox 'A' from 0.8 s, then back to keyboard 'E' from 2.0 s to the end, while the player is on the pad.", "sure": "high"},
+{"start": 0.4, "end": 4.0, "what": "The car stays completely still for the whole 3.6 s in the driving yard, with no movement and no camera motion. If the player was pressing the throttle or steering, the controls did nothing.", "sure": "low"},
+{"start": 0.4, "end": 4.0, "what": "The chase camera sits so low and close that the bottom of the car is cut off by the screen edge, and the lower rear of the car reads as a big flat black shape. A small white mark is cut off at the bottom edge under the car.", "sure": "low"},
+{"start": 0.4, "end": 4.0, "what": "Through the rear window the car's interior is made of plain grey blocks standing in for seats and headrests.", "sure": "low"}
+]}

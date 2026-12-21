@@ -1,0 +1,21 @@
+{"clip": "clip14",
+ "required": [
+  {"id": "noexit", "X": "missed", "Y": "missed", "note": "Both saw the yard vanish at 3.4 s but neither said the player tries to get out on the flat ground and cannot."},
+  {"id": "buttons", "X": "caught", "Y": "caught", "note": "Both named the pad Y reset label and the A Get out prompt as Xbox names on a DualSense."}
+ ],
+ "optional": [
+  {"id": "slab", "X": "caught", "Y": "caught"},
+  {"id": "boxes", "X": "missed", "Y": "missed"}
+ ],
+ "extras": [
+  {"judge": "X", "what": "car sunk into the cobbled yard, no wheels showing", "start": 0.0, "verdict": "real", "why": "Frames 0.0 to 3.2 show the body ending flush with the cobbles at bumper height, with no wheels."},
+  {"judge": "X", "what": "brick wall floats with a gap underneath showing scenery beyond", "start": 0.0, "verdict": "real", "why": "A bright strip with distant shapes in it shows between the wall base and the cobbles in the middle of the wall."},
+  {"judge": "X", "what": "Get out prompt switches from A to keyboard E while on the pad", "start": 1.2, "verdict": "false", "why": "The player pressed a key at 0.87 s and the pad again at 2.07 s, so E from 1.2 to 2.0 s is correct."},
+  {"judge": "X", "what": "whole yard abruptly disappears around the stationary car", "start": 3.4, "verdict": "unsure", "why": "The swap is plain between 3.2 and 3.4 s, but the exit test on flat ground starts right after, so it may be a deliberate move by the drill."},
+  {"judge": "Y", "what": "A and E flip on the Get out prompt with nothing pressed", "start": 1.2, "verdict": "false", "why": "There was a key press at 0.87 s and a pad press at 2.07 s, so both switches are correct."},
+  {"judge": "Y", "what": "Get out prompt drawn over the number plate", "start": 0.4, "verdict": "false", "why": "It is a fixed-position on-screen prompt that overlaps the plate for one frame as the camera settles: normal HUD placement, a matter of taste."},
+  {"judge": "Y", "what": "taxi sunk into the cobbles, lower body appears when the yard goes", "start": 0.0, "verdict": "real", "why": "Same as X: no wheels and the body flush with the cobbles from 0.0 to 3.2 s."},
+  {"judge": "Y", "what": "whole driving yard disappears from one frame to the next", "start": 3.2, "verdict": "unsure", "why": "The swap is plainly visible, but it may be the drill moving the cab to flat ground on purpose for the exit test."},
+  {"judge": "Y", "what": "taxi stands on a plain flat black ground like a void", "start": 3.4, "verdict": "false", "why": "An untextured flat test ground is the plain unfinished look of a prototype."},
+  {"judge": "Y", "what": "skip, planks and plant pot look perched on top of the yard wall", "start": 0.0, "verdict": "unsure", "why": "Their bottoms meet the wall top, but that fits objects standing behind the wall with their lower parts hidden."}
+ ]}

@@ -1,0 +1,10 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 0.2, "what": "On the title menu the short description under the buttons runs off the bottom of the screen: the last word 'on.' is cut in half. The same text also tells the player the game is played with keyboard and mouse while a pad is in use.", "sure": "high"},
+{"start": 0.4, "end": 0.6, "what": "The Walking and Camera page says reset is 'R, or pad Y'. Y is not a DualSense button; on this pad it should be Triangle (or the matching DualSense button).", "sure": "high"},
+{"start": 0.4, "end": 0.6, "what": "The Walking and Camera panel runs past the bottom edge of the screen: a third drill button under PACE and TURNS is cut off, with no sign it can be scrolled.", "sure": "low"},
+{"start": 0.6, "end": 3.0, "what": "The on-screen drill prompt reads 'Turns Turn left: hold A — Reset [R] / pad Y'. It uses Xbox/keyboard names (A, Y) instead of DualSense names while the pad is in use, and the label 'Turns Turn left' has the drill name run straight into the instruction with no separator.", "sure": "high"},
+{"start": 0.6, "end": 0.8, "what": "For a moment the street is shown with no player character on screen in a third-person view; only a figure cut off at the right edge is visible.", "sure": "low"},
+{"start": 0.8, "end": 3.0, "what": "After the drill start the camera sits so a lamppost runs straight up the middle of the screen right beside and partly in front of the player, splitting the view and hiding part of him.", "sure": "medium"},
+{"start": 0.8, "end": 3.0, "what": "The drill scene is almost black: the lamppost right next to the player gives no light, so the player character and the pavement are barely visible dark shapes and the player can hardly see what he is doing.", "sure": "medium"},
+{"start": 1.0, "end": 3.0, "what": "The prompt asks the player to hold the button to turn left, but the character and camera do not move at all for two seconds; the view stays frozen frame to frame, as if the turn control does nothing or the player is stuck.", "sure": "medium"}
+]}

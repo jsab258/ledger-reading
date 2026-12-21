@@ -1,0 +1,15 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 2.4, "what": "The door prompt reads 'A Go into Mickey's': A is an Xbox button name, the DualSense button is Cross.", "sure": "high"},
+{"start": 0.0, "end": 2.4, "what": "The banner at the top says 'press E to go in' and 'Reset [R] / pad Y': keyboard keys and the Xbox Y instead of the DualSense Triangle.", "sure": "high"},
+{"start": 0.0, "end": 2.4, "what": "The top banner breaks badly: a lone 'Y' sits by itself on a second line, cut off from 'pad'.", "sure": "medium"},
+{"start": 1.4, "end": 2.4, "what": "The character reaches the shop door and keeps walking on the spot against it for about a second. His legs move but he goes nowhere.", "sure": "medium"},
+{"start": 2.4, "end": 2.6, "what": "The door never opens. The character walks into the closed door and the view jumps straight inside, with no fade or opening.", "sure": "low"},
+{"start": 2.6, "end": 6.0, "what": "Inside, the top banner says 'hold W' and 'Reset [R] / pad Y': keyboard keys and the Xbox Y instead of Triangle. It also stays on screen over the conversation window and still says to walk.", "sure": "high"},
+{"start": 2.6, "end": 4.0, "what": "The interaction prompts use the Xbox names 'A' and 'LB' instead of the DualSense Cross and L1.", "sure": "high"},
+{"start": 2.6, "end": 4.0, "what": "One button prompt crams two actions together: 'Talk to Sheila Dunn / Leave Mickey's office, the front room by the street door'. It reads like a debug label, and it is unclear what pressing the button will do.", "sure": "medium"},
+{"start": 2.6, "end": 4.0, "what": "The camera is jammed right behind the character's head. His dark head and shoulders fill the left third of the screen and hide the second person behind the counter, and the prompt box sits on top of his head.", "sure": "medium"},
+{"start": 2.6, "end": 4.0, "what": "The character sways from side to side as if walking, but the room does not move at all, so he seems stuck against the counter.", "sure": "low"},
+{"start": 2.6, "end": 6.0, "what": "A plain grey block with no detail stands on the right of the room, like a stand-in for a cabinet, and the ceiling light is a flat grey slab.", "sure": "low"},
+{"start": 4.2, "end": 6.0, "what": "The conversation window gives keyboard controls while the player uses the pad: 'Up, Down: choose. Enter: say it. Tab: your own words. L: the Ledger' and 'F2 UNFOLDS'. No DualSense buttons are shown.", "sure": "high"},
+{"start": 4.2, "end": 6.0, "what": "A system message shows in the conversation window: 'Live voices unavailable here: written lines only.' It looks like unfinished developer text.", "sure": "medium"}
+]}

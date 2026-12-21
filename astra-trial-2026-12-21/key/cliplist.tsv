@@ -1,0 +1,17 @@
+A1	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P27-cab-under-ground.json	dbcf	8.0	12.5
+A2	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P32-cab-under-ground.json	dbcf	76.0	82.0
+A3	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P35-cab-under-ground.json	dbcf	111.0	116.5
+A4	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P24-cannot-get-out.json	dbcf	0.0	4.0
+A5	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P40-camera-in-solid.json	dbcf	370.0	375.5
+A6	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-walk/replays/P16-frank-in-solid.json	dbcf	0.0	3.0
+A7	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-walk/replays/P44-camera-jump.json	dbcf	0.0	4.0
+A8	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P13-cannot-get-out.json	dbcf	12.0	17.5
+B1	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/drive/replays/P06-cannot-get-in.json	head	50.0	58.5
+B2	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/walk/replays/P33-words-overlap.json	head	40.0	46.0
+B3	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/drive/replays/P08-words-overlap.json	head	14.0	20.0
+B4	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/drive/replays/P10-height-jump.json	head	13.0	19.0
+C1	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/drive/replays/P06-cannot-get-in.json	b3b	50.0	58.5
+C2	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/walk/replays/P33-words-overlap.json	b3b	40.0	46.0
+C3	/tmp/claude-0/-home-claude/a86be163-abbc-5a28-a1a1-eb2e87deef58/scratchpad/ptrun-b3f/drive/replays/P08-words-overlap.json	b3b	14.0	20.0
+C4	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P32-cab-under-ground.json	b3b	76.0	82.0
+C5	/home/claude/ledger-reading/playtest-runs/2026-12-17/report-drive-first/replays/P24-cannot-get-out.json	b3b	0.0	4.0

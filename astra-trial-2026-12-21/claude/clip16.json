@@ -1,0 +1,8 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 5.4, "what": "The on-screen prompt says 'pad Y' for reset, an Xbox button name; on the DualSense it should say Triangle.", "sure": "high"},
+{"start": 2.4, "end": 3.0, "what": "The taxi sinks into the cobbled ground while driving: its shadow vanishes, the wheels and lower body go under the cobbles, the car tilts, and by 3.0 s only the tip of the roof sign is left above the surface before it disappears completely.", "sure": "high"},
+{"start": 3.0, "end": 3.6, "what": "With the car gone, the camera drops to ground level and then passes into the ground itself: the cobbles fill the screen, then a huge blown-up cobble layer cuts across a second normal-sized layer as the camera clips through the surface.", "sure": "high"},
+{"start": 3.6, "end": 3.8, "what": "The view jumps suddenly from the clipping ground shot to a new angle behind the car, with no transition; the car reappears instead of having been reset to its start.", "sure": "medium"},
+{"start": 3.8, "end": 5.4, "what": "The taxi and camera are under the world: the sky is solid black (the underside of the yard), the town is reduced to thin flat strips along the horizon, and the car keeps driving on a cobbled surface below the level.", "sure": "high"},
+{"start": 0.0, "end": 2.2, "what": "The car's lower rear is a featureless flat black block in place of a real bumper, with a flat dark rectangular slab under and behind the car instead of a soft shadow.", "sure": "low"}
+]}

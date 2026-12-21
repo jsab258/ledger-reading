@@ -1,0 +1,11 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 5.4, "what": "The banner at the top says 'Reset [R] / pad Y': Y is an Xbox button name; on the DualSense it should say Triangle.", "sure": "high"},
+{"start": 0.4, "end": 5.4, "what": "The prompt to leave the car reads 'A Get out' (an Xbox button name) instead of Cross, apart from the stretch where it shows the keyboard key E.", "sure": "high"},
+{"start": 1.2, "end": 2.2, "what": "The 'Get out' prompt flips from the pad button A to the keyboard key E and back again while the player is on the pad, with nothing pressed in between.", "sure": "high"},
+{"start": 0.4, "end": 0.6, "what": "The 'Get out' prompt box is drawn right over the taxi's number plate and hides it; afterwards it stays stuck on the boot lid just above the plate.", "sure": "medium"},
+{"start": 0.0, "end": 3.2, "what": "The taxi sits sunk into the cobbled yard: no wheels show and the bodywork ends flush with the cobbles at bumper height. When the yard vanishes at 3.4 s the lower body and bumper suddenly appear below that line, with the car not having moved.", "sure": "high"},
+{"start": 3.2, "end": 3.4, "what": "The whole driving yard (cobbles, brick wall, houses behind it) disappears from one frame to the next with no fade or cut, while the car and camera stay exactly where they were; it is replaced by a flat, untextured black ground and a different row of distant houses, though the banner still says Driving yard.", "sure": "high"},
+{"start": 3.4, "end": 5.4, "what": "The taxi now stands on a plain flat black ground with no surface detail at all, like an empty void.", "sure": "medium"},
+{"start": 3.4, "end": 5.4, "what": "A large flat black block fills the area under the rear bumper of the taxi, a shapeless dark panel instead of a real bumper, exhaust and underside.", "sure": "medium"},
+{"start": 0.0, "end": 3.2, "what": "A yellow skip, a stack of planks and a plant pot look perched on top of the yard wall rather than standing on the ground behind it.", "sure": "low"}
+]}

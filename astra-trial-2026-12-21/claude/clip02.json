@@ -1,0 +1,14 @@
+{"clean": false, "faults": [
+{"start": 1.4, "end": 2.4, "what": "At the cab office door the man keeps doing his walking animation on the spot, pressed against the closed glass door, for about a second without moving before the cut inside.", "sure": "medium"},
+{"start": 0.0, "end": 2.4, "what": "The 'Go into Mickey's' prompt box is drawn right over the man's waist and legs, hiding the player character.", "sure": "low"},
+{"start": 2.6, "end": 4.0, "what": "Inside the small office the camera is jammed right behind the man's head: his dark head and shoulder fill the left third of the screen and hide the person behind the counter.", "sure": "medium"},
+{"start": 2.6, "end": 4.0, "what": "One Cross prompt offers two opposite actions joined by a slash, 'Talk to Sheila Dunn / Leave Mickey's office, the front room by the street door'; the second half reads like a developer label and it is unclear what Cross will do.", "sure": "medium"},
+{"start": 2.6, "end": 6.0, "what": "A tall plain grey block with no handles, drawers or detail stands at the right of the room, looking like a stand-in for a real cabinet.", "sure": "medium"},
+{"start": 2.6, "end": 6.0, "what": "The woman in red behind the counter has a pale grey, mask-like face that looks unlit or unfinished next to her hair and clothes.", "sure": "low"},
+{"start": 4.2, "end": 6.0, "what": "Triangle is given two jobs at once: the top banner says Triangle resets, while the conversation panel says Triangle is for typing your own words.", "sure": "medium"},
+{"start": 4.2, "end": 6.0, "what": "The top banner still says 'Walk inside the tight room (left stick forward)' while a conversation is open, so the on-screen instruction is out of date.", "sure": "low"},
+{"start": 4.2, "end": 6.0, "what": "The conversation opens with the camera still on the back of the man's head, and the large panel covers the person being spoken to and most of the room.", "sure": "low"},
+{"start": 4.2, "end": 6.0, "what": "Two things look selected at once in the conversation panel: the 'Hello there.' line and the black SAY button.", "sure": "low"},
+{"start": 4.2, "end": 6.0, "what": "The panel shows a technical notice, 'Live voices unavailable here: written lines only.', that reads as unfinished.", "sure": "low"},
+{"start": 4.2, "end": 6.0, "what": "The Circle button icon is a narrow box with a small 'o', unlike the square Cross and Triangle icons beside it, and the button hint line wraps awkwardly, splitting 'your / own words'.", "sure": "low"}
+]}

@@ -1,0 +1,11 @@
+{"clean": false, "faults": [
+{"start": 0.0, "end": 6.0, "what": "The banner at the top says 'Reset [F4] / pad RB' for the whole clip: RB is an Xbox button name, the DualSense button is R1.", "sure": "high"},
+{"start": 0.6, "end": 2.2, "what": "The exit prompt under the car reads 'A Get out': A is an Xbox button, on the DualSense it should be Cross.", "sure": "high"},
+{"start": 3.6, "end": 6.0, "what": "After the reset the same 'A Get out' prompt shows again with the Xbox A button instead of Cross.", "sure": "high"},
+{"start": 0.6, "end": 2.2, "what": "The 'Get out' prompt box sits over the back of the car and covers the number plate, leaving the plate's letters half hidden and blurred above the box.", "sure": "low"},
+{"start": 0.0, "end": 3.4, "what": "The car rolls backwards toward the camera and the camera does not keep its distance: the car grows to fill much of the screen and almost backs into the viewpoint, and while the car is stopped the camera never pulls back to its normal place.", "sure": "medium"},
+{"start": 0.0, "end": 6.0, "what": "The car's shadow is a hard-edged dark slab, wider and longer than the car and sticking out behind the rear bumper, more like a flat black block on the ground than a shadow; it is clearest after the reset.", "sure": "medium"},
+{"start": 0.0, "end": 6.0, "what": "A thin grey rod (the exhaust pipe) sticks straight down from under the rear bumper to the ground at an odd angle, as if the pipe is bent into the road.", "sure": "low"},
+{"start": 3.6, "end": 6.0, "what": "A plain, untextured brown block sits cut off in the bottom-right corner of the screen after the reset, looking like a stand-in box rather than a real object.", "sure": "low"},
+{"start": 3.6, "end": 6.0, "what": "A flat black strip lies along the right side of the far edge of the yard, like a placeholder shape at the horizon.", "sure": "low"}
+]}

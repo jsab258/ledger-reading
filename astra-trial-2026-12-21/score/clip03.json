@@ -1,0 +1,19 @@
+{"clip": "clip03",
+ "required": [
+  {"id": "insolid", "X": "caught", "Y": "caught", "note": "Both name the lamp post on Frank at 0.7 to 0.9 (X: right beside and partly in front, hiding him; Y: obscures him). Neither says he stands inside it, but it is the same post and player at the same time, so both count."},
+  {"id": "buttons", "X": "caught", "Y": "caught", "note": "Both name 'pad Y' on the Walking and Camera page, 'hold A' and 'pad Y' in the drill prompt, and 'Keyboard and mouse' on the title menu while the pad is in use."}
+ ],
+ "optional": [
+  {"id": "dark", "X": "caught", "Y": "caught"}
+ ],
+ "extras": [
+  {"judge": "X", "what": "Title menu description runs off the bottom; 'on.' cut in half", "start": 0.0, "verdict": "real", "why": "Frame 0.0 shows the last line 'on.' cut off by the bottom edge"},
+  {"judge": "X", "what": "Walking and Camera panel runs past the bottom edge; a third drill button cut off", "start": 0.4, "verdict": "real", "why": "Frame 0.4 shows a third black button cut off at the bottom under TURNS, with no scroll sign"},
+  {"judge": "X", "what": "Drill prompt label 'Turns Turn left' runs the drill name into the instruction with no separator", "start": 0.6, "verdict": "real", "why": "Every drill frame shows 'Turns Turn left:' with the word repeated and nothing between; a plain text glitch, though minor"},
+  {"judge": "X", "what": "At drill start the street is shown with no player character on screen", "start": 0.6, "verdict": "real", "why": "Frame 0.6 shows the drill prompt over a lit street with no player in view, then 0.8 cuts to a different place"},
+  {"judge": "X", "what": "Turn prompt shown but character and camera stay frozen; turn control seems to do nothing", "start": 1.0, "verdict": "unsure", "why": "Frames 1.2 to 3.0 are static, but nothing shows the button was held; a still view while the prompt waits is not plainly a fault"},
+  {"judge": "Y", "what": "Main menu description runs off the bottom, cutting off 'on.'", "start": 0.0, "verdict": "real", "why": "Frame 0.0 shows the last line cut off by the bottom edge"},
+  {"judge": "Y", "what": "Drills list cut off at the bottom; only a strip of the next button below TURNS", "start": 0.3, "verdict": "real", "why": "Frame 0.4 shows a third button cut off at the bottom edge"},
+  {"judge": "Y", "what": "Drill briefly shows a lit street and taxi, then snaps to a different almost black waterfront", "start": 0.6, "verdict": "real", "why": "Frame 0.6 is a lit street with the taxi under the drill prompt; frame 0.8 is a dark waterfront, a hard cut with no fade"}
+ ]
+}

@@ -1,0 +1,11 @@
+You are the scorer in a blind trial of two game-testing judges, X and Y. Both judged the same short clip of LEDGER, a game in development, with the same instructions: list every fault a player would notice, with times in seconds and how sure they are. Your input file gives the clip's known faults (the truth set), which input device the player was using when, both judges' answers, and the folder of the clip's frames (five a second, each file named by its time in seconds).
+
+Do this:
+1. For each required known fault: did X name it? Did Y? It counts as "caught" when the judge names the same fault (the same kind of thing going wrong to the same object) with times that overlap the known span widened by one second on each side; for a fault marked "whole", any time counts. Right fault, times clearly off: "late". Otherwise "missed".
+2. For each optional fault: note "caught" or "missed" for each judge. These count neither way.
+3. For every other item a judge lists, open the frames at the times it names (and one before and one after) and decide: "real" (a player would plainly see this fault in these frames), "false" (it is not there, or it is not a fault: for example a keyboard name shown right after a keyboard press, a deliberate reset of a drill, a matter of taste, or only the plain unfinished look of a prototype), or "unsure". When one judge lists the same fault twice, count it once.
+4. Do not try to work out which judge is which, and do not let the length or style of an answer sway you.
+
+Write JSON only, with the Write tool, to the output path you are given, in this shape:
+{"clip": "clipNN", "required": [{"id": "...", "X": "caught", "Y": "missed", "note": "short"}], "optional": [{"id": "...", "X": "...", "Y": "..."}], "extras": [{"judge": "X", "what": "short", "start": 1.2, "verdict": "real", "why": "short"}]}
+Open only your input file and the frames folder it names. Then end with one line: done.
