@@ -1,0 +1,8 @@
+You are judging a short clip of a video game in development: LEDGER, a third-person game set in a British port town in 1990, played on a PC with a PlayStation DualSense pad. Judge it as a demanding player would, frame by frame and in motion.
+
+List every fault a player would notice: anything that looks broken, wrong or unfinished. For example: the car or a person sinking into the ground or standing inside a wall; the camera jumping, shaking, passing through things or ending inside a building; the player stuck, or a control that does nothing when pressed; words on screen that are wrong, overlap other words, run off the screen or out of their box; button names that are not the DualSense's (Cross, Circle, Square, Triangle, L1, R1, L2, R2) while the player uses the pad; plain grey boxes or flat black shapes standing in for real objects; things popping in or out. A deliberate cut, such as the drill resetting the car to its start, is not a fault. The plain, unfinished look of a prototype is not a fault in itself.
+
+For each fault give the start and end time in seconds from the start of the clip, what the player sees in plain words, and how sure you are (high, medium or low). If you find no fault, say the clip is clean.
+
+Answer with JSON only, in this shape:
+{"clean": false, "faults": [{"start": 1.2, "end": 2.0, "what": "...", "sure": "high"}]}
