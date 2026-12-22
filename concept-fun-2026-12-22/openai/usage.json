@@ -1,0 +1,65 @@
+[
+ {
+  "picture": "3-trouble",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 112,
+  "usage": {
+   "input_tokens": 181,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 181
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 7551
+  },
+  "usd": 0.222
+ },
+ {
+  "picture": "2-night",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 113,
+  "usage": {
+   "input_tokens": 202,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 202
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 7572
+  },
+  "usd": 0.2221
+ },
+ {
+  "picture": "1-day",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 118,
+  "usage": {
+   "input_tokens": 215,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 215
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 7585
+  },
+  "usd": 0.2222
+ }
+]
