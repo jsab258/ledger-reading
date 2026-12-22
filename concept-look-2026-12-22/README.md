@@ -9,3 +9,5 @@ His verdict on the six places (09:11): "chatgpt ugliness is leaking in again". 1
 Reading of it: every picture he likes was drawn by Gemini and only relit by OpenAI's model (day, night, ferry); where that model draws a place itself it goes gritty: hard, over-sharp texture on every surface, rust and scratches everywhere, soaked black ground, haggard faces, and an older year (bare bulb, wooden counter, dial telephone). For the game: surfaces calm, detail where the light falls, damp more often than soaked; night is amber against blue (4). Rule: Gemini draws, OpenAI only relights. Still missing for the look run: a grey day he likes.
 
 relight-2/ (09:17): Gemini's grey day and Mickey's inside, to be relit only. In the inside picture the wall map is London's; the game hangs our own.
+
+DECIDED (his A, 22 Dec 09:30): the-look-four.jpg is the look's target: openai/day-relit (sun), relight-2/grey-relit (grey), openai/night-relit (night), relight-2/mickeys-inside-relit (inside). In canon and RULINGS since 09:33.
