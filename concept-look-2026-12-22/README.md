@@ -1,0 +1,2 @@
+# The look, 22 December 2026
+His references (08:46): Fargo and Peaky Blinders, for the look only; British climate. day-gemini and night-gemini: Quay Street in that look, from the game's camera behind Frank. blanket-chatgpt: the earlier prompt (Frank, the blanket, Ron and the constable) through OpenAI's model, made by Jafar. No verdict yet.
