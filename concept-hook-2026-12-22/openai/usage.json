@@ -1,0 +1,128 @@
+[
+ {
+  "picture": "1-v1",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 110,
+  "usage": {
+   "input_tokens": 256,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 256
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 7626
+  },
+  "usd": 0.2224
+ },
+ {
+  "picture": "2-v1",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 112,
+  "usage": {
+   "input_tokens": 1695,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 187
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9065
+  },
+  "usd": 0.2341
+ },
+ {
+  "picture": "3-v1",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 120,
+  "usage": {
+   "input_tokens": 1691,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 183
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9061
+  },
+  "usd": 0.2341
+ },
+ {
+  "picture": "1-v2",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 99,
+  "usage": {
+   "input_tokens": 1650,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 142
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9020
+  },
+  "usd": 0.2339
+ },
+ {
+  "picture": "2-v2",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 100,
+  "usage": {
+   "input_tokens": 1654,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 146
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9024
+  },
+  "usd": 0.2339
+ },
+ {
+  "picture": "3-v2",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 110,
+  "usage": {
+   "input_tokens": 1660,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 152
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9030
+  },
+  "usd": 0.2339
+ }
+]
