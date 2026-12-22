@@ -1,0 +1,39 @@
+{
+ "1-quay-street-grey": [
+  [
+   "openai/day-relit.jpg"
+  ],
+  "Keep this street, its buildings, shops, signs, people, cars and camera exactly as they are. Change only the weather: an ordinary grey October day, no sun. A high, soft, even cloud with shape and depth in it, light rain just stopped, the road and slates dark and shining, reflecting the pale sky. It must be as beautiful as the sunny version without any sun: the depth comes from cool distance, wet reflections, clean dark shapes against the pale sky, and the few warm lights in the shop windows, with MICKEY'S lamp the warmest point. Quiet, rich colours, never drab or dirty. Restrained: add no dirt, no fog, no new objects or people, no text, no glowing outline round anyone."
+ ],
+ "2-ferry-landing": [
+  [
+   "ferry-gemini.jpg",
+   "openai/day-relit.jpg"
+  ],
+  "Improve the light and finish of the first picture, the arrival by ferry, so that it matches the look of the second picture, the street. Keep the first picture's place, people, clothes, boats, crane, church, camera and framing exactly as they are. A cold grey afternoon with one break in the cloud: a pale low light comes from the left across the water, catches the wet stones, the trawler's rust and the edges of the brick, and leaves cool, deep, clean shade behind them. One or two warm windows are lit in the town. Quiet, rich colours. It looks like a real photograph from a beautifully shot film. Restrained: replace the few wooden crates and barrels by the shed with plastic fish boxes, and otherwise add nothing: no dirt, no fog, no text, no glowing outline round anyone."
+ ],
+ "3-fish-dock-dawn": [
+  [
+   "openai/day-relit.jpg"
+  ],
+  "The attached picture shows the look: its light, contrast, quiet rich colours, cold air and finish. Make a new picture in exactly that look, of another place in the same town, a British fishing port in October 1990. Do not reuse its street. The fish dock at dawn. A long stone quay with an open-sided market shed, three working trawlers alongside, wet concrete, plastic boxes of ice and fish, a flock of gulls turning over the masts. A dozen men and women in waterproofs and work coats land and sort the catch, their breath showing. The sun is just under the horizon: a pale band of light along the water, deep blue shade on the quay, and warm lamps burning under the shed roof. Seen as in a third-person game, from a few steps behind the man of 32 in the dark coat, at eye height, with the whole place in view. Old and worn but handsome, never filthy. It looks like a real photograph from a beautifully shot film. Restrained and believable: no glowing outline round anyone, ordinary 1990 clothes, no flat caps, no game interface, no real brands, no readable words except those named here, no pubs, no alcohol, no children, nothing newer than 1990."
+ ],
+ "4-dock-gate-night": [
+  [
+   "openai/night-relit.jpg"
+  ],
+  "The attached picture shows the look: its light, contrast, quiet rich colours, cold air and finish. Make a new picture in exactly that look, of another place in the same town, a British fishing port in October 1990. Do not reuse its street. The dock gate at night. A tall iron gate in a long brick wall, a small gatehouse with one lit window, wet cobbles with old rails set in them, dark warehouses and the arm of one crane beyond. Beside the gate a small tea stall with a striped awning and a warm lamp, steam rising from the urn, two dockers holding mugs. Further along the wall, half in the dark, three men stand by a parked saloon car and look towards us. Lamps far apart, each with its own warm pool, deep blue between them. Seen as in a third-person game, from a few steps behind the man of 32 in the dark coat, at eye height, with the whole place in view. Old and worn but handsome, never filthy. It looks like a real photograph from a beautifully shot film. Restrained and believable: no glowing outline round anyone, ordinary 1990 clothes, no flat caps, no game interface, no real brands, no readable words except those named here, no pubs, no alcohol, no children, nothing newer than 1990."
+ ],
+ "5-mickeys-inside-night": [
+  [
+   "openai/night-relit.jpg"
+  ],
+  "The attached picture shows the look, and the shop MICKEY'S from outside. Make a new picture in exactly that look: the inside of MICKEY'S, a small minicab office in a British fishing port, October 1990, late at night. A scuffed wooden counter, a two-way radio set with a desk microphone, an open fare book, a telephone, a full ashtray, a kettle, car keys on hooks, a town map with pins on the wall, worn lino, a gas heater glowing. Behind the counter a sharp-eyed woman of 53 in a cardigan, reading glasses pushed up, speaks into the microphone and looks at the man of 32 in the dark coat, who has just come in and stands with his back to us. In the armchair by the door sits a big, tired older man in a work coat. One desk lamp and one bulb light the room, and through the window the wet street shines amber and blue. Warm, close, a little shabby, the place you want to come back to. It looks like a real photograph from a beautifully shot film. Restrained and believable: no glowing outline round anyone, no flat caps, no game interface, no real brands, no readable words, no alcohol, no children, nothing newer than 1990."
+ ],
+ "6-chapel-lane": [
+  [
+   "openai/day-relit.jpg"
+  ],
+  "The attached picture shows the look: its light, contrast, quiet rich colours, cold air and finish. Make a new picture in exactly that look, of another place in the same town, a British fishing port in October 1990. Do not reuse its street. Chapel Lane, late afternoon after rain. A narrow lane climbs past a plain brick chapel with tall arched windows and a small stone yard with railings, a closed old school behind a low wall, and a row of cottages with small front gardens. Rooks in a bare tree, wet leaves along the kerb, smoke from two chimneys. An Irish priest of about sixty in a black coat talks at the chapel gate with an old woman holding a covered dish, and both have stopped to look at the stranger. The low sun comes in from the side between the roofs, lays bars of light across the lane and leaves the rest in cool shade. Seen as in a third-person game, from a few steps behind the man of 32 in the dark coat, at eye height, with the whole place in view. Old and worn but handsome, never filthy. It looks like a real photograph from a beautifully shot film. Restrained and believable: no glowing outline round anyone, ordinary 1990 clothes, no flat caps, no game interface, no real brands, no readable words except those named here, no pubs, no alcohol, no children, nothing newer than 1990."
+ ]
+}
