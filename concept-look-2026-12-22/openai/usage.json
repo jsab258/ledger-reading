@@ -1,0 +1,44 @@
+[
+ {
+  "picture": "night-relit",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 88,
+  "usage": {
+   "input_tokens": 1719,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 211
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9089
+  },
+  "usd": 0.2342
+ },
+ {
+  "picture": "day-relit",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 95,
+  "usage": {
+   "input_tokens": 1728,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 220
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9098
+  },
+  "usd": 0.2343
+ }
+]
