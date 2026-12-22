@@ -1,0 +1,10 @@
+{
+ "day-relit": [
+  "day-gemini",
+  "Improve the light in this picture and nothing else. Keep the street, every building, shop, sign, car and person, their places, faces and clothes, the camera and the framing exactly as they are. The low sun at the end of the street rakes along the brick on the left, so the bricks, window ledges and drainpipes catch a bright edge and throw small real shadows. The right side of the street lies in cool, clear shade, with the lamp in MICKEY'S window glowing warm inside it. The shafts of light through the thin chimney smoke are clearly visible. The people have a fine rim of light and long soft shadows towards us. Shadows are deep but clean, with detail still in them. The air is cold, the sky pale: no golden sunset, no orange cast. Colours are quiet and rich. It looks like a real photograph from a beautifully shot film. Restrained: add no dirt, no damage, no extra smoke, no new objects or people, no text."
+ ],
+ "night-relit": [
+  "night-gemini",
+  "Improve the light in this picture and nothing else. Keep the street, every building, shop, sign, the car and both men, their places and clothes, the camera and the framing exactly as they are. Each street lamp makes its own warm pool on the wet road and on the brick close to it, and the light falls off quickly, so the walls between the lamps sink into deep blue shade where every shape is still readable. The headlights cut two soft beams through the thin mist of the exhaust and draw a fine rim of light round the man walking towards them. The match lights only the smoker's face and hands. MICKEY'S window glows amber and spills onto the pavement. Shadows are deep but clean, never pure black. Colours are quiet and rich, amber against blue. It looks like a real photograph from a beautifully shot film. Restrained: add no dirt, no damage, no fog, no rain, no new objects or people, no text."
+ ]
+}
