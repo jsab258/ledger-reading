@@ -61,5 +61,47 @@
    "total_tokens": 7585
   },
   "usd": 0.2222
+ },
+ {
+  "picture": "4-the-blanket-v1",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 95,
+  "usage": {
+   "input_tokens": 277,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 277
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 7647
+  },
+  "usd": 0.2225
+ },
+ {
+  "picture": "4-the-blanket-v2",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "2560x1440",
+  "quality": "max",
+  "seconds": 93,
+  "usage": {
+   "input_tokens": 1812,
+   "input_tokens_details": {
+    "image_tokens": 1508,
+    "text_tokens": 304
+   },
+   "output_tokens": 7370,
+   "output_tokens_details": {
+    "image_tokens": 7370,
+    "text_tokens": 0
+   },
+   "total_tokens": 9182
+  },
+  "usd": 0.2347
  }
 ]

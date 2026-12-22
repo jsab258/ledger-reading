@@ -28,6 +28,13 @@
    "input_tokens": 598,
    "output_tokens": 22110,
    "usd": 0.67
+  },
+  {
+   "date": "2026-12-22",
+   "what": "the blanket picture, first version and its fix",
+   "input_tokens": 2089,
+   "output_tokens": 14740,
+   "usd": 0.46
   }
  ],
  "use_from_22_dec": "pictures, his word of 22 Dec 07:48; Astra no longer judges the AI tester's runs (Claude Opus 5.6 does)"
