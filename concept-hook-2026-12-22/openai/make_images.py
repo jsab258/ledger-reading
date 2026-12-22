@@ -7,7 +7,8 @@ import base64, json, os, sys, time, urllib.error, urllib.request, uuid
 H = os.path.dirname(os.path.abspath(__file__)); API = os.environ.get('OPENAI_BASE', 'https://api.openai.com/v1')
 MODEL, SIZE, QUALITY, CAP = 'gpt-image-2.6-sunburst', '2560x1440', 'max', 3.0
 P = json.load(open(os.path.join(H, 'prompts.json'), encoding='utf-8')); LOG = os.path.join(H, 'usage.json')
-JOBS = [('1-v1', 'p1', None), ('2-v1', 'p2', '1-v1'), ('3-v1', 'p3', '1-v1'), ('1-v2', 'e1', '1-v1'), ('2-v2', 'e2', '2-v1'), ('3-v2', 'e3', '3-v1')]
+JOBS = [('1-v1', 'p1', None), ('2-v1', 'p2', '1-v1'), ('3-v1', 'p3', '1-v1'), ('1-v2', 'e1', '1-v1'), ('2-v2', 'e2', '2-v1'), ('3-v2', 'e3', '3-v1'),
+        ('2-v3', 'f2', '2-v1'), ('3-v3', 'f3', '3-v2')]  # 22 Dec 08:35: the night from its first version, the ferry without real names
 log = json.load(open(LOG)) if os.path.exists(LOG) else []
 def dollars(u):
     d = u.get('input_tokens_details') or {}
