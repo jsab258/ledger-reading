@@ -1,5 +1,5 @@
 <title>LEDGER pictures</title>
-<meta name="claude:search" content="A picture gallery for the game LEDGER: the look pictures of Quay Street, the same street built as real 3D, and new views drawn by picture models on a PC. A slider lays the wanted picture over the 3D street, a short film moves through it, and every picture opens large with next and previous. Dark blue page with a shop-sign title.">
+<meta name="claude:search" content="A picture gallery for the game LEDGER: the look pictures of Quay Street, the same street built as real 3D, and new views drawn by picture models on a PC. Sliders lay the wanted picture over the 3D street and the new light over the game street, a short film moves through it, and every picture opens large with next and previous. Dark blue page with a shop-sign title.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Caslon+Text:wght@700&display=swap">
 <style>
@@ -14,14 +14,15 @@ h1{font-size:clamp(32px,5vw,48px);margin-bottom:6px}
 h2{font-size:clamp(23px,3vw,32px);margin-bottom:6px}
 p{margin-top:0;margin-bottom:18px;color:var(--soft);max-width:68ch}
 .band>p{margin-inline:auto;max-width:1240px}
-#cmp{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000}
-#cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-#top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
-#bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:var(--ink);pointer-events:none}
-#cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-#cmp:focus-within{outline:3px solid var(--brick);outline-offset:3px}
-#cmp span{position:absolute;bottom:10px;padding:4px 10px;background:rgba(13,28,45,.82);border-radius:3px;font-weight:600;font-size:14px;pointer-events:none}
-#l{left:10px}#r{right:10px}
+.cmp{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:var(--ink);pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp:focus-within{outline:3px solid var(--brick);outline-offset:3px}
+.cmp span{position:absolute;bottom:10px;padding:4px 10px;background:rgba(13,28,45,.82);border-radius:3px;font-weight:600;font-size:14px;pointer-events:none}
+.l{left:10px}.r{right:10px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:20px;margin-top:20px}
 video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:4px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 20px;margin-top:20px}
 figure{margin:0}
@@ -41,9 +42,10 @@ dialog button{min-height:44px;padding:0 16px;border:1px solid #4a6078;background
 <section class="band">
 <h1>LEDGER pictures</h1>
 <p>Drag across the picture: on the left the night you want, on the right the same street built as real 3D.</p>
-<div id="cmp"><img src="pics/street-2.jpg" alt="Quay Street at night, built in 3D"><img id="top" src="pics/want-night.jpg" alt="Quay Street at night, the wanted picture"><i id="bar"></i><span id="l">Your picture</span><span id="r">Our 3D, 25 December 20:41</span><input id="wipe" type="range" min="0" max="100" value="50" aria-label="Move between your picture and our 3D street"></div>
+<div class="cmp"><img src="pics/street-2.jpg" alt="Quay Street at night, built in 3D"><img class="top" src="pics/want-night.jpg" alt="Quay Street at night, the wanted picture"><i class="bar"></i><span class="l">Your picture</span><span class="r">Our 3D, 25 December 20:41</span><input id="wipe" type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div>
 </section>
-<section class="band deep"><h2>The film</h2><p>28 seconds of the same 3D street, made on your PC in code, finished 25 December 21:09. No sound.</p><video controls playsinline preload="metadata" poster="pics/film-start.jpg" src="pics/film-1.mp4"></video></section>
+<section class="band deep"><h2>Your look on the game's own street</h2><p>The street you play in, as it is today and with the light, wet ground and air of the test laid over it. Stills only so far: too slow to play yet, the front car is burnt too bright and the shop windows went dark.</p><div class="two"><div class="cmp"><img src="pics/game-after-1.jpg" alt="The game street with the new light"><img class="top" src="pics/game-before-1.jpg" alt="The game street today"><i class="bar"></i><span class="l">Today</span><span class="r">With the new light</span><input id="wipe2" type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div><div class="cmp"><img src="pics/game-after-2.jpg" alt="The game street with the new light, looking back"><img class="top" src="pics/game-before-2.jpg" alt="The game street today, looking back"><i class="bar"></i><span class="l">Today</span><span class="r">With the new light</span><input id="wipe3" type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div></div></section>
+<section class="band"><h2>The film</h2><p>28 seconds of the same 3D street, made on your PC in code, finished 25 December 21:41. No sound.</p><video controls playsinline preload="metadata" poster="pics/film-start.jpg" src="pics/film-2.mp4"></video></section>
 <main id="all"></main>
 <dialog id="big"><img id="bigimg" alt=""><div><p id="bigcap"></p><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div></dialog>
 <script>{
@@ -52,10 +54,14 @@ const S=[
 ["shop-flux-1","Shop front, FLUX 3 Klein, try 1","25 December 18:10. The new model. Keeps your shop closest; too bright for night, and the sign next door is gibberish.",1],
 ["shop-zimage-1","Shop front, Z-Image, try 1","25 December 17:57. September's model. Warm and clean, but only the shop itself, without the street around it.",1],
 ["car-zimage-1","From the car, Z-Image, try 1","25 December 18:13. The driver's view works, but the street is invented and MICKEY'S is gone.",1]]],
-["Your street in 3D","Real 3D code: the film and the walkable street come out of it. The last two are stills from the film.",[
+["Your street in 3D","Real 3D code. The last two are stills from the film.",[
 ["street-2","The whole street","25 December 20:41, after the last round of fixes.",1],
 ["film-walk","Following the man up the street","Film, 25 December 21:09.",1],
-["film-harbour","Down to the harbour","Film, 25 December 21:09. The end of the camera move.",1]]],
+["film-harbour","Down to the harbour","Film, 25 December 21:41. The end of the camera move.",1]]],
+["The same street to walk in","Stills from the game version, 84 pictures a second on your screen. Three AI judges on how close it is to your picture.",[
+["walk-back","Looking back","25 December. 6.0 of 10.",1],
+["walk-up","Up the street","25 December. 5.5 of 10. The people are the weakest part.",1],
+["walk-shops","Along the shops","25 December, after the last fixes, not judged again. Before them 3.2 of 10.",1]]],
 ["The look you chose","The four targets of 22 December: drawn by Gemini, lit again by OpenAI's model.",[
 ["want-night","Night","22 December."],
 ["want-sun","Low sun","22 December."],
@@ -69,11 +75,11 @@ const S=[
 ];
 const $=i=>document.getElementById(i),F=S.flatMap(s=>s[2]);
 let n=0;
-$("all").innerHTML=S.map((s,i)=>`<section class="band${i%2?" deep":""}"><h2>${s[0]}</h2><p>${s[1]}</p><div class="grid"${s[2].length%3?"":' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))"'}>${s[2].map(p=>`<figure><button data-n="${n++}" aria-label="Open ${p[1]} large"><img src="pics/${p[0]}.jpg" alt="${p[1]}" loading="lazy"></button><figcaption><b>${p[1]}${p[3]?'<span class="new">new</span>':""}</b>${p[2]}</figcaption></figure>`).join("")}</div></section>`).join("");
+$("all").innerHTML=S.map((s,i)=>`<section class="band${i%2?"":" deep"}"><h2>${s[0]}</h2><p>${s[1]}</p><div class="grid"${s[2].length%3?"":' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))"'}>${s[2].map(p=>`<figure><button data-n="${n++}" aria-label="Open ${p[1]} large"><img src="pics/${p[0]}.jpg" alt="${p[1]}" loading="lazy"></button><figcaption><b>${p[1]}${p[3]?'<span class="new">new</span>':""}</b>${p[2]}</figcaption></figure>`).join("")}</div></section>`).join("");
 let at=0;
 const show=k=>{at=(k+F.length)%F.length;$("bigimg").src=`pics/${F[at][0]}.jpg`;$("bigimg").alt=F[at][1];$("bigcap").textContent=F[at][1]+". "+F[at][2]};
 $("all").addEventListener("click",e=>{const b=e.target.closest("button[data-n]");if(b){show(+b.dataset.n);$("big").showModal()}});
 $("prev").onclick=()=>show(at-1);$("next").onclick=()=>show(at+1);$("shut").onclick=()=>$("big").close();
 $("big").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)});
-$("wipe").addEventListener("input",e=>$("cmp").style.setProperty("--x",e.target.value+"%"));
+for(const w of document.querySelectorAll(".cmp input"))w.addEventListener("input",()=>w.parentElement.style.setProperty("--x",w.value+"%"));
 }</script>
