@@ -1,5 +1,5 @@
 <title>LEDGER pictures</title>
-<meta name="claude:search" content="A picture gallery for the game LEDGER: the look pictures of Quay Street, the same street built as real 3D, and new views drawn by picture models on a PC. A slider lays the wanted picture over the 3D street, and every picture opens large with next and previous. Dark blue page with a shop-sign title.">
+<meta name="claude:search" content="A picture gallery for the game LEDGER: the look pictures of Quay Street, the same street built as real 3D, and new views drawn by picture models on a PC. A slider lays the wanted picture over the 3D street, a short film moves through it, and every picture opens large with next and previous. Dark blue page with a shop-sign title.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Caslon+Text:wght@700&display=swap">
 <style>
@@ -22,6 +22,7 @@ p{margin-top:0;margin-bottom:18px;color:var(--soft);max-width:68ch}
 #cmp:focus-within{outline:3px solid var(--brick);outline-offset:3px}
 #cmp span{position:absolute;bottom:10px;padding:4px 10px;background:rgba(13,28,45,.82);border-radius:3px;font-weight:600;font-size:14px;pointer-events:none}
 #l{left:10px}#r{right:10px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:4px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 20px;margin-top:20px}
 figure{margin:0}
 figure button{display:block;width:100%;padding:0;border:0;background:#000;border-radius:4px;overflow:hidden;cursor:zoom-in}
@@ -42,6 +43,7 @@ dialog button{min-height:44px;padding:0 16px;border:1px solid #4a6078;background
 <p>Drag across the picture: on the left the night you want, on the right the same street built as real 3D.</p>
 <div id="cmp"><img src="pics/street-2.jpg" alt="Quay Street at night, built in 3D"><img id="top" src="pics/want-night.jpg" alt="Quay Street at night, the wanted picture"><i id="bar"></i><span id="l">Your picture</span><span id="r">Our 3D, 25 December 20:41</span><input id="wipe" type="range" min="0" max="100" value="50" aria-label="Move between your picture and our 3D street"></div>
 </section>
+<section class="band deep"><h2>The film</h2><p>28 seconds of the same 3D street, made on your PC in code, finished 25 December 21:09. No sound.</p><video controls playsinline preload="metadata" poster="pics/film-start.jpg" src="pics/film-1.mp4"></video></section>
 <main id="all"></main>
 <dialog id="big"><img id="bigimg" alt=""><div><p id="bigcap"></p><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div></dialog>
 <script>{
@@ -50,10 +52,10 @@ const S=[
 ["shop-flux-1","Shop front, FLUX 3 Klein, try 1","25 December 18:10. The new model. Keeps your shop closest; too bright for night, and the sign next door is gibberish.",1],
 ["shop-zimage-1","Shop front, Z-Image, try 1","25 December 17:57. September's model. Warm and clean, but only the shop itself, without the street around it.",1],
 ["car-zimage-1","From the car, Z-Image, try 1","25 December 18:13. The driver's view works, but the street is invented and MICKEY'S is gone.",1]]],
-["Your street in 3D","Real 3D code: the film and the walkable street come out of it. The last two are stills from the first film.",[
+["Your street in 3D","Real 3D code: the film and the walkable street come out of it. The last two are stills from the film.",[
 ["street-2","The whole street","25 December 20:41, after the last round of fixes.",1],
-["film-walk","Following the man up the street","First film, 18:39.",1],
-["film-harbour","Down to the harbour","First film, 18:39. The end of the camera move.",1]]],
+["film-walk","Following the man up the street","Film, 25 December 21:09.",1],
+["film-harbour","Down to the harbour","Film, 25 December 21:09. The end of the camera move.",1]]],
 ["The look you chose","The four targets of 22 December: drawn by Gemini, lit again by OpenAI's model.",[
 ["want-night","Night","22 December."],
 ["want-sun","Low sun","22 December."],
@@ -67,7 +69,7 @@ const S=[
 ];
 const $=i=>document.getElementById(i),F=S.flatMap(s=>s[2]);
 let n=0;
-$("all").innerHTML=S.map((s,i)=>`<section class="band${i%2?"":" deep"}"><h2>${s[0]}</h2><p>${s[1]}</p><div class="grid"${s[2].length%3?"":' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))"'}>${s[2].map(p=>`<figure><button data-n="${n++}" aria-label="Open ${p[1]} large"><img src="pics/${p[0]}.jpg" alt="${p[1]}" loading="lazy"></button><figcaption><b>${p[1]}${p[3]?'<span class="new">new</span>':""}</b>${p[2]}</figcaption></figure>`).join("")}</div></section>`).join("");
+$("all").innerHTML=S.map((s,i)=>`<section class="band${i%2?" deep":""}"><h2>${s[0]}</h2><p>${s[1]}</p><div class="grid"${s[2].length%3?"":' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))"'}>${s[2].map(p=>`<figure><button data-n="${n++}" aria-label="Open ${p[1]} large"><img src="pics/${p[0]}.jpg" alt="${p[1]}" loading="lazy"></button><figcaption><b>${p[1]}${p[3]?'<span class="new">new</span>':""}</b>${p[2]}</figcaption></figure>`).join("")}</div></section>`).join("");
 let at=0;
 const show=k=>{at=(k+F.length)%F.length;$("bigimg").src=`pics/${F[at][0]}.jpg`;$("bigimg").alt=F[at][1];$("bigcap").textContent=F[at][1]+". "+F[at][2]};
 $("all").addEventListener("click",e=>{const b=e.target.closest("button[data-n]");if(b){show(+b.dataset.n);$("big").showModal()}});
