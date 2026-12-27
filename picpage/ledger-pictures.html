@@ -1,101 +1,169 @@
 <title>LEDGER pictures</title>
-<meta name="claude:search" content="A picture gallery for the game LEDGER: the look pictures of Quay Street, the same street built as real 3D, and new views drawn by picture models on a PC. Sliders lay the wanted picture over the 3D street and the new light over the game street, a short film moves through it, and every picture opens large with next and previous. Dark blue page with a shop-sign title.">
+<meta name="claude:search" content="Picture page of the game LEDGER, sorted by subject: the docker, his clothes, Mandy, clothes in the game, Quay Street, the street in the game, the wanted look, side tries. Each subject shows how it looks now, how the same view changed from version to version, and every earlier version with its date.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Caslon+Text:wght@700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#14293f;--deep:#0d1c2d;--ink:#f3ead6;--soft:#c3cbd1;--brick:#c4643f}
+:root{color-scheme:dark;--bg:#14293f;--deep:#0d1c2d;--line:#35506b;--ink:#f3ead6;--soft:#c3cbd1;--brick:#c4643f}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.band>*{max-width:1240px;margin-inline:auto}
-.deep{background:var(--deep)}
-h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.1;text-wrap:balance;margin-top:0}
-h1{font-size:clamp(32px,5vw,48px);margin-bottom:6px}
-h2{font-size:clamp(23px,3vw,32px);margin-bottom:6px}
-p{margin-top:0;margin-bottom:18px;color:var(--soft);max-width:68ch}
-.band>p{margin-inline:auto;max-width:1240px}
-.cmp{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000}
-.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
-.bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:var(--ink);pointer-events:none}
-.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.cmp:focus-within{outline:3px solid var(--brick);outline-offset:3px}
-.cmp span{position:absolute;bottom:10px;padding:4px 10px;background:rgba(13,28,45,.82);border-radius:3px;font-weight:600;font-size:14px;pointer-events:none}
-.l{left:10px}.r{right:10px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:20px;margin-top:20px}
-video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:4px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 20px;margin-top:20px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:10}
+nav,main{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--deep);padding-block:10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:4px;color:var(--soft);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{background:var(--ink);color:var(--deep)}
+main{max-width:1400px;margin-inline:auto;padding-block:28px 80px}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px)}
+h2{font-size:clamp(21px,2.6vw,28px);margin-top:52px}
+p{margin:0;color:var(--soft);max-width:66ch}
+h1+p,h2+p{margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px 28px;margin:20px 0 0;max-width:1100px}
+.facts dt{font-weight:700}.facts dd{margin:2px 0 0;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:26px 20px;margin-top:18px}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.big{grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr))}
 figure{margin:0}
-figure button{display:block;width:100%;padding:0;border:0;background:#000;border-radius:4px;overflow:hidden;cursor:zoom-in}
-figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-button:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
-figcaption{margin-top:9px;color:var(--soft);font-size:15px}
-figcaption b{display:block;color:var(--ink);font-size:17px}
-.new{display:inline-block;margin-left:8px;padding:1px 8px;background:var(--brick);color:#fff;border-radius:3px;font-size:13px;vertical-align:2px}
+.pic{display:block;position:relative;width:100%;padding:0;border:0;background:#060c13;border-radius:4px;overflow:hidden;cursor:zoom-in}
+.pic img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+figcaption{margin-top:8px;color:var(--soft);font-size:15px}
+figcaption b,.card b{display:block;color:var(--ink);font-size:17px}
+.card{color:var(--soft);text-decoration:none;font-size:15px}
+.card .pic{cursor:pointer;margin-bottom:9px}.card .pic img{object-fit:cover}
+.new{position:absolute;top:10px;left:10px;padding:2px 10px;background:var(--brick);color:#fff;border-radius:3px;font-size:14px;font-weight:700}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 28px;padding:26px 0;border-top:1px solid var(--line)}
+.steps{margin-top:18px}
+.when{font-weight:700;font-variant-numeric:tabular-nums}
+.step .grid{grid-column:2;margin-top:6px}.step>div>b{font-size:18px}
+.flip{margin-top:18px;max-width:1100px}
+.flip .box{background:#060c13;border-radius:4px;overflow:hidden;display:grid;justify-items:center}
+.flip .box img{grid-area:1/1;display:block;max-width:100%;height:min(72vh,760px);object-fit:contain;visibility:hidden}
+.flip .box img.on{visibility:visible}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button.t{min-height:44px;padding:6px 14px;border:1px solid var(--line);background:none;color:var(--ink);font:600 15px/1.25 Figtree,system-ui,sans-serif;border-radius:4px;cursor:pointer;text-align:left}
+button.t:hover{border-color:var(--soft)}
+button.t[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--deep)}
+.cmp{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000;margin-top:18px;max-width:1240px}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cmp .top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.cmp i{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:var(--ink);pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.cmp:focus-within,a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.cmp span{position:absolute;bottom:10px;padding:4px 10px;background:rgba(13,28,45,.85);border-radius:3px;font-weight:600;font-size:14px;pointer-events:none}
+.l{left:10px}.r{right:10px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:4px}
 dialog{width:100vw;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#060c13;color:var(--ink)}
 dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
-dialog img{width:100%;height:100%;object-fit:contain;display:block}
-dialog div{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
-dialog p{margin:0;flex:1 1 200px;font-size:15px}
-dialog button{min-height:44px;padding:0 16px;border:1px solid #4a6078;background:var(--bg);color:var(--ink);font:600 16px Figtree,system-ui,sans-serif;border-radius:4px;cursor:pointer}
+#view{overflow:auto;display:grid}
+#view img{width:100%;height:100%;min-height:0;object-fit:contain;display:block;cursor:zoom-in}
+#view.in{display:block}
+#view.in img{width:var(--w,250vw);max-width:none;height:auto;cursor:zoom-out}
+dialog>div:last-child{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+dialog p{flex:1 1 220px;font-size:15px}
+@media(max-width:700px){.cards,.many{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.step{grid-template-columns:minmax(0,1fr)}.step .grid{grid-column:1}dialog p{flex-basis:100%}.flip .box img{height:auto;max-height:70vh;width:100%}h2{margin-top:40px}}
 </style>
-<section class="band">
-<h1>LEDGER pictures</h1>
-<p>Drag across the picture: on the left the night you want, on the right the same street built as real 3D.</p>
-<div class="cmp"><img src="pics/street-2.jpg" alt="Quay Street at night, built in 3D"><img class="top" src="pics/want-night.jpg" alt="Quay Street at night, the wanted picture"><i class="bar"></i><span class="l">Your picture</span><span class="r">Our 3D, 25 December 20:41</span><input id="wipe" type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div>
-</section>
-<section class="band deep"><h2>Your look on the game's own street</h2><p>The street you play in, as it is today and with the light, wet ground and air of the test laid over it. Stills only so far: too slow to play yet, the front car is burnt too bright and the shop windows went dark.</p><div class="two"><div class="cmp"><img src="pics/game-after-1.jpg" alt="The game street with the new light"><img class="top" src="pics/game-before-1.jpg" alt="The game street today"><i class="bar"></i><span class="l">Today</span><span class="r">With the new light</span><input id="wipe2" type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div><div class="cmp"><img src="pics/game-after-2.jpg" alt="The game street with the new light, looking back"><img class="top" src="pics/game-before-2.jpg" alt="The game street today, looking back"><i class="bar"></i><span class="l">Today</span><span class="r">With the new light</span><input id="wipe3" type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div></div></section>
-<section class="band"><h2>The film</h2><p>28 seconds of the same 3D street, made on your PC in code, finished 25 December 21:41. No sound.</p><video controls playsinline preload="metadata" poster="pics/film-start.jpg" src="pics/film-2.mp4"></video></section>
-<main id="all"></main>
-<dialog id="big"><img id="bigimg" alt=""><div><p id="bigcap"></p><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div></dialog>
+<nav id="nav" aria-label="Subjects"></nav>
+<main id="main"></main>
+<dialog id="big"><div id="view"><img id="bigimg" alt=""></div><div><p id="bigcap"></p><button class="t" id="prev">Previous</button><button class="t" id="next">Next</button><button class="t" id="shut">Close</button></div></dialog>
 <script>{
+/* One entry a subject. now = the newest step, steps = all of them, newest first: [ISO time, what is new, [[picture, title, text], ...]].
+   same = the same view from different days, oldest first. drag = two pictures with the same frame: [left, right, left label, right label, text]. */
 const S=[
-["The man, made without MetaHuman","Your one-shot. Opus built him in code: skin, single hairs, wool. He breathes, blinks and speaks. No outside judge has seen him yet.",[
-["man-2","At one metre and at half a metre","26 December, 13:45. His test page. The slow time in the corner is the cloud machine without a graphics card.",1],
-["man-1","Low sun, grey shade, street lamp","26 December, 12:25, an hour and a half in."]]],
-["Clothes, hung anew in every picture","Your clothes one-shot, running on your PC since 10:31. The cloth is cut like at a tailor's and worked out while he moves. Work in progress, not judged yet.",[
-["cloth-1","Frank's donkey jacket in the game","26 December, 16:53. Back and front in low sun, from behind in haze.",1],
-["cloth-2","The same jacket while he runs and turns","26 December, 16:31. Workshop picture without the street.",1],
-["cloth-3","Rita: new above, today's below","26 December, 16:55. Blouse and skirt, from all sides and in three lights.",1]]],
-["Your test street through a day","One light that follows the sun. Three strict judges: night 6.5 of 10, the day between 5 and 6, people close up 3.5.",[
-["day-dawn","Dawn, 7:36","26 December.",1],
-["day-eight","First sun, 8:00","26 December.",1],
-["day-ten","10:00, looking to the quay","26 December.",1],
-["day-noon","Grey noon, 12:30","26 December.",1],
-["day-two","Bright, 14:00","26 December.",1],
-["day-lowsun","Low sun, 16:20","26 December. The sun is still too large.",1],
-["day-dusk","Dusk, 18:12","26 December.",1],
-["day-night","Night, 20:00","26 December. The best of them.",1]]],
-["Drawn on your PC","New views of your night street. Same view side by side, so you can compare the models.",[
-["shop-flux-1","Shop front, FLUX 3 Klein, try 1","25 December 18:10. The new model. Keeps your shop closest; too bright for night, and the sign next door is gibberish."],
-["shop-zimage-1","Shop front, Z-Image, try 1","25 December 17:57. September's model. Warm and clean, but only the shop itself, without the street around it."],
-["car-zimage-1","From the car, Z-Image, try 1","25 December 18:13. The driver's view works, but the street is invented and MICKEY'S is gone."]]],
-["Your street in 3D","Real 3D code. The last two are stills from the film.",[
-["street-2","The whole street","25 December 20:41, after the last round of fixes."],
-["film-walk","Following the man up the street","Film, 25 December 21:09."],
-["film-harbour","Down to the harbour","Film, 25 December 21:41. The end of the camera move."]]],
-["The same street to walk in","Stills from the game version, 84 pictures a second on your screen. Three AI judges on how close it is to your picture.",[
-["walk-back","Looking back","25 December. 6.0 of 10."],
-["walk-up","Up the street","25 December. 5.5 of 10. The people are the weakest part."],
-["walk-shops","Along the shops","25 December, after the last fixes, not judged again. Before them 3.2 of 10."]]],
-["The look you chose","The four targets of 22 December: drawn by Gemini, lit again by OpenAI's model.",[
-["want-night","Night","22 December."],
-["want-sun","Low sun","22 December."],
-["want-grey","Grey day","22 December."],
-["want-inside","Mickey's inside","22 December. In the game the wall map will be our own town."]]],
-["Before the new light","The same four as Gemini drew them first.",[
-["gemini-night","Night","22 December."],
-["gemini-day","Low sun","22 December."],
-["gemini-grey","Grey day","22 December."],
-["gemini-mickeys-inside","Mickey's inside","22 December."]]]
+{id:"docker",name:"The docker",cover:"see-face-3",
+ stand:"The best person we have. All 32 judges put his stills ahead of the MetaHuman.",
+ wrong:"His mouth when he speaks. Skin and hands still look a little waxy.",
+ next:"Lips that move with speech, on Thursday.",
+ same:[["In low sun",[["see-face-1","26 Dec, 12:25","First try"],["see-face-2","26 Dec, 17:34","New bones, single hairs"],["see-face-3","27 Dec, 08:46","Finished"]]],["Under the street lamp",[["see-lamp-1","26 Dec, 12:25","First try"],["see-lamp-2","27 Dec, 08:46","Finished"]]]],
+ steps:[
+ ["2026-12-27T09:00","Finished. He turns his head, looks about and speaks.",[["man-8","Three lights","Low sun, grey shade from very near, street lamp."],["man-10","Front and side","Hard light."],["man-9","He turns his head","Eight moments of one movement."],["man-7","He looks about",""],["man-6","He speaks","The wide open mouth is what the judges still see through."]]],
+ ["2026-12-26T19:38","He can turn his head.",[["man-4","He turns his head","Eight moments of one movement."]]],
+ ["2026-12-26T17:34","New bones under the face, brows and moustache of single hairs.",[["man-3","Low sun and grey shade","The right one from very near."]]],
+ ["2026-12-26T13:45","His first test page.",[["man-2","At one metre and at half a metre","The slow time in the corner is the cloud computer, not your PC."]]],
+ ["2026-12-26T12:25","First try, an hour and a half in.",[["man-1","Low sun, grey shade, street lamp",""]]]]},
+{id:"docker-clothes",name:"His clothes",cover:"coat-1",
+ stand:"The best jacket we have: ahead of our earlier one in every round.",
+ wrong:"Too little weight when he bends or sits. Very close up, the judges tell the cloth from a photograph every time.",
+ next:"A blind test of our jackets against each other, by Wednesday.",
+ drag:[["man-5","coat-1","26 Dec, 18:42","27 Dec, 11:00","The same view, one night apart."]],
+ steps:[
+ ["2026-12-27T11:00","Finer cloth, buttons that catch the light, folds that change as he walks.",[["coat-1","The jacket, back and front","Low sun."],["coat-2","While he moves","Walking, raising an arm and bending, under the lamp, sitting down."],["coat-3","From very near","Six details in three lights."]]],
+ ["2026-12-26T18:42","The jacket on him for the first time.",[["man-5","Back and front","Low sun."]]]]},
+{id:"mandy",name:"Mandy",cover:"mandy-3",
+ stand:"Your choice: number 2, with smaller breasts. Only her figure and the way she stands are being decided here.",
+ wrong:"Face, skin, hair, hands and shoes are rough, the skirt is a plain tube.",
+ next:"Her own session after Rita, for the face, the hair and real clothes.",
+ same:[["From the side and front",[["see-mandy-1","27 Dec, 10:45","Meta's free body"],["see-mandy-2","27 Dec, 11:00","Same body, heels and a pose"],["see-mandy-3","27 Dec, 12:20","New body, set by measurements"],["see-mandy-4","27 Dec, 12:35","Your choice"]]]],
+ steps:[
+ ["2026-12-27T12:35","Number 2 with smaller breasts: 92 / 64 / 97 cm, 1.70 m.",[["mandy-3","Four sides","Front, half turned, side, back."]]],
+ ["2026-12-27T12:20","Built anew on another free body, set to the figure people in Britain found most attractive in a study.",[["mandy-2","1 slim, 2 curvy","Each from three sides."]]],
+ ["2026-12-27T11:00","Heels, tights, a short skirt and a hand on the hip.",[["mandy-1","A slim, B curvy, C long legs","Still Meta's body: shoulders too wide, arms too heavy."]]],
+ ["2026-12-27T10:45","First look at Meta's free body.",[["bodies-1","The docker, Rita and Mandy","One body for all three, only the sliders differ."]]]]},
+{id:"game-clothes",name:"Frank and Rita in the game",cover:"cloth-1",
+ stand:"Clothes cut like at a tailor's and worked out while the person moves.",
+ wrong:"No judge has seen them yet, and the work is paused.",
+ next:"The blind test by Wednesday decides whether this goes on.",
+ steps:[["2026-12-26T16:55","Frank's donkey jacket, Rita's blouse and skirt.",[["cloth-1","Frank's jacket in the game","Back and front in low sun, from behind in haze."],["cloth-2","While he runs and turns","Workshop picture without the street."],["cloth-3","Rita: new above, before below","From all sides, in three lights."]]]]},
+{id:"quay-street",name:"Quay Street",cover:"day-night",
+ stand:"Our test street with one light for the whole day. Judges: night 6.5 of 10, day between 5 and 6.",
+ wrong:"People close up, 3.5 of 10. The low sun is too large.",
+ next:"Two kinds of light compared, on Tuesday night.",
+ drag:[["want-night","day-night","Your picture","Ours, 26 Dec","Night"],["want-sun","day-lowsun","Your picture","Ours, 26 Dec","Low sun"],["want-grey","day-noon","Your picture","Ours, 26 Dec","Grey day"]],
+ same:[["At night",[["street-2","25 Dec, 20:41","First version"],["day-night","26 Dec, 12:58","True to size, new light"]]]],
+ steps:[
+ ["2026-12-26T12:58","The street true to size, through a whole day.",[["day-dawn","Dawn, 7:36",""],["day-eight","First sun, 8:00",""],["day-ten","10:00, looking to the quay",""],["day-noon","Grey noon, 12:30",""],["day-two","Bright, 14:00",""],["day-lowsun","Low sun, 16:20",""],["day-dusk","Dusk, 18:12",""],["day-night","Night, 20:00",""]]],
+ ["2026-12-25T21:47","The same street to walk in.",[["walk-back","Looking back","6.0 of 10."],["walk-up","Up the street","5.5 of 10. The people are the weakest part."],["walk-shops","Along the shops","Changed after the judges had seen it."]]],
+ ["2026-12-25T21:41","A film of 28 seconds, without sound.",[["film-2","film",""],["film-walk","Following the man up the street",""],["film-harbour","Down to the harbour",""]]],
+ ["2026-12-25T20:41","Your night picture built in 3D.",[["street-2","The whole street",""]]]]},
+{id:"game-street",name:"The street in the game",cover:"game-after-1",
+ stand:"The street you play in, with the light, wet ground and air of Quay Street laid over it. Stills only.",
+ wrong:"Too slow to play. The front car is burnt too bright, the shop windows went dark.",
+ next:"Waits until you like one light, then it is made fast.",
+ drag:[["game-before-1","game-after-1","Today","With the new light","Up the street"],["game-before-2","game-after-2","Today","With the new light","Looking back"]],
+ steps:[["2026-12-25T21:47","The new light tried on the real street.",[["game-after-1","Up the street, new light",""],["game-before-1","Up the street, today",""],["game-after-2","Looking back, new light",""],["game-before-2","Looking back, today",""]]]]},
+{id:"your-look",name:"The look you chose",cover:"want-night",
+ stand:"The four pictures everything is measured against. Drawn, not 3D.",
+ drag:[["gemini-night","want-night","Before","The one you chose","Night"],["gemini-day","want-sun","Before","The one you chose","Low sun"]],
+ steps:[
+ ["2026-12-22","Lit again. These four are the look.",[["want-night","Night",""],["want-sun","Low sun",""],["want-grey","Grey day",""],["want-inside","Mickey's inside","In the game the wall map will be our own town."]]],
+ ["2026-12-22","As they were first drawn.",[["gemini-night","Night",""],["gemini-day","Low sun",""],["gemini-grey","Grey day",""],["gemini-mickeys-inside","Mickey's inside",""]]]]},
+{id:"tries",name:"Side tries",cover:"man-11",
+ stand:"Experiments that belong to no person or place in the game.",
+ steps:[
+ ["2026-12-27T09:49","What the docker's method makes of other people today.",[["man-11","Three quick trials to find the faults","Not Rita and not Mandy."]]],
+ ["2026-12-25T18:13","Views of your night street, drawn by free programs on your PC.",[["shop-flux-1","Shop front, FLUX 3 Klein","Closest to your shop. Too bright, and the sign next door is gibberish."],["shop-zimage-1","Shop front, Z-Image","Warm and clean, but only the shop itself."],["car-zimage-1","From the car, Z-Image","The view works, but the street is invented."]]]]}
 ];
-const $=i=>document.getElementById(i),F=S.flatMap(s=>s[2]);
-let n=0;
-$("all").innerHTML=S.map((s,i)=>`<section class="band${i%2?"":" deep"}"><h2>${s[0]}</h2><p>${s[1]}</p><div class="grid"${s[2].length%3?"":' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))"'}>${s[2].map(p=>`<figure><button data-n="${n++}" aria-label="Open ${p[1]} large"><img src="pics/${p[0]}.jpg" alt="${p[1]}" loading="lazy"></button><figcaption><b>${p[1]}${p[3]?'<span class="new">new</span>':""}</b>${p[2]}</figcaption></figure>`).join("")}</div></section>`).join("");
-let at=0;
-const show=k=>{at=(k+F.length)%F.length;$("bigimg").src=`pics/${F[at][0]}.jpg`;$("bigimg").alt=F[at][1];$("bigcap").textContent=F[at][1]+". "+F[at][2]};
-$("all").addEventListener("click",e=>{const b=e.target.closest("button[data-n]");if(b){show(+b.dataset.n);$("big").showModal()}});
+const $=i=>document.getElementById(i),day=t=>+t.slice(8,10)+" Dec"+(t[11]?", "+t.slice(11,16):""),src=p=>`pics/${p}.jpg`;
+const newest=S.map(s=>s.steps[0][0]).sort().pop();
+/* new = came after his last visit; on a first visit, the last twelve hours */
+let seen="";try{seen=localStorage.getItem("seen")||""}catch(e){}
+if(!seen)seen=new Date(Date.parse(newest+"Z")-432e5).toISOString().slice(0,16);
+try{localStorage.setItem("seen",newest)}catch(e){}
+const isNew=t=>t>seen;
+let F=[],at=0;
+const fig=(p,t,tag)=>{if(p[1]==="film")return`<figure><video controls playsinline preload="none" poster="pics/film-start.jpg" src="pics/film-2.mp4"></video><figcaption><b>The film</b></figcaption></figure>`;
+ F.push([p[0],p[1]+(p[2]?". "+p[2]:""),t]);return`<figure><button class="pic" data-n="${F.length-1}" aria-label="Open large: ${p[1]}"><img src="${src(p[0])}" alt="${p[1]}" loading="lazy">${tag?'<span class="new">New</span>':""}</button><figcaption><b>${p[1]}</b>${p[2]}</figcaption></figure>`};
+const drag=d=>`<div class="cmp"><img src="${src(d[1])}" alt="${d[4]}, ${d[3]}"><img class="top" src="${src(d[0])}" alt="${d[4]}, ${d[2]}"><i></i><span class="l">${d[2]}</span><span class="r">${d[3]}</span><input type="range" min="0" max="100" value="50" aria-label="Move between the two pictures"></div>`;
+const flip=v=>`<div class="flip"><div class="box">${v[1].map((x,i,a)=>`<img src="${src(x[0])}" alt="${v[0]}, ${x[1]}"${i===a.length-1?' class="on"':""}>`).join("")}</div><div class="pick">${v[1].map((x,i,a)=>`<button class="t" data-f="${i}" aria-pressed="${i===a.length-1}">${x[1]}<br>${x[2]}</button>`).join("")}</div></div>`;
+const home=()=>{const fresh=S.filter(s=>isNew(s.steps[0][0])).map(s=>[s.steps[0],s]).sort((a,b)=>a[0][0]<b[0][0]?1:-1);
+ return`<h1>LEDGER pictures</h1><p>Pick a person or a place. You see how it looks now, how it changed, and every earlier version.</p><div class="grid cards">${S.map(s=>`<a class="card" href="#${s.id}"><span class="pic"><img src="${src(s.cover)}" alt="">${isNew(s.steps[0][0])?'<span class="new">New</span>':""}</span><b>${s.name}</b>${day(s.steps[0][0])}, ${s.steps.length} version${s.steps.length>1?"s":""}</a>`).join("")}</div>`+
+ (fresh.length?`<h2>What is new</h2><div class="steps">${fresh.map(([k,s])=>`<div class="step"><div class="when">${day(k[0])}</div><div><b>${s.name}</b><p>${k[1]} <a href="#${s.id}" style="color:var(--ink)">Open</a></p></div></div>`).join("")}</div>`:"")};
+const page=s=>{const k=s.steps[0],d=s.drag||[],m=s.same||[];
+ return`<h1>${s.name}</h1><p>${s.stand}</p>${s.wrong?`<dl class="facts"><div><dt>Still wrong</dt><dd>${s.wrong}</dd></div><div><dt>Next</dt><dd>${s.next}</dd></div></dl>`:""}
+ <h2>Now</h2><p>${day(k[0])}. ${k[1]}</p><div class="grid${k[2].length<5?" big":k[2].length>5?" many":""}">${k[2].map(p=>fig(p,k[0],isNew(k[0]))).join("")}</div>
+ ${d.length?`<h2>${d[0][2]==="Your picture"?"Against your picture":"Side by side"}</h2><p>Drag across the picture.</p>${d.map(x=>`${d.length>1?`<p style="margin-top:22px;color:var(--ink);font-weight:700">${x[4]}</p>`:""}${drag(x)}`).join("")}`:""}
+ ${m.length?`<h2>How it changed</h2><p>Tap the dates: the picture changes in place.</p>${m.map(v=>(m.length>1?`<p style="margin-top:22px;color:var(--ink);font-weight:700">${v[0]}</p>`:"")+flip(v)).join("")}`:""}
+ ${s.steps.length>1?`<h2>Earlier versions</h2><p>Newest first.</p><div class="steps">${s.steps.slice(1).map(k=>`<div class="step"><div class="when">${day(k[0])}</div><div><b>${k[1]}</b></div><div class="grid">${k[2].map(p=>fig(p,k[0])).join("")}</div></div>`).join("")}</div>`:""}`};
+const draw=()=>{const s=S.find(x=>"#"+x.id===location.hash);F=[];
+ $("nav").innerHTML=`<a href="#all"${s?"":' aria-current="page"'}>Overview</a>`+S.map(x=>`<a href="#${x.id}"${x===s?' aria-current="page"':""}>${x.name}</a>`).join("");
+ $("main").innerHTML=s?page(s):home();scrollTo(0,0);const c=$("nav").querySelector("[aria-current]");$("nav").scrollLeft=c.offsetLeft-($("nav").clientWidth-c.offsetWidth)/2};
+const show=k=>{at=(k+F.length)%F.length;$("view").classList.remove("in");$("bigimg").src=src(F[at][0]);$("bigimg").alt=F[at][1];$("bigcap").textContent=day(F[at][2])+". "+F[at][1]+(/[.]$/.test(F[at][1])?"":".")+" Tap the picture to zoom."};
+$("main").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.n){show(+b.dataset.n);$("big").showModal()}
+ if(b.dataset.f){const f=b.closest(".flip");f.querySelectorAll("img").forEach((x,i)=>x.classList.toggle("on",i===+b.dataset.f));f.querySelectorAll("button").forEach((x,i)=>x.setAttribute("aria-pressed",i===+b.dataset.f))}});
+$("main").addEventListener("input",e=>{if(e.target.type==="range")e.target.parentElement.style.setProperty("--x",e.target.value+"%")});
+$("bigimg").onclick=e=>{const v=$("view"),r=e.target.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;v.style.setProperty("--w",Math.max(e.target.naturalWidth/devicePixelRatio,innerWidth*2)+"px");if(v.classList.toggle("in")){v.scrollLeft=fx*v.scrollWidth-v.clientWidth/2;v.scrollTop=fy*v.scrollHeight-v.clientHeight/2}};
 $("prev").onclick=()=>show(at-1);$("next").onclick=()=>show(at+1);$("shut").onclick=()=>$("big").close();
 $("big").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)});
-for(const w of document.querySelectorAll(".cmp input"))w.addEventListener("input",()=>w.parentElement.style.setProperty("--x",w.value+"%"));
+addEventListener("hashchange",()=>{if($("big").open)$("big").close();draw()});draw();
 }</script>
