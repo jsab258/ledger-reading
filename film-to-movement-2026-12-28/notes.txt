@@ -1,0 +1,38 @@
+State after 6 of 6 hours, final version
+
+What stands
+- The final version. New since the last save: Black and Grey really take each other's hand at 14.15 s, Black's arm leaves on the far side of Grey's head at 11.45 s, belly and chest give way at knees and at the landing, dark contact lines under the soles, lighter faces, looser hair, a calmer glasses cord, bones of constant length in every row of the movement tables. 72 of 100 pictures against the check cameras, 78.5 of 100 against the second joint finder, 29 of 29 clear touches on time.
+
+What comes next
+- Nothing planned. Open points stand in the report on the page.
+
+
+# What happens, second by second (20 pictures per second; g = Grey shirt, b = Black shirt)
+Camera stands still on the long side of the mat, about chest height, looking slightly down. g usually left until the throw, then right.
+
+0.0-1.0  g lies on the back after a fall, props up on the right hand behind the body, sits up (0.25), plants the left hand on the left knee (0.5). b stands back left, steps right, watches g, laughs. No touch between them. Weight of g: hip, then right hand + left foot.
+1.0-2.0  g moves first: turns on to the right knee and hand (1.25), back to the camera, pushes up from the toes (1.75). b side-steps right, looks down at g, stands on right leg (1.75).
+2.0-3.0  g stands up out of a lunge (2.0-2.3), right arm swings out towards b. b waits, knees bent, hands before the chest.
+3.0-4.0  g steps in, right hand forward. TOUCH 1: fingertips of g right hand on b front hand (3.20-3.35). Apart (3.4). TOUCH 2: g right hand on b hand again (3.60-3.75). g drops the hand, steps closer.
+4.0-5.0  g reaches (4.1). TOUCH 3: g right hand meets b hands (4.25), palms close to a clasp (4.35) and stay clasped up to 7.1. Both stand still, left foot of b behind. They look at each other.
+5.0-6.0  the clasped hands go up over the heads (5.25-5.8). TOUCH 4: the far hands (g left, b right) hold each other at chest height (5.0-5.9). g swings the left leg out towards b (5.75) and back.
+6.0-7.0  clasped hands come down beside b head (6.0). g pulls the left foot back (6.2) and drives the left KNEE into b thigh/belly: TOUCH 5 (6.45-6.7), standing on the right leg, leaning back. Knee down (6.8).
+7.0-8.0  hands high once more (6.9-7.1), hands part (7.2), cross-grip (7.3). TOUCH 6: g right hand held by b left hand before b chest (7.4-8.3). b lifts the right leg (7.5) and puts the knee/shin to g left side: TOUCH 7 (7.65-8.05), standing on the left leg, leaning back.
+8.0-9.0  g pushes, long step back with the right leg (8.0). b sets the leg down behind (8.3). b pushes with both hands on g chest/arm: TOUCH 8 (8.35-8.6). Both step apart (8.75).
+9.0-10.0 g steps in with a reaching right hand on b chest: TOUCH 9 (8.95), slides to b left shoulder/neck and stays (9.2-10.2). g lifts the left leg back (9.4) and knees: TOUCH 10 (9.55-9.7) body to body. b left hand on g waist/back (9.5-9.9). g leg swings back (9.8) and stands far behind (9.9).
+10.0-11.0 head to head, both lean in. b left hand on g right upper arm (10.0-10.6), b right hand round g neck. g right hand on b ribs/arm (10.3-10.7). They turn, g steps round with the right foot.
+11.0-12.0 THROW: g left leg goes behind/through b legs (11.0-11.2), body to body, g turns the back to the camera, b arm over g shoulder. b tips to the left (11.35), right hand to the FLOOR 11.6, left hand 11.7, legs fly up, right leg slides off g hip (11.75). g keeps standing on the right leg, turns round.
+12.0-13.0 b rolls over the right shoulder on to the back/side, legs drawn in (12.2-12.6). g steps back, looks down at b, arms loose.
+13.0-14.0 b rolls up on to the left forearm (13.2), knee under the body (13.5). g walks in with the right hand held out, palm up (13.3). b pushes off the left hand, gets on one knee (13.9), looks up.
+14.0-15.0 TOUCH 11, the help-up: b takes g right hand (14.10-14.15). g pulls, leans back; b drives up from the front (left) foot (14.4), standing at 14.75. Hands still joined.
+15.0-16.0 hands let go (15.0). g turns the back to the camera, touches the glasses with the left hand/both hands (15.2-15.7). b steps back and bounces.
+16.0-17.0 both take a stance again, g turns to b, hands up. Apart.
+17.0-18.0 TOUCH 12: b left/right hands on g hands and forearms (17.3-17.85), b pushes towards g face with the left hand (17.6). Apart (17.95).
+18.0-19.0 both measure distance, hands low. TOUCH 13: hands meet (18.7-18.9). g lifts the left/right leg (18.85).
+19.0-20.0 both lift a knee: b left knee against g raised thigh: TOUCH 14 (19.0-19.35). b left hand on g knee (18.95-19.2). Legs down (19.5). TOUCH 15: hands meet again (19.75-19.95).
+
+# Also asked for (13:47 UTC): movement as data, separate from the look
+- one file per person, 60 rows a second, every joint: position in metres + rotation; same clock, floor = height 0
+- table of joints; list of every punch, kick, grip, throw, fall: second, who, where it landed
+- one line on how to read; hidden/guessed stretches marked
+- film has TWO people (no referee): two files, told the user. Film is 20/s: rows between real pictures are marked as in-between.

@@ -1,0 +1,68 @@
+joint,what_it_is,attached_to,body_part,grey_rest_x_m,grey_rest_y_m,grey_rest_z_m,black_rest_x_m,black_rest_y_m,black_rest_z_m
+pelvis,pelvis,,trunk,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+l_upleg,left hip,pelvis,left_leg,0.1122,-0.0079,0.0048,0.1206,-0.0125,0.0046
+l_lowleg,left knee,l_upleg,left_leg,0.1680,-0.4723,-0.0232,0.1712,-0.4334,-0.0201
+l_foot,left ankle,l_lowleg,left_foot,0.2275,-0.9123,-0.0690,0.2436,-0.8453,-0.0635
+l_talocrural,left ankle hinge,l_foot,left_foot,0.2272,-0.9103,-0.0684,0.2432,-0.8428,-0.0628
+l_subtalar,left heel,l_talocrural,left_foot,0.2366,-0.9437,-0.0631,0.2537,-0.8756,-0.0575
+l_transversetarsal,left middle of the foot,l_subtalar,left_foot,0.2369,-0.9333,-0.0037,0.2534,-0.8654,0.0017
+l_ball,left ball of the foot,l_transversetarsal,left_foot,0.2425,-0.9626,0.0694,0.2599,-0.8943,0.0750
+r_upleg,right hip,pelvis,right_leg,-0.1122,-0.0079,0.0048,-0.1206,-0.0125,0.0046
+r_lowleg,right knee,r_upleg,right_leg,-0.1680,-0.4723,-0.0232,-0.1712,-0.4334,-0.0201
+r_foot,right ankle,r_lowleg,right_foot,-0.2275,-0.9123,-0.0690,-0.2436,-0.8453,-0.0635
+r_talocrural,right ankle hinge,r_foot,right_foot,-0.2272,-0.9103,-0.0684,-0.2432,-0.8428,-0.0628
+r_subtalar,right heel,r_talocrural,right_foot,-0.2366,-0.9437,-0.0631,-0.2537,-0.8756,-0.0575
+r_transversetarsal,right middle of the foot,r_subtalar,right_foot,-0.2369,-0.9333,-0.0037,-0.2534,-0.8654,0.0017
+r_ball,right ball of the foot,r_transversetarsal,right_foot,-0.2425,-0.9626,0.0694,-0.2599,-0.8943,0.0750
+spine0,lower back,pelvis,trunk,0.0000,0.0200,-0.0321,-0.0000,0.0199,-0.0320
+spine1,middle back,spine0,trunk,0.0000,0.1340,-0.0214,-0.0000,0.1413,-0.0216
+spine2,upper back,spine1,trunk,0.0000,0.2470,-0.0473,-0.0000,0.2617,-0.0477
+spine3,chest top,spine2,trunk,0.0000,0.4374,-0.0374,-0.0000,0.4645,-0.0384
+r_clavicle,right collar bone,spine3,right_arm,-0.0279,0.4939,0.0621,-0.0277,0.5207,0.0606
+r_uparm,right shoulder,r_clavicle,right_arm,-0.1619,0.5077,-0.0325,-0.1777,0.5344,-0.0335
+r_lowarm,right elbow,r_uparm,right_arm,-0.3620,0.2865,-0.0166,-0.3718,0.3199,-0.0181
+r_wrist_twist,right forearm turn (just above the wrist),r_lowarm,right_hand,-0.5444,0.1764,0.1263,-0.5537,0.2100,0.1244
+r_wrist,right wrist,r_wrist_twist,right_hand,-0.5444,0.1764,0.1263,-0.5537,0.2100,0.1244
+r_pinky0,"right little finger, root in the palm",r_wrist,right_hand,-0.5617,0.1461,0.1201,-0.5712,0.1794,0.1181
+r_pinky1,"right little finger, knuckle at the palm",r_pinky0,right_hand,-0.5942,0.1134,0.1361,-0.6041,0.1462,0.1343
+r_pinky2,"right little finger, middle knuckle",r_pinky1,right_hand,-0.6151,0.0906,0.1488,-0.6253,0.1232,0.1472
+r_pinky3,"right little finger, last knuckle",r_pinky2,right_hand,-0.6293,0.0751,0.1553,-0.6397,0.1075,0.1537
+r_ring1,"right ring finger, knuckle at the palm",r_wrist,right_hand,-0.5994,0.1216,0.1583,-0.6094,0.1546,0.1568
+r_ring2,"right ring finger, middle knuckle",r_ring1,right_hand,-0.6274,0.0933,0.1747,-0.6377,0.1259,0.1734
+r_ring3,"right ring finger, last knuckle",r_ring2,right_hand,-0.6459,0.0739,0.1856,-0.6565,0.1062,0.1844
+r_middle1,"right middle finger, knuckle at the palm",r_wrist,right_hand,-0.5995,0.1290,0.1801,-0.6096,0.1620,0.1790
+r_middle2,"right middle finger, middle knuckle",r_middle1,right_hand,-0.6285,0.1002,0.2040,-0.6389,0.1328,0.2032
+r_middle3,"right middle finger, last knuckle",r_middle2,right_hand,-0.6464,0.0824,0.2185,-0.6571,0.1149,0.2178
+r_index1,"right index finger, knuckle at the palm",r_wrist,right_hand,-0.5827,0.1379,0.2015,-0.5925,0.1711,0.2006
+r_index2,"right index finger, middle knuckle",r_index1,right_hand,-0.6081,0.1137,0.2251,-0.6183,0.1465,0.2245
+r_index3,"right index finger, last knuckle",r_index2,right_hand,-0.6246,0.0979,0.2399,-0.6349,0.1305,0.2395
+r_thumb0,"right thumb, root",r_wrist,right_hand,-0.5349,0.1671,0.1409,-0.5441,0.2006,0.1392
+r_thumb1,"right thumb, first knuckle",r_thumb0,right_hand,-0.5340,0.1602,0.1668,-0.5431,0.1937,0.1653
+r_thumb2,"right thumb, middle knuckle",r_thumb1,right_hand,-0.5319,0.1425,0.1979,-0.5410,0.1757,0.1969
+r_thumb3,"right thumb, last knuckle",r_thumb2,right_hand,-0.5321,0.1314,0.2341,-0.5411,0.1645,0.2337
+l_clavicle,left collar bone,spine3,left_arm,0.0279,0.4939,0.0621,0.0277,0.5207,0.0606
+l_uparm,left shoulder,l_clavicle,left_arm,0.1619,0.5077,-0.0325,0.1777,0.5344,-0.0335
+l_lowarm,left elbow,l_uparm,left_arm,0.3620,0.2865,-0.0166,0.3718,0.3199,-0.0181
+l_wrist_twist,left forearm turn (just above the wrist),l_lowarm,left_hand,0.5444,0.1764,0.1263,0.5537,0.2100,0.1244
+l_wrist,left wrist,l_wrist_twist,left_hand,0.5444,0.1764,0.1263,0.5537,0.2100,0.1244
+l_pinky0,"left little finger, root in the palm",l_wrist,left_hand,0.5617,0.1460,0.1201,0.5712,0.1794,0.1181
+l_pinky1,"left little finger, knuckle at the palm",l_pinky0,left_hand,0.5943,0.1133,0.1361,0.6041,0.1462,0.1343
+l_pinky2,"left little finger, middle knuckle",l_pinky1,left_hand,0.6152,0.0904,0.1488,0.6252,0.1232,0.1472
+l_pinky3,"left little finger, last knuckle",l_pinky2,left_hand,0.6295,0.0750,0.1553,0.6396,0.1076,0.1537
+l_ring1,"left ring finger, knuckle at the palm",l_wrist,left_hand,0.5995,0.1216,0.1583,0.6094,0.1546,0.1568
+l_ring2,"left ring finger, middle knuckle",l_ring1,left_hand,0.6275,0.0931,0.1747,0.6377,0.1259,0.1734
+l_ring3,"left ring finger, last knuckle",l_ring2,left_hand,0.6461,0.0737,0.1857,0.6565,0.1063,0.1844
+l_middle1,"left middle finger, knuckle at the palm",l_wrist,left_hand,0.5996,0.1289,0.1802,0.6095,0.1620,0.1790
+l_middle2,"left middle finger, middle knuckle",l_middle1,left_hand,0.6286,0.1000,0.2041,0.6389,0.1328,0.2032
+l_middle3,"left middle finger, last knuckle",l_middle2,left_hand,0.6466,0.0823,0.2186,0.6570,0.1149,0.2178
+l_index1,"left index finger, knuckle at the palm",l_wrist,left_hand,0.5827,0.1379,0.2016,0.5924,0.1711,0.2006
+l_index2,"left index finger, middle knuckle",l_index1,left_hand,0.6082,0.1136,0.2252,0.6183,0.1466,0.2244
+l_index3,"left index finger, last knuckle",l_index2,left_hand,0.6247,0.0978,0.2401,0.6349,0.1305,0.2394
+l_thumb0,"left thumb, root",l_wrist,left_hand,0.5349,0.1670,0.1409,0.5441,0.2006,0.1392
+l_thumb1,"left thumb, first knuckle",l_thumb0,left_hand,0.5340,0.1602,0.1668,0.5431,0.1937,0.1653
+l_thumb2,"left thumb, middle knuckle",l_thumb1,left_hand,0.5319,0.1424,0.1980,0.5410,0.1757,0.1969
+l_thumb3,"left thumb, last knuckle",l_thumb2,left_hand,0.5321,0.1313,0.2343,0.5411,0.1645,0.2336
+neck,neck,spine3,head,0.0000,0.5340,0.0059,-0.0000,0.5673,0.0044
+head,head,neck,head,0.0000,0.6414,0.0382,-0.0000,0.6791,0.0380
+r_eye,right eye,head,head,-0.0317,0.7286,0.1072,-0.0315,0.7659,0.1067
+l_eye,left eye,head,head,0.0317,0.7286,0.1072,0.0315,0.7659,0.1067

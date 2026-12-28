@@ -1,0 +1,3 @@
+His own one-shot, 28 December 2026, main account, six hours: 20 seconds of sparring (research set Harmony4D, one camera of its film) rebuilt as movement of two people. Page: https://claude.ai/artifact/FNMPNA4TKKGQARwmm7sMGm
+Numbers: 72 of 100 pictures within 3 percent of body height against the 20 check cameras, 78 against a second finder; 29 of 29 touches on time; typical joint 3.9 cm off in space. Ten of ten viewers believed the movement; force between the bodies is what gives it away.
+A test piece and a yardstick for the builder, not movement for the game. code.txt holds the whole way (SAM 3D Body, SAM 2, RTMPose, ViTPose, MHR body).

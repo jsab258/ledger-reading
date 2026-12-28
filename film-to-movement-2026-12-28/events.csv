@@ -1,0 +1,35 @@
+second,until_second,kind,who,with_what,on_whom,landed_on,x_m,y_m,z_m,what_happens
+3.15,3.30,hand touch,grey,right hand,black,right hand,0.116,1.365,0.039,Grey's right hand taps Black's right hand
+3.65,3.75,hand touch,grey,right hand,black,left hand,0.203,1.325,0.101,Grey's right hand taps Black's left hand
+4.25,7.15,grip,grey,right hand,black,left hand,0.028,1.547,-0.324,"Grey's right hand and Black's left hand clasp, palm to palm"
+4.45,6.15,grip,grey,left hand,black,right hand,0.112,1.352,-0.213,Grey's left hand and Black's right hand hold each other
+5.65,5.80,kick,grey,left foot,black,left lower leg,0.508,0.226,-0.003,Grey's left foot kicks the inside of Black's left calf
+6.50,6.65,knee,grey,left knee,black,belly,0.243,1.048,-0.537,Grey drives the left knee into Black
+6.50,6.75,block,black,right hand,grey,left thigh,0.026,0.964,-0.425,Black's right hand presses down on Grey's rising knee
+6.80,7.05,grip,grey,left hand,black,right shoulder,0.272,1.471,-0.496,"Grey's left hand lies on Black's right shoulder, hidden behind the raised arm"
+7.05,7.35,grip,grey,left forearm,black,right forearm,0.001,1.293,-0.227,Grey's left hand and Black's right hand catch each other again
+7.20,8.40,grip,black,left hand,grey,right hand,0.005,1.595,0.119,Black's left hand slides down and holds Grey's right wrist
+7.40,8.10,grip,black,right forearm,grey,left forearm,0.054,1.365,-0.208,Black's right hand holds Grey's left arm
+7.50,8.15,grip,grey,left hand,black,ribs,0.181,1.328,-0.085,Grey's left hand holds Black at the collar
+7.65,7.95,knee,black,right knee,grey,left thigh,-0.377,0.570,-0.259,Black puts the right knee into Grey's side
+8.15,8.50,push,black,right hand,grey,ribs,-0.185,1.227,-0.040,"Black pushes Grey away, right hand on the chest"
+9.25,10.20,grip,grey,right forearm,black,left upper arm,1.034,1.367,0.161,Grey's right hand grips Black's left shoulder
+9.35,11.15,grip,grey,left forearm,black,right shoulder,0.777,1.501,0.214,Grey's left hand goes round Black's neck and stays there
+9.55,9.60,knee,grey,left knee,black,belly,0.964,0.941,-0.168,"Grey drives the left knee in again, body to body"
+9.55,9.90,grip,black,left forearm,grey,right upper arm,0.957,1.182,0.298,Black's left hand holds Grey's back
+9.95,10.30,grip,black,left hand,grey,right upper arm,0.574,1.295,0.428,Black's left hand grips Grey's right arm
+10.40,10.85,grip,grey,right hand,black,left forearm,0.636,1.218,0.426,Grey's right hand takes Black's left wrist from below
+10.40,11.15,grip,black,right forearm,grey,left shoulder,0.612,1.284,0.041,Black's right arm goes round Grey's neck and shoulder
+10.75,11.30,grip,black,left hand,grey,right shoulder,0.383,1.098,0.670,Black's left hand holds Grey's right arm and shoulder
+10.90,11.55,grip,grey,right hand,black,left upper arm,-0.014,1.514,0.804,Grey's right hand grips Black's left elbow and pulls
+11.05,11.55,throw,grey,left leg,black,left thigh,0.352,0.640,0.615,Grey throws Black over the left leg
+11.60,11.60,fall,black,right hand,,floor,-0.930,0.000,1.001,Black's right hand hits the floor
+11.75,11.75,fall,black,left hand,,floor,-0.945,0.000,1.366,Black's left hand hits the floor
+11.85,11.90,fall,black,right thigh,,floor,-1.020,0.000,0.578,Black lands on the right side
+14.15,14.85,grip,black,right hand,grey,right hand,-0.918,0.807,0.295,Help up: right hand to right hand
+17.30,17.80,hand strike,black,right hand,grey,left hand,0.639,1.539,-0.349,"Black pushes an open right hand at Grey's face, Grey's left palm stops it"
+17.50,17.90,block,black,left hand,grey,right forearm,0.618,1.268,-0.801,"Below, Black's left hand holds Grey's right forearm away"
+18.75,18.90,grip,grey,left hand,black,right hand,0.083,1.288,-0.517,Grey's left hand takes Black's right forearm
+19.00,19.30,knee,grey,right knee,black,left thigh,0.308,0.914,-0.655,"Grey drives the right knee in, Black lifts the left leg against it"
+19.20,19.60,block,black,left hand,grey,right lower leg,0.361,0.966,-0.715,Black's left hand lands on the knee and pushes it down
+19.75,19.95,grip,grey,right hand,black,left upper arm,0.447,1.328,-0.750,Grey's right hand takes Black's left arm
