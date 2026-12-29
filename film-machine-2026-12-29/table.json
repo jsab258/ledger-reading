@@ -1,0 +1,1980 @@
+{
+ "first": "13-takedown",
+ "clips": [
+  {
+   "clip": "03-stand-up-with-bat",
+   "title": "Gets up with a bat",
+   "what": "One person sits, gets up and swings a bat onto the shoulder.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1084135
+    ],
+    [
+     "joints.csv",
+     5256
+    ],
+    [
+     "events.csv",
+     422
+    ],
+    [
+     "hidden.csv",
+     42
+    ]
+   ],
+   "people": 1,
+   "seconds": 5.21,
+   "pictures": 125,
+   "height_m": [
+    1.701
+   ],
+   "joints_within_3": 99.2,
+   "joints_middle": 0.78,
+   "joints_compared": 527,
+   "pictures_all_within_3": 87.1,
+   "joints_worst": {
+    "rhip": 3,
+    "relb": 1
+   },
+   "finders_among_themselves": 100.0,
+   "slide_cm_middle": 0.19,
+   "slide_cm_95": 0.35,
+   "slide_under_1cm": 100.0,
+   "planted_stretches": 20,
+   "slide_worst": [
+    [
+     0.4,
+     "A left heel",
+     4.73,
+     5.18
+    ],
+    [
+     0.3,
+     "A left toes",
+     2.45,
+     4.48
+    ],
+    [
+     0.3,
+     "A left middle",
+     2.45,
+     4.43
+    ],
+    [
+     0.2,
+     "A right toes",
+     3.7,
+     5.18
+    ],
+    [
+     0.2,
+     "A right toes",
+     0.0,
+     3.23
+    ]
+   ],
+   "foot_on_floor": [
+    100.0
+   ],
+   "deepest_in_floor_cm": 0.2,
+   "sink_cm_deepest": 0.0,
+   "sink_cm_95": 0.0,
+   "sink_where": [
+    0.0,
+    "alone, no other body"
+   ],
+   "angles_inside": 99.96,
+   "angles_inside_big": 99.91,
+   "angles_worst": [
+    [
+     "l_clavicle_ry",
+     2.4
+    ],
+    [
+     "r_clavicle_ry",
+     1.6
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 0.0,
+   "balance_within_3cm": 92.3,
+   "balance_cm_95": 4.0,
+   "held_by_a_thing_share": 26.4,
+   "minutes_work": 10.3,
+   "minutes_eye": 0.2,
+   "hint_lines": 0,
+   "fingers_off_cm": 0.8
+  },
+  {
+   "clip": "11-bag-snatch",
+   "title": "Bag snatch",
+   "what": "Someone runs in from behind, both pull at a bag, one tears it away and runs.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1595554
+    ],
+    [
+     "dark.csv",
+     1584877
+    ],
+    [
+     "joints.csv",
+     6774
+    ],
+    [
+     "events.csv",
+     2591
+    ],
+    [
+     "hidden.csv",
+     3712
+    ]
+   ],
+   "people": 2,
+   "seconds": 7.62,
+   "pictures": 183,
+   "height_m": [
+    1.665,
+    1.674
+   ],
+   "joints_within_3": 89.2,
+   "joints_middle": 1.15,
+   "joints_compared": 1060,
+   "pictures_all_within_3": 17.2,
+   "joints_worst": {
+    "lhip": 38,
+    "rhip": 14,
+    "rkne": 8,
+    "leye": 7,
+    "lkne": 5,
+    "reye": 5
+   },
+   "finders_among_themselves": 98.2,
+   "slide_cm_middle": 0.13,
+   "slide_cm_95": 2.0,
+   "slide_under_1cm": 90.7,
+   "planted_stretches": 108,
+   "slide_worst": [
+    [
+     5.4,
+     "A left middle",
+     5.5,
+     7.6
+    ],
+    [
+     5.4,
+     "A left ball",
+     6.97,
+     7.6
+    ],
+    [
+     3.6,
+     "B left toes",
+     3.73,
+     3.9
+    ],
+    [
+     3.2,
+     "A left ball",
+     5.5,
+     5.97
+    ],
+    [
+     2.9,
+     "A left heel",
+     5.5,
+     7.6
+    ]
+   ],
+   "foot_on_floor": [
+    90.6,
+    83.1
+   ],
+   "deepest_in_floor_cm": 0.4,
+   "sink_cm_deepest": 0.0,
+   "sink_where": [
+    0.0,
+    ""
+   ],
+   "touching_s": 0.0,
+   "sink_over_2cm_share": 0.0,
+   "sink_cm_95": 0.0,
+   "angles_inside": 99.99,
+   "angles_inside_big": 99.98,
+   "angles_worst": [
+    [
+     "r_clavicle_rz",
+     0.8
+    ],
+    [
+     "r_ball_bend",
+     0.4
+    ]
+   ],
+   "jerks_per_s": 0.54,
+   "jerks_worst": [
+    [
+     15.5,
+     "A right-ankle",
+     3.27
+    ],
+    [
+     8.7,
+     "B right-knee",
+     3.67
+    ],
+    [
+     8.3,
+     "B right-knee",
+     5.08
+    ],
+    [
+     8.0,
+     "B left-shoulder",
+     6.2
+    ]
+   ],
+   "guessed_share": 11.7,
+   "balance_within_3cm": 81.8,
+   "balance_cm_95": 29.9,
+   "held_by_a_thing_share": 0.0,
+   "force_answered": 83.3,
+   "force_seconds": 1.75,
+   "pull_newton_most": [
+    236,
+    4.08
+   ],
+   "minutes_work": 22.4,
+   "minutes_eye": 1.3,
+   "hint_lines": 0,
+   "fingers_off_cm": 1.1
+  },
+  {
+   "clip": "10-street-hug",
+   "title": "Hug in the street",
+   "what": "Two people walk up to each other and hug.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1154924
+    ],
+    [
+     "dark.csv",
+     1151959
+    ],
+    [
+     "joints.csv",
+     6775
+    ],
+    [
+     "events.csv",
+     9855
+    ],
+    [
+     "hidden.csv",
+     3100
+    ]
+   ],
+   "people": 2,
+   "seconds": 5.51,
+   "pictures": 132,
+   "height_m": [
+    1.678,
+    1.767
+   ],
+   "joints_within_3": 41.3,
+   "joints_middle": 4.79,
+   "joints_compared": 860,
+   "pictures_all_within_3": 3.0,
+   "joints_worst": {
+    "lhip": 38,
+    "lsho": 37,
+    "rhip": 37,
+    "lank": 34,
+    "nose": 33,
+    "rkne": 33
+   },
+   "finders_among_themselves": 69.7,
+   "slide_cm_middle": 0.16,
+   "slide_cm_95": 1.24,
+   "slide_under_1cm": 92.2,
+   "planted_stretches": 77,
+   "slide_worst": [
+    [
+     15.8,
+     "B right heel",
+     0.92,
+     1.98
+    ],
+    [
+     1.9,
+     "B right heel",
+     3.57,
+     4.43
+    ],
+    [
+     1.5,
+     "B right ball",
+     3.53,
+     4.43
+    ],
+    [
+     1.3,
+     "A left heel",
+     0.65,
+     1.77
+    ],
+    [
+     1.2,
+     "B right middle",
+     0.87,
+     1.93
+    ]
+   ],
+   "foot_on_floor": [
+    87.5,
+    82.6
+   ],
+   "deepest_in_floor_cm": 0.4,
+   "sink_cm_deepest": 5.0,
+   "sink_where": [
+    2.21,
+    "A l_forearm in B neck"
+   ],
+   "touching_s": 4.67,
+   "sink_over_2cm_share": 47.3,
+   "sink_cm_95": 3.5,
+   "angles_inside": 99.86,
+   "angles_inside_big": 99.69,
+   "angles_worst": [
+    [
+     "r_clavicle_ry",
+     4.9
+    ],
+    [
+     "l_clavicle_ry",
+     3.4
+    ],
+    [
+     "r_clavicle_rz",
+     2.3
+    ]
+   ],
+   "jerks_per_s": 0.55,
+   "jerks_worst": [
+    [
+     17.4,
+     "A right-ankle",
+     3.22
+    ],
+    [
+     14.6,
+     "B left-ankle",
+     3.12
+    ],
+    [
+     14.0,
+     "B right-wrist",
+     3.42
+    ],
+    [
+     6.6,
+     "B right-shoulder",
+     3.38
+    ]
+   ],
+   "guessed_share": 41.4,
+   "balance_within_3cm": 72.4,
+   "balance_cm_95": 27.1,
+   "held_by_a_thing_share": 0.0,
+   "force_answered": 81.8,
+   "force_seconds": 4.59,
+   "pull_newton_most": [
+    223,
+    2.09
+   ],
+   "minutes_work": 22.4,
+   "minutes_eye": 2.4,
+   "hint_lines": 1,
+   "fingers_off_cm": 1.9
+  },
+  {
+   "clip": "01-lean-on-wall",
+   "title": "Leans on a wall",
+   "what": "One person leans back on a wall, one foot against it.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1677287
+    ],
+    [
+     "joints.csv",
+     5255
+    ],
+    [
+     "events.csv",
+     230
+    ],
+    [
+     "hidden.csv",
+     42
+    ]
+   ],
+   "people": 1,
+   "seconds": 7.97,
+   "pictures": 239,
+   "height_m": [
+    1.738
+   ],
+   "joints_within_3": 97.9,
+   "joints_middle": 0.7,
+   "joints_compared": 816,
+   "pictures_all_within_3": 64.6,
+   "joints_worst": {
+    "rkne": 15,
+    "rhip": 2
+   },
+   "finders_among_themselves": 100.0,
+   "slide_cm_middle": 0.01,
+   "slide_cm_95": 0.01,
+   "slide_under_1cm": 100.0,
+   "planted_stretches": 4,
+   "slide_worst": [
+    [
+     0.0,
+     "A left toes",
+     0.0,
+     7.95
+    ],
+    [
+     0.0,
+     "A left middle",
+     0.0,
+     7.95
+    ],
+    [
+     0.0,
+     "A left heel",
+     0.0,
+     7.95
+    ],
+    [
+     0.0,
+     "A left ball",
+     0.0,
+     7.95
+    ]
+   ],
+   "foot_on_floor": [
+    100.0
+   ],
+   "deepest_in_floor_cm": 0.2,
+   "sink_cm_deepest": 0.0,
+   "sink_cm_95": 0.0,
+   "sink_where": [
+    0.0,
+    "alone, no other body"
+   ],
+   "angles_inside": 100.0,
+   "angles_inside_big": 100.0,
+   "angles_worst": [],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 0.0,
+   "balance_note": "held all the time by a thing that is not drawn; measured as if it were not there",
+   "balance_within_3cm": 43.5,
+   "balance_cm_95": 4.6,
+   "held_by_a_thing_share": 100.0,
+   "minutes_work": 15.4,
+   "minutes_eye": 1.7,
+   "hint_lines": 0,
+   "fingers_off_cm": 0.8
+  },
+  {
+   "clip": "12-kneeling-over-man",
+   "title": "Kneels over a lying man",
+   "what": "One person kneels and works on another who lies on the ground.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1345937
+    ],
+    [
+     "dark.csv",
+     1327005
+    ],
+    [
+     "joints.csv",
+     6772
+    ],
+    [
+     "events.csv",
+     2842
+    ],
+    [
+     "hidden.csv",
+     2616
+    ]
+   ],
+   "people": 2,
+   "seconds": 6.31,
+   "pictures": 189,
+   "height_m": [
+    1.63,
+    1.575
+   ],
+   "joints_within_3": 75.5,
+   "joints_middle": 1.36,
+   "joints_compared": 1055,
+   "pictures_all_within_3": 3.9,
+   "joints_worst": {
+    "rear": 62,
+    "rhip": 42,
+    "rkne": 34,
+    "relb": 25,
+    "rwri": 24,
+    "lhip": 20
+   },
+   "finders_among_themselves": 92.0,
+   "slide_cm_middle": 0.12,
+   "slide_cm_95": 0.26,
+   "slide_under_1cm": 100.0,
+   "planted_stretches": 13,
+   "slide_worst": [
+    [
+     0.3,
+     "B right toes",
+     1.97,
+     6.28
+    ],
+    [
+     0.3,
+     "B right ball",
+     0.87,
+     1.82
+    ],
+    [
+     0.2,
+     "B right toes",
+     0.87,
+     1.82
+    ],
+    [
+     0.2,
+     "B right middle",
+     1.52,
+     1.82
+    ],
+    [
+     0.2,
+     "B right ball",
+     1.98,
+     6.28
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    88.1
+   ],
+   "deepest_in_floor_cm": 1.3,
+   "sink_cm_deepest": 5.0,
+   "sink_where": [
+    2.6,
+    "A r_forearm in B r_shin"
+   ],
+   "touching_s": 6.31,
+   "sink_over_2cm_share": 18.5,
+   "sink_cm_95": 3.0,
+   "angles_inside": 99.87,
+   "angles_inside_big": 99.72,
+   "angles_worst": [
+    [
+     "r_ball_bend",
+     12.2
+    ],
+    [
+     "l_clavicle_rz",
+     0.5
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 11.3,
+   "balance_within_3cm": 38.7,
+   "balance_cm_95": 38.4,
+   "held_by_a_thing_share": 5.6,
+   "force_answered": 36.5,
+   "force_seconds": 5.57,
+   "pull_newton_most": [
+    511,
+    5.61
+   ],
+   "minutes_work": 29.5,
+   "minutes_eye": 1.9,
+   "hint_lines": 0,
+   "fingers_off_cm": 1.4
+  },
+  {
+   "clip": "06-two-carry-litter",
+   "title": "Two carry a litter",
+   "what": "Two people walk side by side and carry a folded litter.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     588538
+    ],
+    [
+     "dark.csv",
+     588568
+    ],
+    [
+     "joints.csv",
+     6768
+    ],
+    [
+     "events.csv",
+     911
+    ],
+    [
+     "hidden.csv",
+     425
+    ]
+   ],
+   "people": 2,
+   "seconds": 2.81,
+   "pictures": 84,
+   "height_m": [
+    1.755,
+    1.659
+   ],
+   "joints_within_3": 88.6,
+   "joints_middle": 1.28,
+   "joints_compared": 578,
+   "pictures_all_within_3": 5.9,
+   "joints_worst": {
+    "rhip": 30,
+    "relb": 8,
+    "rkne": 7,
+    "rwri": 6,
+    "rank": 4,
+    "lank": 3
+   },
+   "finders_among_themselves": 97.9,
+   "slide_cm_middle": 0.16,
+   "slide_cm_95": 0.68,
+   "slide_under_1cm": 97.9,
+   "planted_stretches": 48,
+   "slide_worst": [
+    [
+     2.1,
+     "A right ball",
+     1.67,
+     2.03
+    ],
+    [
+     0.8,
+     "A right heel",
+     2.6,
+     2.78
+    ],
+    [
+     0.7,
+     "B left middle",
+     0.0,
+     0.42
+    ],
+    [
+     0.6,
+     "B right middle",
+     1.47,
+     1.88
+    ],
+    [
+     0.5,
+     "B left toes",
+     0.0,
+     0.42
+    ]
+   ],
+   "foot_on_floor": [
+    87.4,
+    89.8
+   ],
+   "deepest_in_floor_cm": 0.4,
+   "sink_cm_deepest": 0.0,
+   "sink_where": [
+    0.0,
+    ""
+   ],
+   "touching_s": 0.0,
+   "sink_over_2cm_share": 0.0,
+   "sink_cm_95": 0.0,
+   "angles_inside": 99.96,
+   "angles_inside_big": 99.92,
+   "angles_worst": [
+    [
+     "r_clavicle_ry",
+     3.6
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 0.5,
+   "balance_within_3cm": 46.3,
+   "balance_cm_95": 45.5,
+   "held_by_a_thing_share": 0.0,
+   "minutes_work": 13.5,
+   "minutes_eye": 1.4,
+   "hint_lines": 0,
+   "fingers_off_cm": 0.8
+  },
+  {
+   "clip": "08-grab-and-shove",
+   "title": "Grab and shove",
+   "what": "One person seizes the other by the coat and pushes.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1485457
+    ],
+    [
+     "dark.csv",
+     1478618
+    ],
+    [
+     "joints.csv",
+     6769
+    ],
+    [
+     "events.csv",
+     1042
+    ],
+    [
+     "hidden.csv",
+     2033
+    ]
+   ],
+   "people": 2,
+   "seconds": 7.08,
+   "pictures": 177,
+   "height_m": [
+    1.697,
+    1.787
+   ],
+   "joints_within_3": 83.8,
+   "joints_middle": 1.12,
+   "joints_compared": 998,
+   "pictures_all_within_3": 5.7,
+   "joints_worst": {
+    "lhip": 56,
+    "rhip": 49,
+    "rwri": 27,
+    "rsho": 21,
+    "lear": 4,
+    "relb": 3
+   },
+   "finders_among_themselves": 99.1,
+   "slide_cm_middle": 0.04,
+   "slide_cm_95": 3.64,
+   "slide_under_1cm": 85.2,
+   "planted_stretches": 27,
+   "slide_worst": [
+    [
+     10.8,
+     "A left heel",
+     0.0,
+     4.15
+    ],
+    [
+     3.8,
+     "A left middle",
+     0.0,
+     4.13
+    ],
+    [
+     3.3,
+     "A left toes",
+     0.0,
+     4.12
+    ],
+    [
+     2.5,
+     "A left ball",
+     0.0,
+     4.1
+    ],
+    [
+     0.3,
+     "A left heel",
+     4.27,
+     7.05
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    100.0
+   ],
+   "deepest_in_floor_cm": 1.0,
+   "sink_cm_deepest": 3.0,
+   "sink_where": [
+    3.4,
+    "A l_hand in B r_forearm"
+   ],
+   "touching_s": 4.0,
+   "sink_over_2cm_share": 2.0,
+   "sink_cm_95": 1.2,
+   "angles_inside": 99.9,
+   "angles_inside_big": 99.79,
+   "angles_worst": [
+    [
+     "l_ball_bend",
+     4.2
+    ],
+    [
+     "r_clavicle_ry",
+     3.4
+    ],
+    [
+     "l_clavicle_ry",
+     2.0
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 47.1,
+   "balance_within_3cm": 97.1,
+   "balance_cm_95": 1.2,
+   "held_by_a_thing_share": 0.0,
+   "force_answered": 100.0,
+   "force_seconds": 4.2,
+   "pull_newton_most": [
+    47,
+    4.36
+   ],
+   "minutes_work": 24.2,
+   "minutes_eye": 1.4,
+   "hint_lines": 0,
+   "fingers_off_cm": 1.5
+  },
+  {
+   "clip": "08-grab-and-shove-short",
+   "variant": true,
+   "ready": true,
+   "title": "Grab and shove, the dark one 15 cm shorter",
+   "what": "The same movement, the dark person is 15 cm shorter.",
+   "files": [
+    [
+     "light.csv",
+     1485329
+    ],
+    [
+     "dark.csv",
+     1476617
+    ],
+    [
+     "joints.csv",
+     6768
+    ],
+    [
+     "events.csv",
+     1042
+    ],
+    [
+     "hidden.csv",
+     1844
+    ]
+   ],
+   "people": 2,
+   "seconds": 7.08,
+   "pictures": 177,
+   "height_m": [
+    1.697,
+    1.637
+   ],
+   "joints_within_3": 42.7,
+   "joints_middle": 4.05,
+   "joints_compared": 998,
+   "pictures_all_within_3": 1.1,
+   "joints_worst": {
+    "rwri": 66,
+    "rhip": 57,
+    "lelb": 54,
+    "lhip": 52,
+    "lear": 46,
+    "nose": 44
+   },
+   "finders_among_themselves": 99.1,
+   "slide_cm_middle": 0.09,
+   "slide_cm_95": 2.65,
+   "slide_under_1cm": 87.9,
+   "planted_stretches": 33,
+   "slide_worst": [
+    [
+     6.4,
+     "A left heel",
+     3.57,
+     4.12
+    ],
+    [
+     3.2,
+     "A left middle",
+     0.0,
+     4.12
+    ],
+    [
+     2.3,
+     "A left ball",
+     0.0,
+     4.1
+    ],
+    [
+     2.2,
+     "A left toes",
+     0.0,
+     4.12
+    ],
+    [
+     0.3,
+     "B left toes",
+     2.2,
+     3.42
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    100.0
+   ],
+   "deepest_in_floor_cm": 1.1,
+   "sink_cm_deepest": 1.9,
+   "sink_where": [
+    3.4,
+    "A l_hand in B r_forearm"
+   ],
+   "touching_s": 4.04,
+   "sink_over_2cm_share": 0.0,
+   "sink_cm_95": 1.0,
+   "angles_inside": 99.96,
+   "angles_inside_big": 99.92,
+   "angles_worst": [
+    [
+     "l_ball_bend",
+     3.7
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 48.4,
+   "balance_within_3cm": 96.6,
+   "balance_cm_95": 1.2,
+   "held_by_a_thing_share": 0.0,
+   "minutes_work": 7.4,
+   "minutes_eye": 0.1,
+   "hint_lines": 0
+  },
+  {
+   "clip": "08-grab-and-shove-heavy",
+   "variant": true,
+   "ready": true,
+   "title": "Grab and shove, the dark one 30 kg heavier",
+   "what": "The same movement, the dark person is 30 kg heavier.",
+   "files": [
+    [
+     "light.csv",
+     1485886
+    ],
+    [
+     "dark.csv",
+     1477286
+    ],
+    [
+     "joints.csv",
+     6770
+    ],
+    [
+     "events.csv",
+     1044
+    ],
+    [
+     "hidden.csv",
+     1915
+    ]
+   ],
+   "people": 2,
+   "seconds": 7.08,
+   "pictures": 177,
+   "height_m": [
+    1.697,
+    1.787
+   ],
+   "joints_within_3": 84.5,
+   "joints_middle": 1.21,
+   "joints_compared": 998,
+   "pictures_all_within_3": 2.3,
+   "joints_worst": {
+    "lhip": 65,
+    "rhip": 35,
+    "rwri": 26,
+    "rsho": 19,
+    "lwri": 5,
+    "relb": 3
+   },
+   "finders_among_themselves": 99.1,
+   "slide_cm_middle": 0.08,
+   "slide_cm_95": 2.65,
+   "slide_under_1cm": 87.9,
+   "planted_stretches": 33,
+   "slide_worst": [
+    [
+     6.4,
+     "A left heel",
+     3.57,
+     4.12
+    ],
+    [
+     3.2,
+     "A left middle",
+     0.0,
+     4.12
+    ],
+    [
+     2.3,
+     "A left ball",
+     0.0,
+     4.1
+    ],
+    [
+     2.2,
+     "A left toes",
+     0.0,
+     4.12
+    ],
+    [
+     0.3,
+     "B left toes",
+     2.2,
+     3.42
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    100.0
+   ],
+   "deepest_in_floor_cm": 1.1,
+   "sink_cm_deepest": 3.2,
+   "sink_where": [
+    3.4,
+    "A l_hand in B r_forearm"
+   ],
+   "touching_s": 4.08,
+   "sink_over_2cm_share": 2.0,
+   "sink_cm_95": 1.0,
+   "angles_inside": 99.96,
+   "angles_inside_big": 99.92,
+   "angles_worst": [
+    [
+     "l_ball_bend",
+     3.7
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 47.3,
+   "balance_within_3cm": 96.6,
+   "balance_cm_95": 1.8,
+   "held_by_a_thing_share": 0.0,
+   "minutes_work": 7.5,
+   "minutes_eye": 0.1,
+   "hint_lines": 0
+  },
+  {
+   "clip": "13-takedown",
+   "title": "Takedown",
+   "what": "One person dives at the hips of the other and brings them down.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     986965
+    ],
+    [
+     "dark.csv",
+     1003847
+    ],
+    [
+     "joints.csv",
+     6774
+    ],
+    [
+     "events.csv",
+     8803
+    ],
+    [
+     "hidden.csv",
+     4763
+    ]
+   ],
+   "people": 2,
+   "seconds": 4.75,
+   "pictures": 114,
+   "height_m": [
+    1.697,
+    1.588
+   ],
+   "joints_within_3": 69.7,
+   "joints_middle": 1.54,
+   "joints_compared": 712,
+   "pictures_all_within_3": 6.9,
+   "joints_worst": {
+    "rhip": 33,
+    "lhip": 31,
+    "lwri": 17,
+    "rwri": 17,
+    "rkne": 17,
+    "lkne": 15
+   },
+   "finders_among_themselves": 83.0,
+   "slide_cm_middle": 0.14,
+   "slide_cm_95": 0.41,
+   "slide_under_1cm": 98.2,
+   "planted_stretches": 56,
+   "slide_worst": [
+    [
+     2.1,
+     "A right middle",
+     2.87,
+     3.07
+    ],
+    [
+     0.5,
+     "B left heel",
+     1.23,
+     1.57
+    ],
+    [
+     0.4,
+     "B right heel",
+     2.37,
+     2.73
+    ],
+    [
+     0.4,
+     "A right toes",
+     2.87,
+     3.05
+    ],
+    [
+     0.4,
+     "A right ball",
+     2.87,
+     3.05
+    ]
+   ],
+   "foot_on_floor": [
+    41.0,
+    49.5
+   ],
+   "deepest_in_floor_cm": 1.6,
+   "sink_cm_deepest": 9.4,
+   "sink_where": [
+    4.71,
+    "A l_thigh in B chest"
+   ],
+   "touching_s": 3.96,
+   "sink_over_2cm_share": 21.1,
+   "sink_cm_95": 4.5,
+   "angles_inside": 99.95,
+   "angles_inside_big": 99.89,
+   "angles_worst": [
+    [
+     "l_clavicle_rz",
+     2.2
+    ],
+    [
+     "neck_bend",
+     0.9
+    ],
+    [
+     "l_upleg_twist",
+     0.9
+    ]
+   ],
+   "jerks_per_s": 0.32,
+   "jerks_worst": [
+    [
+     7.3,
+     "A left-knee",
+     4.47
+    ],
+    [
+     6.1,
+     "B nose",
+     3.13
+    ],
+    [
+     6.1,
+     "A left-shoulder",
+     3.47
+    ]
+   ],
+   "guessed_share": 30.9,
+   "balance_within_3cm": 45.5,
+   "balance_cm_95": 63.0,
+   "held_by_a_thing_share": 22.4,
+   "force_answered": 62.5,
+   "force_seconds": 2.67,
+   "pull_newton_most": [
+    613,
+    3.12
+   ],
+   "minutes_work": 19.7,
+   "minutes_eye": 1.2,
+   "hint_lines": 0,
+   "fingers_off_cm": 2.8
+  },
+  {
+   "clip": "07-run-into-arms",
+   "title": "Runs into arms",
+   "what": "Two people run to each other and embrace.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1456686
+    ],
+    [
+     "dark.csv",
+     1448628
+    ],
+    [
+     "joints.csv",
+     6772
+    ],
+    [
+     "events.csv",
+     6690
+    ],
+    [
+     "hidden.csv",
+     5755
+    ]
+   ],
+   "people": 2,
+   "seconds": 6.92,
+   "pictures": 166,
+   "height_m": [
+    1.727,
+    1.643
+   ],
+   "joints_within_3": 71.9,
+   "joints_middle": 1.65,
+   "joints_compared": 1258,
+   "pictures_all_within_3": 3.7,
+   "joints_worst": {
+    "lhip": 50,
+    "rhip": 40,
+    "rkne": 37,
+    "lkne": 29,
+    "rwri": 26,
+    "lwri": 19
+   },
+   "finders_among_themselves": 86.2,
+   "slide_cm_middle": 0.15,
+   "slide_cm_95": 0.69,
+   "slide_under_1cm": 96.4,
+   "planted_stretches": 83,
+   "slide_worst": [
+    [
+     4.8,
+     "A right heel",
+     0.73,
+     0.97
+    ],
+    [
+     2.4,
+     "A left toes",
+     1.07,
+     1.62
+    ],
+    [
+     1.3,
+     "A left toes",
+     2.12,
+     2.62
+    ],
+    [
+     0.7,
+     "A right toes",
+     2.62,
+     3.0
+    ],
+    [
+     0.7,
+     "A left heel",
+     0.48,
+     0.68
+    ]
+   ],
+   "foot_on_floor": [
+    98.5,
+    64.6
+   ],
+   "deepest_in_floor_cm": 0.6,
+   "sink_cm_deepest": 5.6,
+   "sink_where": [
+    5.05,
+    "B l_forearm in A neck"
+   ],
+   "touching_s": 3.04,
+   "sink_over_2cm_share": 17.8,
+   "sink_cm_95": 4.6,
+   "angles_inside": 99.92,
+   "angles_inside_big": 99.83,
+   "angles_worst": [
+    [
+     "l_clavicle_ry",
+     1.8
+    ],
+    [
+     "r_clavicle_ry",
+     1.2
+    ],
+    [
+     "r_clavicle_rz",
+     1.2
+    ]
+   ],
+   "jerks_per_s": 0.22,
+   "jerks_worst": [
+    [
+     7.7,
+     "A right-knee",
+     0.73
+    ],
+    [
+     6.7,
+     "B left-shoulder",
+     6.47
+    ],
+    [
+     6.0,
+     "B nose",
+     3.92
+    ]
+   ],
+   "guessed_share": 10.5,
+   "balance_within_3cm": 70.6,
+   "balance_cm_95": 24.9,
+   "held_by_a_thing_share": 0.0,
+   "force_answered": 85.0,
+   "force_seconds": 0.83,
+   "pull_newton_most": [
+    120,
+    4.34
+   ],
+   "minutes_work": 29.5,
+   "minutes_eye": 1.7,
+   "hint_lines": 0,
+   "fingers_off_cm": 1.9
+  },
+  {
+   "clip": "05-dance-duel",
+   "title": "Dance duel",
+   "what": "Two people dance against each other, in slow motion in the film.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1053798
+    ],
+    [
+     "dark.csv",
+     1060612
+    ],
+    [
+     "joints.csv",
+     6766
+    ],
+    [
+     "events.csv",
+     1992
+    ],
+    [
+     "hidden.csv",
+     2056
+    ]
+   ],
+   "people": 2,
+   "seconds": 5.05,
+   "pictures": 106,
+   "height_m": [
+    1.679,
+    1.659
+   ],
+   "joints_within_3": 92.8,
+   "joints_middle": 0.95,
+   "joints_compared": 1173,
+   "pictures_all_within_3": 20.0,
+   "joints_worst": {
+    "lhip": 38,
+    "rhip": 11,
+    "lelb": 6,
+    "rwri": 5,
+    "lear": 4,
+    "rear": 4
+   },
+   "finders_among_themselves": 97.0,
+   "slide_cm_middle": 0.14,
+   "slide_cm_95": 1.56,
+   "slide_under_1cm": 93.3,
+   "planted_stretches": 60,
+   "slide_worst": [
+    [
+     5.2,
+     "B left middle",
+     0.0,
+     0.57
+    ],
+    [
+     4.8,
+     "B left toes",
+     0.0,
+     0.63
+    ],
+    [
+     1.7,
+     "B left ball",
+     0.0,
+     0.63
+    ],
+    [
+     1.6,
+     "B right toes",
+     1.1,
+     1.25
+    ],
+    [
+     0.5,
+     "B right ball",
+     1.1,
+     1.25
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    62.5
+   ],
+   "deepest_in_floor_cm": 0.5,
+   "sink_cm_deepest": 0.0,
+   "sink_where": [
+    0.0,
+    ""
+   ],
+   "touching_s": 0.0,
+   "sink_over_2cm_share": 0.0,
+   "sink_cm_95": 0.0,
+   "angles_inside": 100.0,
+   "angles_inside_big": 99.99,
+   "angles_worst": [
+    [
+     "l_ball_bend",
+     0.5
+    ]
+   ],
+   "jerks_per_s": 0.1,
+   "jerks_worst": [
+    [
+     6.4,
+     "A left-knee",
+     0.98
+    ]
+   ],
+   "guessed_share": 2.3,
+   "balance_within_3cm": 70.9,
+   "balance_cm_95": 31.6,
+   "held_by_a_thing_share": 0.0,
+   "minutes_work": 19.1,
+   "minutes_eye": 0.3,
+   "hint_lines": 1,
+   "fingers_off_cm": 1.4
+  },
+  {
+   "clip": "09-kitchen-quarrel",
+   "title": "Quarrel in the kitchen",
+   "what": "Two people quarrel, one shoves and strikes.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1791162
+    ],
+    [
+     "dark.csv",
+     1791425
+    ],
+    [
+     "joints.csv",
+     6767
+    ],
+    [
+     "events.csv",
+     1778
+    ],
+    [
+     "hidden.csv",
+     1621
+    ]
+   ],
+   "people": 2,
+   "seconds": 8.6,
+   "pictures": 258,
+   "height_m": [
+    1.663,
+    1.649
+   ],
+   "joints_within_3": 81.2,
+   "joints_middle": 0.93,
+   "joints_compared": 1459,
+   "pictures_all_within_3": 1.0,
+   "joints_worst": {
+    "rhip": 97,
+    "lhip": 68,
+    "rkne": 58,
+    "lkne": 43,
+    "lear": 7,
+    "lelb": 1
+   },
+   "finders_among_themselves": 99.7,
+   "slide_cm_middle": 0.04,
+   "slide_cm_95": 0.85,
+   "slide_under_1cm": 97.1,
+   "planted_stretches": 69,
+   "slide_worst": [
+    [
+     3.8,
+     "B right heel",
+     1.8,
+     5.05
+    ],
+    [
+     1.4,
+     "A right heel",
+     0.0,
+     3.3
+    ],
+    [
+     0.9,
+     "A right heel",
+     6.55,
+     8.58
+    ],
+    [
+     0.9,
+     "A left heel",
+     6.02,
+     7.75
+    ],
+    [
+     0.8,
+     "A left heel",
+     3.28,
+     5.68
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    97.1
+   ],
+   "deepest_in_floor_cm": 0.6,
+   "sink_cm_deepest": 2.1,
+   "sink_where": [
+    1.77,
+    "B r_hand in A l_forearm"
+   ],
+   "touching_s": 1.23,
+   "sink_over_2cm_share": 5.4,
+   "sink_cm_95": 2.0,
+   "angles_inside": 99.96,
+   "angles_inside_big": 99.9,
+   "angles_worst": [
+    [
+     "r_clavicle_ry",
+     4.5
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 39.5,
+   "balance_within_3cm": 75.5,
+   "balance_cm_95": 20.4,
+   "held_by_a_thing_share": 0.0,
+   "force_answered": 93.2,
+   "force_seconds": 1.47,
+   "pull_newton_most": [
+    162,
+    3.17
+   ],
+   "minutes_work": 31.5,
+   "minutes_eye": 0.5,
+   "hint_lines": 0,
+   "fingers_off_cm": 0.6
+  },
+  {
+   "clip": "04-off-the-sofa-dance",
+   "title": "Off the sofa, dancing",
+   "what": "One person gets off a sofa and dances.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1243449
+    ],
+    [
+     "joints.csv",
+     5260
+    ],
+    [
+     "events.csv",
+     1856
+    ],
+    [
+     "hidden.csv",
+     248
+    ]
+   ],
+   "people": 1,
+   "seconds": 6.01,
+   "pictures": 144,
+   "height_m": [
+    1.691
+   ],
+   "joints_within_3": 97.7,
+   "joints_middle": 0.8,
+   "joints_compared": 610,
+   "pictures_all_within_3": 66.7,
+   "joints_worst": {
+    "rhip": 5,
+    "lank": 3,
+    "relb": 2,
+    "lear": 1,
+    "lhip": 1,
+    "rkne": 1
+   },
+   "finders_among_themselves": 99.8,
+   "slide_cm_middle": 0.14,
+   "slide_cm_95": 1.62,
+   "slide_under_1cm": 90.3,
+   "planted_stretches": 62,
+   "slide_worst": [
+    [
+     3.2,
+     "A left ball",
+     2.78,
+     3.52
+    ],
+    [
+     2.3,
+     "A left toes",
+     2.8,
+     3.52
+    ],
+    [
+     2.3,
+     "A left heel",
+     1.93,
+     2.15
+    ],
+    [
+     1.6,
+     "A left heel",
+     2.78,
+     2.9
+    ],
+    [
+     1.6,
+     "A left ball",
+     1.7,
+     2.05
+    ]
+   ],
+   "foot_on_floor": [
+    90.2
+   ],
+   "deepest_in_floor_cm": 2.0,
+   "sink_cm_deepest": 0.0,
+   "sink_cm_95": 0.0,
+   "sink_where": [
+    0.0,
+    "alone, no other body"
+   ],
+   "angles_inside": 99.97,
+   "angles_inside_big": 99.92,
+   "angles_worst": [
+    [
+     "l_ball_bend",
+     2.1
+    ],
+    [
+     "l_clavicle_ry",
+     1.4
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 0.1,
+   "balance_within_3cm": 86.4,
+   "balance_cm_95": 8.7,
+   "held_by_a_thing_share": 11.8,
+   "minutes_work": 12.8,
+   "minutes_eye": 0.2,
+   "hint_lines": 0,
+   "fingers_off_cm": 1.1
+  },
+  {
+   "clip": "02-throw-rope",
+   "title": "Throws a rope",
+   "what": "One person throws a coiled rope, in slow motion in the film.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     285322
+    ],
+    [
+     "joints.csv",
+     5255
+    ],
+    [
+     "events.csv",
+     167
+    ],
+    [
+     "hidden.csv",
+     439
+    ]
+   ],
+   "people": 1,
+   "seconds": 1.37,
+   "pictures": 41,
+   "height_m": [
+    1.681
+   ],
+   "joints_within_3": 87.2,
+   "joints_middle": 1.29,
+   "joints_compared": 133,
+   "pictures_all_within_3": 37.5,
+   "joints_worst": {
+    "lhip": 4,
+    "rwri": 3,
+    "rkne": 2,
+    "lear": 2,
+    "relb": 1,
+    "lsho": 1
+   },
+   "finders_among_themselves": 92.4,
+   "slide_cm_middle": 0.08,
+   "slide_cm_95": 0.29,
+   "slide_under_1cm": 100.0,
+   "planted_stretches": 9,
+   "slide_worst": [
+    [
+     0.4,
+     "A right toes",
+     0.48,
+     0.92
+    ],
+    [
+     0.2,
+     "A right middle",
+     0.48,
+     0.92
+    ],
+    [
+     0.1,
+     "A right toes",
+     1.1,
+     1.28
+    ],
+    [
+     0.1,
+     "A right ball",
+     1.1,
+     1.27
+    ],
+    [
+     0.1,
+     "A right ball",
+     0.47,
+     0.93
+    ]
+   ],
+   "foot_on_floor": [
+    100.0
+   ],
+   "deepest_in_floor_cm": 0.2,
+   "sink_cm_deepest": 0.0,
+   "sink_cm_95": 0.0,
+   "sink_where": [
+    0.0,
+    "alone, no other body"
+   ],
+   "angles_inside": 100.0,
+   "angles_inside_big": 100.0,
+   "angles_worst": [],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 1.7,
+   "balance_within_3cm": 69.2,
+   "balance_cm_95": 23.8,
+   "held_by_a_thing_share": 0.0,
+   "minutes_work": 4.6,
+   "minutes_eye": 1.0,
+   "hint_lines": 1,
+   "fingers_off_cm": 0.9
+  },
+  {
+   "clip": "14-proof-hug",
+   "title": "Proof: hug seen by one camera of many",
+   "what": "Harmony4D. The program got one camera, the measured bodies of the data set only check it.",
+   "ready": true,
+   "files": [
+    [
+     "light.csv",
+     1139305
+    ],
+    [
+     "dark.csv",
+     1142468
+    ],
+    [
+     "joints.csv",
+     6771
+    ],
+    [
+     "events.csv",
+     3035
+    ],
+    [
+     "hidden.csv",
+     1124
+    ]
+   ],
+   "people": 2,
+   "seconds": 5.45,
+   "pictures": 109,
+   "height_m": [
+    1.74,
+    1.717
+   ],
+   "joints_within_3": 75.9,
+   "joints_middle": 1.12,
+   "joints_compared": 1198,
+   "pictures_all_within_3": 13.9,
+   "joints_worst": {
+    "lwri": 28,
+    "leye": 27,
+    "lelb": 25,
+    "lhip": 25,
+    "rwri": 25,
+    "nose": 25
+   },
+   "finders_among_themselves": 86.8,
+   "slide_cm_middle": 0.09,
+   "slide_cm_95": 0.52,
+   "slide_under_1cm": 100.0,
+   "planted_stretches": 28,
+   "slide_worst": [
+    [
+     0.8,
+     "B left ball",
+     0.0,
+     0.22
+    ],
+    [
+     0.5,
+     "B left heel",
+     0.43,
+     4.68
+    ],
+    [
+     0.5,
+     "B left heel",
+     0.0,
+     0.2
+    ],
+    [
+     0.5,
+     "B left ball",
+     0.43,
+     4.68
+    ],
+    [
+     0.3,
+     "B left toes",
+     0.43,
+     4.67
+    ]
+   ],
+   "foot_on_floor": [
+    100.0,
+    100.0
+   ],
+   "deepest_in_floor_cm": 0.2,
+   "sink_cm_deepest": 4.7,
+   "sink_where": [
+    2.4,
+    "A l_upperarm in B r_upperarm"
+   ],
+   "touching_s": 4.6,
+   "sink_over_2cm_share": 64.1,
+   "sink_cm_95": 4.5,
+   "angles_inside": 99.98,
+   "angles_inside_big": 99.95,
+   "angles_worst": [
+    [
+     "l_clavicle_ry",
+     1.8
+    ],
+    [
+     "l_knee_bend",
+     0.5
+    ]
+   ],
+   "jerks_per_s": 0.0,
+   "jerks_worst": [],
+   "guessed_share": 14.4,
+   "balance_within_3cm": 95.3,
+   "balance_cm_95": 2.7,
+   "held_by_a_thing_share": 0.0,
+   "force_answered": 100.0,
+   "force_seconds": 4.6,
+   "pull_newton_most": [
+    7,
+    0.3
+   ],
+   "minutes_work": 21.3,
+   "minutes_eye": 0.2,
+   "hint_lines": 0,
+   "fingers_off_cm": 0.8
+  }
+ ],
+ "files": [
+  [
+   "REPORT.md",
+   2059
+  ],
+  [
+   "code.txt",
+   279746
+  ]
+ ]
+}
