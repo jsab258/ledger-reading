@@ -1,0 +1,374 @@
+{
+ "movement": "3-box",
+ "title": "Lifts a box, carries it four steps, sets it down",
+ "source": "CMU motion capture 69_70, 0.6 to 8.7 s",
+ "read_at": 12,
+ "things": [
+  {
+   "name": "box",
+   "words": "a wooden case with a handle on the lid, 21 x 18 x 20 cm, 5 kg; not in the recording, made to fit the hands",
+   "kg": 5
+  }
+ ],
+ "touches": [
+  {
+   "id": "l0",
+   "who": "man",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 1.95,
+   "to": 3.06,
+   "does": "rests on it, then pushes the body up",
+   "look": [
+    0.633,
+    0.174,
+    0.754
+   ]
+  },
+  {
+   "id": "r1",
+   "who": "man",
+   "patch": "right finger undersides",
+   "on": "box: handle",
+   "from": 2.42,
+   "to": 3.48,
+   "does": "hook round it, carry the weight",
+   "look": [
+    0.337,
+    0.174,
+    0.925
+   ]
+  },
+  {
+   "id": "l1",
+   "who": "man",
+   "patch": "left finger undersides",
+   "on": "box: left lower edge, from below",
+   "from": 3.42,
+   "to": 5.72,
+   "does": "carries the weight alone while the right hand changes, then with it",
+   "look": [
+    0.0,
+    0.174,
+    0.985
+   ]
+  },
+  {
+   "id": "r2",
+   "who": "man",
+   "patch": "right palm",
+   "on": "box: right wall",
+   "from": 3.92,
+   "to": 5.25,
+   "does": "holds, presses",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ]
+  },
+  {
+   "id": "r3",
+   "who": "man",
+   "patch": "right finger undersides",
+   "on": "box: handle",
+   "from": 5.68,
+   "to": 6.74,
+   "does": "hook round it, let the box down",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ]
+  },
+  {
+   "id": "l3",
+   "who": "man",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 6.12,
+   "to": 7.25,
+   "does": "rests on it, then pushes the body up",
+   "look": [
+    -0.893,
+    0.423,
+    0.157
+   ]
+  },
+  {
+   "id": "b1",
+   "who": "man",
+   "patch": "belly",
+   "on": "box: back wall",
+   "from": 3.55,
+   "to": 5.55,
+   "does": "steadies it while the right hand changes, may rub",
+   "look": [
+    -0.612,
+    0.707,
+    0.354
+   ]
+  },
+  {
+   "id": "fl1",
+   "who": "man",
+   "patch": "left ball of foot",
+   "on": "floor",
+   "from": 1.97,
+   "to": 2.97,
+   "does": "carries weight, heel up",
+   "look": [
+    0.97,
+    0.174,
+    0.171
+   ]
+  },
+  {
+   "id": "fr1",
+   "who": "man",
+   "patch": "right ball of foot",
+   "on": "floor",
+   "from": 1.93,
+   "to": 3.0,
+   "does": "carries weight, heel up",
+   "look": [
+    0.0,
+    0.174,
+    -0.985
+   ]
+  },
+  {
+   "id": "fl2",
+   "who": "man",
+   "patch": "left ball of foot",
+   "on": "floor",
+   "from": 6.37,
+   "to": 7.03,
+   "does": "carries weight",
+   "look": [
+    -0.337,
+    0.174,
+    0.925
+   ]
+  },
+  {
+   "id": "fr2",
+   "who": "man",
+   "patch": "right ball of foot",
+   "on": "floor",
+   "from": 6.2,
+   "to": 7.4,
+   "does": "carries weight, heel up",
+   "look": [
+    0.97,
+    0.174,
+    0.171
+   ]
+  },
+  {
+   "id": "lf1",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 0.37,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 1.0,
+   "to": 1.5,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf3",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 1.8,
+   "to": 3.4,
+   "does": "stands",
+   "look": [
+    -0.97,
+    0.174,
+    -0.171
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf4",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 3.83,
+   "to": 4.43,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf5",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 5.13,
+   "to": 5.67,
+   "does": "stands",
+   "look": [
+    0.337,
+    0.174,
+    -0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf6",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 6.2,
+   "to": 7.27,
+   "does": "stands",
+   "look": [
+    0.337,
+    0.174,
+    -0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf7",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 7.73,
+   "to": 8.07,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 0.4,
+   "to": 0.93,
+   "does": "stands",
+   "look": [
+    0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf2",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 1.5,
+   "to": 3.9,
+   "does": "stands",
+   "look": [
+    0.0,
+    0.174,
+    -0.985
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf3",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 4.5,
+   "to": 5.0,
+   "does": "stands",
+   "look": [
+    0.337,
+    0.174,
+    0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf4",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 5.63,
+   "to": 7.83,
+   "does": "stands",
+   "look": [
+    0.97,
+    0.174,
+    0.171
+   ],
+   "by": "machine"
+  }
+ ],
+ "weight": [
+  {
+   "who": "man",
+   "from": 0,
+   "to": 2.62,
+   "on": "soles; heels lift in the squat, a little through the left hand"
+  },
+  {
+   "who": "man",
+   "from": 2.62,
+   "to": 6.6,
+   "on": "soles, with 5 kg more in the hands: right hand to 3.5 s, left alone to 3.8 s, both to 5.3 s, left alone to 5.6 s, right hand from there"
+  },
+  {
+   "who": "man",
+   "from": 6.6,
+   "to": 8.1,
+   "on": "soles, a little through the left hand"
+  }
+ ],
+ "eyes": [
+  {
+   "who": "man",
+   "from": 0.6,
+   "to": 2.9,
+   "at": "the box"
+  },
+  {
+   "who": "man",
+   "from": 3.5,
+   "to": 5.3,
+   "at": "where they are going"
+  },
+  {
+   "who": "man",
+   "from": 5.6,
+   "to": 7.0,
+   "at": "the box"
+  }
+ ]
+}

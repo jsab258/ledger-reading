@@ -1,0 +1,341 @@
+{
+ "movements": [
+  {
+   "id": "1-sits-down",
+   "title": "Sits down on a chair",
+   "source": "CMU motion capture 14_32, 9.9 to 13.5 s",
+   "seconds": 3.6,
+   "ways": [
+    {
+     "id": "A",
+     "label": "A  machine alone",
+     "machine_min": 0.8,
+     "eye_min": 0,
+     "ok": false,
+     "checker": true,
+     "says": "checker: yes. 6 of 13 touches lost: left palm on own left thigh top (10.7 cm off for 100 % of the time; slips 1.2 cm), left palm on own left thigh top (10.6 cm off for 100 % of the time), left palm on own left thigh top (10.4 cm off for 100 % of the time; slips 7.5 cm)",
+     "kept": [
+      7,
+      13
+     ],
+     "gap_cm": 10.7,
+     "deep_cm": 0.5
+    },
+    {
+     "id": "B",
+     "label": "B  with a touch list",
+     "machine_min": 3.7,
+     "eye_min": 4.2,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      13,
+      13
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 0.7
+    },
+    {
+     "id": "other",
+     "label": "B on a woman of 1.64 m",
+     "machine_min": 3.7,
+     "eye_min": 0,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      13,
+      13
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 0.7
+    }
+   ]
+  },
+  {
+   "id": "2-gets-up",
+   "title": "Gets up from the chair",
+   "source": "CMU motion capture 14_32, 4.4 to 7.4 s",
+   "seconds": 3.0,
+   "ways": [
+    {
+     "id": "A",
+     "label": "A  machine alone",
+     "machine_min": 0.8,
+     "eye_min": 0,
+     "ok": false,
+     "checker": true,
+     "says": "checker: yes. 4 of 6 touches lost: left palm on own left thigh top (8.0 cm off for 100 % of the time; slips 9.0 cm), right palm on own right thigh top (6.9 cm off for 100 % of the time; slips 7.2 cm), seat on chair (4.2 cm off for 20 % of the time). man hips 10 cm away from where it was recorded at 1.0 s",
+     "kept": [
+      2,
+      6
+     ],
+     "gap_cm": 8.0,
+     "deep_cm": 0.4
+    },
+    {
+     "id": "B",
+     "label": "B  with a touch list",
+     "machine_min": 1.9,
+     "eye_min": 2.0,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      6,
+      6
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 0.5
+    }
+   ]
+  },
+  {
+   "id": "3-box",
+   "title": "Lifts a box, carries it four steps, sets it down",
+   "source": "CMU motion capture 69_70, 0.6 to 8.7 s",
+   "seconds": 8.1,
+   "ways": [
+    {
+     "id": "A",
+     "label": "A  machine alone",
+     "machine_min": 1.5,
+     "eye_min": 0,
+     "ok": false,
+     "checker": true,
+     "says": "checker: yes. 17 of 22 touches lost: left palm on own left thigh top (9.9 cm off for 100 % of the time; slips 20.9 cm), left finger undersides on box: left lower edge, from below (8.6 cm off for 31 % of the time; 6.3 cm deep; slips 13.4 cm), left palm on own left thigh top (7.9 cm off for 100 % of the time; slips 25.1 cm). man 8.5 cm in the box at 2.8 s (r hand); man's right hand slips through a thin part of the box at 5.97 s; man's right hand slips through a thin part of the box at 6.15 s; man's right hand slips through a thin part of the box at 6.90 s. man right knee bent sideways 69 degrees at 6.5 s (0.1 s long). man r foot 17 cm away from where it was recorded at 6.5 s; man hips 10 cm away from where it was recorded at 2.5 s. man: both feet slide 5 cm within a tenth of a second at 6.6 s",
+     "kept": [
+      5,
+      22
+     ],
+     "gap_cm": 9.9,
+     "deep_cm": 8.2
+    },
+    {
+     "id": "B",
+     "label": "B  with a touch list",
+     "machine_min": 6.2,
+     "eye_min": 21.1,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      22,
+      22
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 0.6
+    },
+    {
+     "id": "C",
+     "label": "C  full care",
+     "machine_min": 5.9,
+     "eye_min": 28.1,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      22,
+      22
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 0.6
+    },
+    {
+     "id": "other",
+     "label": "B on a heavy man of 58",
+     "machine_min": 5.9,
+     "eye_min": 0,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      22,
+      22
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 0.6
+    }
+   ]
+  },
+  {
+   "id": "4-helps-up",
+   "title": "Helps somebody up",
+   "source": "CMU motion capture 22_01 with 23_01",
+   "seconds": 6.5,
+   "ways": [
+    {
+     "id": "A",
+     "label": "A  machine alone",
+     "machine_min": 1.8,
+     "eye_min": 0,
+     "ok": false,
+     "checker": false,
+     "says": "checker: no, weight: 3.4-4.1 s dark leans back 17 degrees from the feet as if falling, while going forward 0.4 m/s, and does not fall. 19 of 25 touches lost: right palm on sitter's right palm (29.1 cm off for 100 % of the time; slips 16.5 cm), right palm on helper's right palm (24.2 cm off for 100 % of the time; slips 16.3 cm), left palm on own left thigh top (17.0 cm off for 100 % of the time; slips 19.8 cm). helper r foot 7 cm away from where it was recorded at 0.3 s; sitter r foot 8 cm away from where it was recorded at 2.8 s. sitter: left foot hangs up to 2.2 cm over the floor from 4.3 to 4.5 s; sitter: left foot hangs up to 1.6 cm over the floor from 5.5 to 5.6 s",
+     "kept": [
+      6,
+      25
+     ],
+     "gap_cm": 29.1,
+     "deep_cm": 0.7
+    },
+    {
+     "id": "B",
+     "label": "B  with a touch list",
+     "machine_min": 5.5,
+     "eye_min": 6.8,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      25,
+      25
+     ],
+     "gap_cm": 0.4,
+     "deep_cm": 0.9
+    },
+    {
+     "id": "C",
+     "label": "C  full care",
+     "machine_min": 5.5,
+     "eye_min": 9.1,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      26,
+      26
+     ],
+     "gap_cm": 0.3,
+     "deep_cm": 0.9
+    }
+   ]
+  },
+  {
+   "id": "5-holds-from-behind",
+   "title": "Holds somebody from behind",
+   "source": "a film of 1930s police holds, clip 07, 0 to 7.1 s",
+   "seconds": 7.1,
+   "ways": [
+    {
+     "id": "A",
+     "label": "A  machine alone",
+     "machine_min": 18.8,
+     "eye_min": 0,
+     "ok": false,
+     "checker": false,
+     "says": "checker: no, bodies: 2.5-2.6 s light light's neck and dark's right forearm: 4.1 cm in each other; bodies: 2.5-2.6 s light light's head and dark's right forearm: 3.9 cm in each other. 6 of 14 touches lost: left finger undersides on own right wrist (18.4 cm off for 100 % of the time; slips 9.8 cm), right palm on held's left collar (11.4 cm off for 100 % of the time; 1.8 cm deep; slips 29.8 cm), left palm on held's lower back (11.1 cm off for 100 % of the time; slips 40.6 cm). holder right wrist bent to the thumb 55 degrees at 0.0 s (0.1 s long). held's head whips round, 1287 degrees a second at 2.5 s; recorded: 58; held's head is turned 178 degrees against the chest at 2.6 s; recorded: 14. held: left foot hangs up to 1.3 cm over the floor from 1.5 to 1.6 s",
+     "kept": [
+      8,
+      14
+     ],
+     "gap_cm": 18.4,
+     "deep_cm": 4.7
+    },
+    {
+     "id": "B",
+     "label": "B  with a touch list",
+     "machine_min": 27.0,
+     "eye_min": 6.5,
+     "ok": true,
+     "checker": true,
+     "says": "checker: yes. every touch kept",
+     "kept": [
+      14,
+      14
+     ],
+     "gap_cm": 0.1,
+     "deep_cm": 1.3
+    }
+   ]
+  }
+ ],
+ "files": [
+  [
+   "data/1-sits-down/A/move.json",
+   468190
+  ],
+  [
+   "data/1-sits-down/B/move.json",
+   468389
+  ],
+  [
+   "data/1-sits-down/other/move.json",
+   468157
+  ],
+  [
+   "data/1-sits-down/touches.json",
+   3580
+  ],
+  [
+   "data/2-gets-up/A/move.json",
+   394974
+  ],
+  [
+   "data/2-gets-up/B/move.json",
+   394947
+  ],
+  [
+   "data/2-gets-up/touches.json",
+   2187
+  ],
+  [
+   "data/3-box/A/move.json",
+   953801
+  ],
+  [
+   "data/3-box/B/move.json",
+   954184
+  ],
+  [
+   "data/3-box/C/move.json",
+   954185
+  ],
+  [
+   "data/3-box/C/touches.json",
+   6871
+  ],
+  [
+   "data/3-box/other/move.json",
+   953801
+  ],
+  [
+   "data/3-box/touches.json",
+   5839
+  ],
+  [
+   "data/4-helps-up/A/move.json",
+   1441346
+  ],
+  [
+   "data/4-helps-up/B/move.json",
+   1441758
+  ],
+  [
+   "data/4-helps-up/C/move.json",
+   1448022
+  ],
+  [
+   "data/4-helps-up/C/touches.json",
+   7228
+  ],
+  [
+   "data/4-helps-up/touches.json",
+   6592
+  ],
+  [
+   "data/5-holds-from-behind/A/move.json",
+   1478819
+  ],
+  [
+   "data/5-holds-from-behind/B/move.json",
+   1479068
+  ],
+  [
+   "data/5-holds-from-behind/touches.json",
+   4177
+  ]
+ ],
+ "saved": "18:38"
+}

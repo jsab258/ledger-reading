@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Five movements</title>
+<meta name="claude:search" content="Grey 3D figures do the same movement beside each other and in step, each made in another way. Turn them, come near, slow them down, and press a touch in the time chart to see it from near in every panel, from one side and then from the other. With a table of minutes and of what a checker says, a report and the files. Also: motion comparison viewer, contact review.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0b0b0b,#f2f2f2);--soft:light-dark(#5a5a5a,#a8a8a8);--line:light-dark(#d4d4d4,#363636);--hot:light-dark(#c2410c,#ff8a4c);--on:light-dark(#fff,#160800);--chip:light-dark(#f1f1f1,#1d1d1d);--mid:light-dark(#8a8a8a,#777)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw)}
+@media(min-width:1000px){.band{max-width:1360px}}
+header.band{border-top:10px solid var(--ink);padding-top:22px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 8px;font-weight:800;font-stretch:112%;letter-spacing:-.015em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:56px 0 14px;padding-top:14px;border-top:4px solid var(--ink);font-weight:800;font-stretch:110%;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.25;margin:28px 0 8px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}.soft{color:var(--soft);font-weight:400}
+button{font:inherit;font-weight:600;color:inherit;min-height:44px;min-width:44px;padding:0 14px;border:0;background:var(--chip);border-radius:0;cursor:pointer}
+button:hover{box-shadow:inset 0 -3px var(--ink)}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.set{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+
+#tabs{margin:16px 0 12px;gap:4px}#tabs button{text-align:left}
+#stage{position:relative;height:clamp(300px,58vh,660px);overflow:hidden;background:var(--bg)}
+#stage canvas{position:absolute;left:0;top:0;width:100%;height:calc(100% - 44px);display:block;touch-action:none;cursor:grab}#stage canvas:active{cursor:grabbing}#stage canvas:focus-visible{outline-offset:-3px}
+#names{position:absolute;inset:0;pointer-events:none}#names div{position:absolute;display:flex;gap:.7em;align-items:center;height:32px;padding:0 12px;background:#0b0b0b;color:#fff;font-size:15px;font-weight:500;white-space:nowrap;overflow:hidden}#names b{font-weight:800}#names span{overflow:hidden;text-overflow:ellipsis}
+#eye{position:absolute;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;background:#0b0b0b;color:#fff}#eye>*{flex:none}
+#eye button{background:none;color:#fff}#eye button:hover{box-shadow:inset 0 -3px #fff}#eye button[aria-pressed=true]{background:#fff;color:#0b0b0b}#eye :focus-visible{outline-offset:-4px;outline-color:#ff8a4c}
+#near{flex:1 1 0;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}#eye #turn{background:#ff8a4c;color:#160800}
+#load{position:absolute;left:0;top:32px;max-width:100%;background:#fff;color:#0b0b0b;padding:8px 14px;font-weight:600}[hidden]{display:none!important}
+.flat #eye,.flat #time{display:none}.flat #stage{height:auto}.flat #stage canvas{display:none}.flat #load{position:static}
+
+#deck{position:sticky;top:0;z-index:3;background:var(--bg);--text:440px}
+#time,.row,.head{display:grid;grid-template-columns:var(--text) minmax(0,1fr);align-items:center}
+#time{padding:6px 0 0}.keys{display:flex;align-items:center;gap:10px;padding-right:18px}
+#play{background:var(--hot);color:var(--on);min-width:84px}#clock{font-variant-numeric:tabular-nums;font-weight:600;min-width:4.3em;text-align:right}#speed{flex-wrap:nowrap}#speed button{padding:0 9px}
+#seek{appearance:none;-webkit-appearance:none;display:block;width:calc(100% + 16px);margin:0 -8px;height:44px;background:none;cursor:pointer}
+#seek::-webkit-slider-runnable-track{height:6px;background:linear-gradient(var(--mid),var(--mid)) center/calc(100% - 16px) 100% no-repeat}#seek::-moz-range-track{height:6px;background:linear-gradient(var(--mid),var(--mid)) center/calc(100% - 16px) 100% no-repeat}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:30px;margin:-12px 0 0;background:var(--hot);border:0;border-radius:0}#seek::-moz-range-thumb{width:16px;height:30px;background:var(--hot);border:0;border-radius:0}
+
+.none{margin:10px 0}
+#chart{--text:440px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.head{min-height:30px;border-bottom:2px solid var(--ink);color:var(--soft);font-weight:600;font-size:15px}
+.row{width:100%;min-height:52px;padding:0;text-align:left;border-top:1px solid var(--line);background:none;font-weight:400}.head+.row{border-top:0}
+button.row:hover{background:var(--chip);box-shadow:none}button.row[aria-pressed=true]{background:var(--chip);color:var(--ink)}button.row:focus-visible{outline-offset:-3px;position:relative;z-index:1}button.row:focus-visible .txt{padding-left:10px}
+.txt{padding:5px 14px 5px 0;line-height:1.3}.txt b{font-weight:700}.txt .soft{display:block;font-size:14px}.row[aria-pressed=true] .txt{padding-left:10px}
+.who{display:inline-block;width:.8em;height:.8em;margin-right:.45em;border:1px solid var(--mid);vertical-align:-.04em}.who0{background:#d0d2d4}.who1{background:#4d535b}
+.track{position:relative;align-self:stretch;min-height:28px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px var(--sec)) 0 0/100% 100%}
+.head .track{background:none;font-size:14px;font-weight:400}.head .track i{position:absolute;bottom:3px;font-style:normal;transform:translateX(-50%)}.head .track i:first-child{transform:none}
+.bar{position:absolute;top:50%;height:16px;margin-top:-8px;background:var(--ink);min-width:3px}.bar.on{background:var(--hot)}
+.now{position:absolute;top:0;bottom:-1px;width:2px;margin-left:-1px;left:calc(var(--x)*100%);background:var(--hot);pointer-events:none}
+.part{position:absolute;top:50%;height:28px;margin-top:-14px;padding:0 8px;line-height:28px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--chip);border-left:2px solid var(--ink)}[aria-pressed=true] .part{background:var(--line)}.row .part.on{background:var(--ink);color:var(--bg)}
+
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 14px 8px 0;border-top:1px solid var(--line);vertical-align:baseline}thead th{border-top:0;border-bottom:2px solid var(--ink);color:var(--soft);font-weight:600;vertical-align:bottom;line-height:1.25}
+.n{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}th.n{white-space:normal;min-width:84px}
+#table .m th{padding-top:18px;border-top:2px solid var(--ink)}#table tbody:first-of-type .m th{border-top:0}#table .m button{background:none;padding:0;min-height:32px;font-weight:700;font-size:17px;text-align:left}#table .m button:hover{box-shadow:inset 0 -2px var(--ink)}#table tr:nth-child(2) td{border-top:0}
+#table td.w{white-space:nowrap}#table td.s,#table thead th:last-child{padding-left:14px}.no{color:var(--hot)}#files button{margin:2px 4px 2px 0;font-weight:500}#files td{vertical-align:middle}#said{min-height:1.5em;color:var(--soft)}
+#report>:first-child{margin-top:0}#report ul,#report ol{max-width:68ch;margin:0 0 12px;padding-left:1.3em}#report .scroll{margin:0 0 18px}#report td:not(.n),#report th:not(.n){min-width:7.5em}@media(max-width:600px){#report td:not(.n),#report th:not(.n){min-width:3.2em}}hr{border:0;border-top:1px solid var(--line);margin:18px 0;max-width:68ch}code{font:inherit;font-weight:600;overflow-wrap:anywhere}footer{height:64px}
+
+@media(max-width:999px){
+#time,.row,.head{grid-template-columns:minmax(0,1fr)}#time{padding-top:8px}.keys{padding-right:0;flex-wrap:wrap}#speed{margin-left:auto}
+.row{padding:4px 0 10px}.txt{padding-bottom:6px}.row[aria-pressed=true] .txt{padding-left:0}.track{align-self:auto;height:28px}.head{padding:6px 0 0}.head .track{height:22px}button.row[aria-pressed=true]{box-shadow:inset 0 0 0 100vh var(--chip)}
+}
+@media(max-width:860px){
+#table thead{display:none}#table tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 8px;align-items:end;padding:10px 0;border-top:1px solid var(--line)}#table tr.m{display:block;border-top:2px solid var(--ink);padding:10px 0 4px}#table tbody:first-of-type .m{border-top:0}#table tr:nth-child(2){border-top:0;padding-top:0}
+#table td,#table th{border:0!important;padding:0!important}#table td.w,#table td.s{grid-column:1/-1;white-space:normal}#table .n{text-align:left;white-space:normal;font-size:17px;padding:4px 0!important}#table .n::before{content:attr(data-l);display:block;color:var(--soft);font-size:13px;line-height:1.2}
+}
+@media(max-width:640px){
+#stage{height:clamp(320px,58vh,600px)}#names div{height:26px;font-size:13px;padding:0 8px}#load{top:26px}#near{display:none}#eye button{flex:1 1 auto;padding:0 6px}
+#deck{display:contents}#stage{position:sticky;top:0;z-index:3}
+.keys{gap:6px 8px}#speed{width:100%;margin:0}#speed button{flex:1 1 auto}#clock{margin-left:auto}
+#tabs button{width:100%}
+#files tr{display:block;border-top:1px solid var(--line);padding:8px 0}#files td{display:block;border:0;padding:2px 0}
+}
+@media(max-height:500px){#deck,#stage{position:static!important}#stage{position:relative!important;height:max(260px,80vh)}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Five movements</h1>
+<p>The same movement, made in different ways, runs side by side and in step; press a touch in the chart to see it slowly from near.</p>
+<div id="tabs" class="set" role="group" aria-label="Movement"></div>
+</header>
+<section class="band" id="viewer" aria-label="The figures">
+<div id="deck">
+<div id="stage">
+<canvas id="c" tabindex="0" role="img" aria-label="Grey figures doing the movement, one panel for each way it was made. Drag to turn them, scroll or pinch to come near."></canvas>
+<div id="names"></div>
+<div id="eye" role="group" aria-label="Camera"><button type="button" data-v="front" aria-pressed="false">Front</button><button type="button" data-v="side" aria-pressed="false">Side</button><button type="button" data-v="behind" aria-pressed="false">Behind</button><button type="button" data-v="above" aria-pressed="false">Above</button><span id="near" aria-live="polite"></span><button type="button" id="turn" hidden>Other side</button><button type="button" id="whole" hidden>Whole body</button></div>
+<div id="load" role="status">Loading the figures</div>
+</div>
+<div id="time"><div class="keys"><button id="play" type="button">Play</button><div id="clock">0.00 s</div><div class="set" role="group" aria-label="Speed" id="speed"><button type="button" data-v="1" aria-pressed="true">Full</button><button type="button" data-v="0.5" aria-pressed="false">Half</button><button type="button" data-v="0.25" aria-pressed="false">Quarter</button><button type="button" data-v="0.1" aria-pressed="false">Tenth</button></div></div><input id="seek" type="range" min="0" max="1" step="any" value="0" aria-label="Time in the movement, seconds"></div>
+</div>
+<div id="chart"></div>
+<p class="soft" id="from"></p>
+<p class="soft">Press a touch to see it from near, press it again to see it from the other side. Weight shows the feet. Eyes draws a line to what the eyes are on.</p>
+<p class="soft">Drag to turn, scroll or pinch to come near, two fingers or the right button to move. Space plays and pauses, the arrow keys step a sixtieth of a second, with Shift a twelfth. Plus and minus come nearer and go back, A and D turn.</p>
+</section>
+<main class="band">
+<h2>What each way costs, and what the checker says</h2>
+<table id="table"></table>
+<p class="soft" style="margin-top:16px">Machine: one run on two processor cores, no graphics card. Eye: reading the touches and looking at the result; C includes the minutes of B. A touch is kept when the gap stays under half a centimetre, nothing goes deeper than flesh gives, and a hold does not slip.</p>
+<h2>Report</h2>
+<div id="report"></div>
+<h2>The files</h2>
+<p><code>move.json</code> holds 60 rows a second: place and turn of every joint, the things, and where each touch sits. <code>touches.json</code> is the list of touches the movement was made with. <code>code.txt</code> is the whole program.</p>
+<div id="said" role="status"></div>
+<table><tbody id="files"></tbody></table>
+</main>
+<footer></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

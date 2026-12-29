@@ -1,0 +1,243 @@
+{
+ "movement": "1-sits-down",
+ "title": "Sits down on a chair",
+ "source": "CMU motion capture 14_32, 9.9 to 13.5 s",
+ "read_at": 12,
+ "things": [
+  {
+   "name": "chair",
+   "words": "6 kg, seat 43 cm high; not in the recording, placed under the hips",
+   "kg": 6
+  }
+ ],
+ "touches": [
+  {
+   "id": "r1",
+   "who": "man",
+   "patch": "right palm",
+   "on": "own right thigh top",
+   "from": 1.05,
+   "to": 1.6,
+   "does": "pushes, carries weight",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ]
+  },
+  {
+   "id": "r2",
+   "who": "man",
+   "patch": "right palm",
+   "on": "own right thigh top",
+   "from": 1.6,
+   "to": 2.1,
+   "does": "slides forward",
+   "look": [
+    -0.583,
+    0.423,
+    0.694
+   ]
+  },
+  {
+   "id": "r3",
+   "who": "man",
+   "patch": "right palm",
+   "on": "own right thigh top",
+   "from": 2.1,
+   "to": 3.6,
+   "does": "rests",
+   "look": [
+    0.242,
+    0.707,
+    0.664
+   ]
+  },
+  {
+   "id": "l1",
+   "who": "man",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 1.5,
+   "to": 1.7,
+   "does": "pushes, carries weight",
+   "look": [
+    0.785,
+    0.423,
+    -0.453
+   ]
+  },
+  {
+   "id": "l2",
+   "who": "man",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 1.7,
+   "to": 2.15,
+   "does": "slides forward",
+   "look": [
+    0.893,
+    0.423,
+    -0.157
+   ]
+  },
+  {
+   "id": "l3",
+   "who": "man",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 2.15,
+   "to": 3.6,
+   "does": "rests",
+   "look": [
+    0.893,
+    0.423,
+    -0.157
+   ]
+  },
+  {
+   "id": "s1",
+   "who": "man",
+   "patch": "seat",
+   "on": "chair",
+   "from": 1.45,
+   "to": 3.6,
+   "does": "carries weight",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ]
+  },
+  {
+   "id": "lf1",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 0.5,
+   "does": "stands",
+   "look": [
+    -0.337,
+    0.174,
+    -0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.93,
+   "to": 2.33,
+   "does": "stands",
+   "look": [
+    -0.337,
+    0.174,
+    0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf3",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 2.57,
+   "to": 3.57,
+   "does": "stands",
+   "look": [
+    -0.337,
+    0.174,
+    0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 0.5,
+   "to": 0.73,
+   "does": "stands",
+   "look": [
+    0.633,
+    0.174,
+    0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf2",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 1.07,
+   "to": 2.03,
+   "does": "stands",
+   "look": [
+    0.633,
+    0.174,
+    0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf3",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 2.37,
+   "to": 3.57,
+   "does": "stands",
+   "look": [
+    0.97,
+    0.174,
+    -0.171
+   ],
+   "by": "machine"
+  }
+ ],
+ "weight": [
+  {
+   "who": "man",
+   "from": 0,
+   "to": 1.05,
+   "on": "both soles, one while stepping"
+  },
+  {
+   "who": "man",
+   "from": 1.05,
+   "to": 1.45,
+   "on": "both soles, a part through the hands on the thighs"
+  },
+  {
+   "who": "man",
+   "from": 1.45,
+   "to": 3.6,
+   "on": "seat, soles"
+  }
+ ],
+ "eyes": [
+  {
+   "who": "man",
+   "from": 0,
+   "to": 0.74,
+   "at": "the right side of the seat"
+  },
+  {
+   "who": "man",
+   "from": 0.9,
+   "to": 1.75,
+   "at": "the floor a good step before the feet"
+  },
+  {
+   "who": "man",
+   "from": 1.95,
+   "to": 3.6,
+   "at": "ahead"
+  }
+ ]
+}

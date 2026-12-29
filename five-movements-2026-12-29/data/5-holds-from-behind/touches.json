@@ -1,0 +1,263 @@
+{
+ "movement": "5-holds-from-behind",
+ "title": "Holds somebody from behind",
+ "source": "a film of 1930s police holds, clip 07, 0 to 7.1 s",
+ "read_at": 12,
+ "things": [],
+ "touches": [
+  {
+   "id": "t1",
+   "who": "holder",
+   "patch": "right forearm",
+   "on": "held's throat",
+   "from": 0,
+   "to": 7.12,
+   "does": "holds, pulls back; slips a little when the other hand pulls it tight",
+   "look": [
+    -0.97,
+    0.174,
+    0.171
+   ]
+  },
+  {
+   "id": "r1",
+   "who": "holder",
+   "patch": "right palm",
+   "on": "held's left collar",
+   "from": 0,
+   "to": 6.4,
+   "does": "holds, closes the arm round the neck",
+   "look": [
+    -0.31,
+    0.423,
+    0.852
+   ]
+  },
+  {
+   "id": "r2",
+   "who": "holder",
+   "patch": "right palm",
+   "on": "held's left collar",
+   "from": 6.4333,
+   "to": 7.12,
+   "does": "slips a little as the other hand pulls the arm tight",
+   "look": [
+    -0.337,
+    0.174,
+    0.925
+   ]
+  },
+  {
+   "id": "l1",
+   "who": "holder",
+   "patch": "left palm",
+   "on": "held's lower back",
+   "from": 0,
+   "to": 6.15,
+   "does": "pushes the back forward",
+   "look": [
+    0.633,
+    0.174,
+    0.754
+   ],
+   "note": "hidden in the film until 5.1 s, so guessed from where the hand is seen after that"
+  },
+  {
+   "id": "l2",
+   "who": "holder",
+   "patch": "left finger undersides",
+   "on": "own right wrist",
+   "from": 6.62,
+   "to": 7.12,
+   "does": "locks the arm",
+   "look": [
+    0.612,
+    0.707,
+    0.354
+   ]
+  },
+  {
+   "id": "b1",
+   "who": "held",
+   "patch": "upper back",
+   "on": "holder's chest",
+   "from": 0,
+   "to": 7.12,
+   "does": "leans, carries some weight",
+   "look": [
+    0.633,
+    0.174,
+    0.754
+   ]
+  },
+  {
+   "id": "lf1a",
+   "who": "held",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 1.27,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2a",
+   "who": "held",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 1.93,
+   "to": 3.0,
+   "does": "stands",
+   "look": [
+    -0.337,
+    0.174,
+    -0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf3a",
+   "who": "held",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 3.3,
+   "to": 7.1,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1a",
+   "who": "held",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 7.1,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf1b",
+   "who": "holder",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 3.37,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2b",
+   "who": "holder",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 4.03,
+   "to": 4.83,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf3b",
+   "who": "holder",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 5.17,
+   "to": 6.13,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1b",
+   "who": "holder",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 7.1,
+   "does": "stands",
+   "look": [
+    0.0,
+    0.174,
+    0.985
+   ],
+   "by": "machine"
+  }
+ ],
+ "weight": [
+  {
+   "who": "held",
+   "from": 0,
+   "to": 7.1,
+   "on": "soles, and leaning back on the other"
+  },
+  {
+   "who": "holder",
+   "from": 0,
+   "to": 7.1,
+   "on": "soles, feet wide apart"
+  }
+ ],
+ "eyes": [
+  {
+   "who": "held",
+   "from": 0,
+   "to": 7.1,
+   "at": "ahead and up"
+  },
+  {
+   "who": "holder",
+   "from": 0,
+   "to": 0.8,
+   "at": "past the shoulder of the one held"
+  },
+  {
+   "who": "holder",
+   "from": 1.0,
+   "to": 6.2,
+   "at": "the raised left hand of the one held"
+  },
+  {
+   "who": "holder",
+   "from": 6.4,
+   "to": 7.1,
+   "at": "the head of the one held"
+  }
+ ],
+ "guessed": [
+  {
+   "who": "holder",
+   "limb": "left arm",
+   "from": 0,
+   "to": 5.1,
+   "words": "hidden behind the back of the one held; the hand is put where it is seen from 5.1 s on"
+  }
+ ]
+}

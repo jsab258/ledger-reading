@@ -1,0 +1,454 @@
+{
+ "movement": "4-helps-up",
+ "title": "Helps somebody up",
+ "source": "CMU motion capture 22_01 with 23_01",
+ "read_at": 12,
+ "things": [
+  {
+   "name": "chair",
+   "words": "5 kg, seat 45 cm high; not in the recording, placed under the hips",
+   "kg": 5
+  }
+ ],
+ "touches": [
+  {
+   "id": "h1",
+   "who": "helper",
+   "patch": "right palm",
+   "on": "sitter's right palm",
+   "from": 2.25,
+   "to": 4.35,
+   "does": "holds, pulls",
+   "look": [
+    0.337,
+    0.174,
+    0.925
+   ]
+  },
+  {
+   "id": "s1",
+   "who": "sitter",
+   "patch": "right palm",
+   "on": "helper's right palm",
+   "from": 2.25,
+   "to": 4.35,
+   "does": "holds, is pulled",
+   "look": [
+    -0.337,
+    0.174,
+    -0.925
+   ]
+  },
+  {
+   "id": "l1",
+   "who": "sitter",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 0,
+   "to": 3.7,
+   "does": "rests, then pushes",
+   "look": [
+    -0.242,
+    0.707,
+    0.664
+   ]
+  },
+  {
+   "id": "c1",
+   "who": "sitter",
+   "patch": "seat",
+   "on": "chair",
+   "from": 0,
+   "to": 2.7,
+   "does": "carries weight",
+   "look": [
+    0.97,
+    0.174,
+    -0.171
+   ]
+  },
+  {
+   "id": "c3",
+   "who": "sitter",
+   "patch": "seat",
+   "on": "chair",
+   "from": 2.7,
+   "to": 3.55,
+   "does": "slides forward to the edge, carries less and less",
+   "look": [
+    0.97,
+    0.174,
+    -0.171
+   ]
+  },
+  {
+   "id": "c2",
+   "who": "sitter",
+   "patch": "back",
+   "on": "chair: back rest",
+   "from": 0,
+   "to": 1.85,
+   "does": "leans, carries some weight",
+   "look": [
+    0.97,
+    0.174,
+    0.171
+   ]
+  },
+  {
+   "id": "lf1a",
+   "who": "helper",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 0.23,
+   "does": "stands",
+   "look": [
+    0.97,
+    0.174,
+    -0.171
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2a",
+   "who": "helper",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.83,
+   "to": 1.53,
+   "does": "stands",
+   "look": [
+    0.97,
+    0.174,
+    0.171
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf3a",
+   "who": "helper",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 1.93,
+   "to": 3.0,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf4a",
+   "who": "helper",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 3.37,
+   "to": 3.73,
+   "does": "stands",
+   "look": [
+    0.853,
+    0.174,
+    0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf5a",
+   "who": "helper",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 4.57,
+   "to": 4.87,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf6a",
+   "who": "helper",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 5.3,
+   "to": 6.0,
+   "does": "stands",
+   "look": [
+    0.0,
+    0.174,
+    -0.985
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1a",
+   "who": "helper",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 0.27,
+   "to": 0.73,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf2a",
+   "who": "helper",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 1.43,
+   "to": 2.53,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf3a",
+   "who": "helper",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 2.97,
+   "to": 3.37,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf4a",
+   "who": "helper",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 3.73,
+   "to": 4.33,
+   "does": "stands",
+   "look": [
+    0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf5a",
+   "who": "helper",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 6.07,
+   "to": 6.47,
+   "does": "stands",
+   "look": [
+    -0.97,
+    0.174,
+    -0.171
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf1b",
+   "who": "sitter",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 2.93,
+   "does": "stands",
+   "look": [
+    -0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2b",
+   "who": "sitter",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 3.87,
+   "to": 4.07,
+   "does": "stands",
+   "look": [
+    0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf3b",
+   "who": "sitter",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 4.8,
+   "to": 5.43,
+   "does": "stands",
+   "look": [
+    0.337,
+    0.174,
+    -0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf4b",
+   "who": "sitter",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 6.13,
+   "to": 6.47,
+   "does": "stands",
+   "look": [
+    0.633,
+    0.174,
+    -0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1b",
+   "who": "sitter",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 2.43,
+   "to": 2.63,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf2b",
+   "who": "sitter",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 3.03,
+   "to": 3.23,
+   "does": "stands",
+   "look": [
+    -0.337,
+    0.174,
+    0.925
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf3b",
+   "who": "sitter",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 3.5,
+   "to": 4.83,
+   "does": "stands",
+   "look": [
+    0.633,
+    0.174,
+    0.754
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf4b",
+   "who": "sitter",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 5.43,
+   "to": 6.43,
+   "does": "stands",
+   "look": [
+    0.0,
+    0.174,
+    0.985
+   ],
+   "by": "machine"
+  }
+ ],
+ "weight": [
+  {
+   "who": "sitter",
+   "from": 0,
+   "to": 3.2,
+   "on": "seat, a little on the soles"
+  },
+  {
+   "who": "sitter",
+   "from": 3.2,
+   "to": 4.2,
+   "on": "soles, pulled forward by the right hand"
+  },
+  {
+   "who": "sitter",
+   "from": 4.2,
+   "to": 6.4,
+   "on": "soles"
+  },
+  {
+   "who": "helper",
+   "from": 0,
+   "to": 3.2,
+   "on": "soles"
+  },
+  {
+   "who": "helper",
+   "from": 3.2,
+   "to": 4.2,
+   "on": "soles, leaning back against the pull"
+  },
+  {
+   "who": "helper",
+   "from": 4.2,
+   "to": 6.4,
+   "on": "soles"
+  }
+ ],
+ "eyes": [
+  {
+   "who": "helper",
+   "from": 0.8,
+   "to": 2.3,
+   "at": "sitter's right palm"
+  },
+  {
+   "who": "helper",
+   "from": 2.5,
+   "to": 4.4,
+   "at": "sitter's face"
+  },
+  {
+   "who": "sitter",
+   "from": 0,
+   "to": 1.6,
+   "at": "helper's face"
+  },
+  {
+   "who": "sitter",
+   "from": 1.8,
+   "to": 2.4,
+   "at": "helper's right palm"
+  },
+  {
+   "who": "sitter",
+   "from": 2.6,
+   "to": 4.4,
+   "at": "helper's face"
+  }
+ ]
+}

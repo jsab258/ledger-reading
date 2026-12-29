@@ -1,0 +1,142 @@
+{
+ "movement": "2-gets-up",
+ "title": "Gets up from the chair",
+ "source": "CMU motion capture 14_32, 4.4 to 7.4 s",
+ "read_at": 12,
+ "things": [
+  {
+   "name": "chair",
+   "words": "6 kg, seat 43 cm high; not in the recording, placed under the hips",
+   "kg": 6
+  }
+ ],
+ "touches": [
+  {
+   "id": "r1",
+   "who": "man",
+   "patch": "right palm",
+   "on": "own right thigh top",
+   "from": 0.0,
+   "to": 1.95,
+   "does": "rests, from 1.35 s pushes and carries weight",
+   "look": [
+    -0.893,
+    0.423,
+    -0.157
+   ]
+  },
+  {
+   "id": "l1",
+   "who": "man",
+   "patch": "left palm",
+   "on": "own left thigh top",
+   "from": 0.0,
+   "to": 2.0,
+   "does": "rests, from 1.35 s pushes and carries weight",
+   "look": [
+    0.31,
+    0.423,
+    0.852
+   ]
+  },
+  {
+   "id": "s1",
+   "who": "man",
+   "patch": "seat",
+   "on": "chair",
+   "from": 0.0,
+   "to": 1.55,
+   "does": "carries weight",
+   "look": [
+    0.853,
+    0.174,
+    -0.492
+   ]
+  },
+  {
+   "id": "lf1",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 1.1,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "lf2",
+   "who": "man",
+   "patch": "left sole",
+   "on": "floor",
+   "from": 1.47,
+   "to": 2.97,
+   "does": "stands",
+   "look": [
+    -0.853,
+    0.174,
+    -0.492
+   ],
+   "by": "machine"
+  },
+  {
+   "id": "rf1",
+   "who": "man",
+   "patch": "right sole",
+   "on": "floor",
+   "from": 0.0,
+   "to": 2.1,
+   "does": "stands",
+   "look": [
+    0.337,
+    0.174,
+    0.925
+   ],
+   "by": "machine"
+  }
+ ],
+ "weight": [
+  {
+   "who": "man",
+   "from": 0,
+   "to": 1.45,
+   "on": "seat, soles"
+  },
+  {
+   "who": "man",
+   "from": 1.45,
+   "to": 2.2,
+   "on": "both soles, a part through the hands on the thighs"
+  },
+  {
+   "who": "man",
+   "from": 2.2,
+   "to": 3.0,
+   "on": "one sole after the other, walking off"
+  }
+ ],
+ "eyes": [
+  {
+   "who": "man",
+   "from": 0,
+   "to": 1.1,
+   "at": "ahead"
+  },
+  {
+   "who": "man",
+   "from": 1.3,
+   "to": 1.75,
+   "at": "the floor two steps before the feet"
+  },
+  {
+   "who": "man",
+   "from": 2.1,
+   "to": 3.0,
+   "at": "where they are going, to the left"
+  }
+ ]
+}
