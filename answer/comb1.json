@@ -1,0 +1,99 @@
+{
+ "name": "comb1",
+ "kind": "order",
+ "summary": {
+  "comb1.1.mp3": {
+   "mean_place": 2.25,
+   "picked": 0,
+   "years": 31.5
+  },
+  "comb1.2.mp3": {
+   "mean_place": 3.25,
+   "picked": 0,
+   "years": 32.5
+  },
+  "comb1.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 31.5
+  },
+  "comb1.4.mp3": {
+   "mean_place": 1.75,
+   "picked": 0,
+   "years": 31.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "comb1.4.mp3",
+    "comb1.3.mp3",
+    "comb1.2.mp3",
+    "comb1.1.mp3"
+   ],
+   "years": {
+    "comb1.1.mp3": 35,
+    "comb1.2.mp3": 34,
+    "comb1.3.mp3": 32,
+    "comb1.4.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too smooth, measured and polite. Needs stronger Grimsby vowels, more chest and smoker’s rasp, restless acceleration, and laughter interrupting the speech."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "comb1.3.mp3",
+    "comb1.1.mp3",
+    "comb1.4.mp3",
+    "comb1.2.mp3"
+   ],
+   "years": {
+    "comb1.2.mp3": 34,
+    "comb1.3.mp3": 31,
+    "comb1.4.mp3": 32,
+    "comb1.1.mp3": 33
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured, clean and southern-sounding. Needs Grimsby vowels, smoker’s rasp, louder pitch swings and laughter spilling into the second and fourth lines."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "comb1.4.mp3",
+    "comb1.1.mp3",
+    "comb1.2.mp3",
+    "comb1.3.mp3"
+   ],
+   "years": {
+    "comb1.3.mp3": 35,
+    "comb1.4.mp3": 30,
+    "comb1.1.mp3": 29,
+    "comb1.2.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, restrained and southern. Needs stronger Grimsby vowels, tobacco rasp, more explosive emphasis and laughter spilling into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "comb1.1.mp3",
+    "comb1.4.mp3",
+    "comb1.2.mp3",
+    "comb1.3.mp3"
+   ],
+   "years": {
+    "comb1.4.mp3": 33,
+    "comb1.1.mp3": 30,
+    "comb1.2.mp3": 28,
+    "comb1.3.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polite, controlled and southern. Needs sharper Humber vowels, more smoker’s rasp, restless acceleration and laughter breaking into the words."
+  }
+ ],
+ "usd": 0.1021,
+ "usd_all": 1.428,
+ "cap": 3.0
+}
