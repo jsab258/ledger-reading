@@ -1,0 +1,99 @@
+{
+ "name": "fin1",
+ "kind": "order",
+ "summary": {
+  "fin1.1.mp3": {
+   "mean_place": 1.75,
+   "picked": 0,
+   "years": 33.5
+  },
+  "fin1.2.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 33.0
+  },
+  "fin1.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 34.5
+  },
+  "fin1.4.mp3": {
+   "mean_place": 3.5,
+   "picked": 0,
+   "years": 36.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "fin1.2.mp3",
+    "fin1.1.mp3",
+    "fin1.3.mp3",
+    "fin1.4.mp3"
+   ],
+   "years": {
+    "fin1.1.mp3": 34,
+    "fin1.2.mp3": 32,
+    "fin1.3.mp3": 33,
+    "fin1.4.mp3": 35
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too composed, clean and softly spoken. Needs stronger Grimsby vowels, a smoker’s edge, restless acceleration and laughter spilling into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "fin1.1.mp3",
+    "fin1.4.mp3",
+    "fin1.3.mp3",
+    "fin1.2.mp3"
+   ],
+   "years": {
+    "fin1.2.mp3": 39,
+    "fin1.3.mp3": 36,
+    "fin1.4.mp3": 32,
+    "fin1.1.mp3": 29
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Needs Humber vowels, smoker’s grain, more restless rhythmic variation and laughter spilling into the words rather than sitting between lines."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "fin1.1.mp3",
+    "fin1.2.mp3",
+    "fin1.3.mp3",
+    "fin1.4.mp3"
+   ],
+   "years": {
+    "fin1.3.mp3": 36,
+    "fin1.4.mp3": 38,
+    "fin1.1.mp3": 33,
+    "fin1.2.mp3": 34
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured, polite and southern. Needs Grimsby vowels, a wiry smoker’s rasp, louder projection and laughter that spills into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "fin1.2.mp3",
+    "fin1.3.mp3",
+    "fin1.1.mp3",
+    "fin1.4.mp3"
+   ],
+   "years": {
+    "fin1.4.mp3": 39,
+    "fin1.1.mp3": 34,
+    "fin1.2.mp3": 31,
+    "fin1.3.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured and southern-sounding. Needs stronger Grimsby vowels, wiry smoker’s rasp, louder swagger and spontaneous laughter after ‘things’ and ‘did’."
+  }
+ ],
+ "usd": 0.1047,
+ "usd_all": 1.038,
+ "cap": 3.0
+}
