@@ -1,0 +1,158 @@
+{
+ "id": "m01",
+ "answer": {
+  "verdict": "ok",
+  "sure": 5,
+  "faults": [
+   {
+    "start": 3.4,
+    "end": 6.5,
+    "body_part": "Right hand and fingers",
+    "what": "Fingers stay rigidly spread throughout the lift, drag and withdrawal."
+   },
+   {
+    "start": 4.0,
+    "end": 6.3,
+    "body_part": "Mouth and cheeks",
+    "what": "Little visible lip or cheek movement to sell the inhalation."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 3.25,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 252,
+     "width": 475
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.25,
+   "end_seconds": 6.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 340,
+     "width": 320,
+     "x": 160,
+     "y": 0
+    },
+    "fps": 10.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 2.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 255,
+     "width": 130,
+     "x": 275,
+     "y": 75
+    },
+    "fps": 20.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.0,
+   "end_seconds": 3.6,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 116,
+     "width": 249,
+     "x": 203,
+     "y": 224
+    },
+    "fps": 20.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.5,
+   "end_seconds": 4.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 237,
+     "width": 220,
+     "x": 225,
+     "y": 68
+    },
+    "fps": 40.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 4.2,
+   "end_seconds": 6.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 119,
+     "width": 145,
+     "x": 231,
+     "y": 60
+    },
+    "fps": 24.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.6,
+   "end_seconds": 6.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 94,
+     "width": 258,
+     "x": 196,
+     "y": 246
+    },
+    "fps": 15.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 20846,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 833,
+  "output_tokens_details": {
+   "reasoning_tokens": 107
+  },
+  "total_tokens": 21679
+ },
+ "seconds": 32.6,
+ "model": "gpt-6.3-astra"
+}

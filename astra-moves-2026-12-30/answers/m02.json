@@ -1,0 +1,172 @@
+{
+ "id": "m02",
+ "answer": {
+  "keep": 1,
+  "order": [
+   1,
+   2
+  ],
+  "why": "More convincing weight transfer and recovery. Hands settle naturally on the thighs instead of hovering awkwardly above them.",
+  "faults": [
+   {
+    "start": 0.73,
+    "end": 1.07,
+    "body_part": "Hips",
+    "what": "The landing feels slightly cushioned, with little visible response as the seat takes his weight."
+   },
+   {
+    "start": 1.73,
+    "end": 1.97,
+    "body_part": "Left foot",
+    "what": "The toes skim forward with barely enough clearance before the heel settles."
+   },
+   {
+    "start": 0.5,
+    "end": 0.8,
+    "body_part": "Left hand",
+    "what": "The palm briefly floats above the thigh before settling into contact."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 3.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 0.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 200,
+     "width": 510,
+     "x": 85,
+     "y": 108
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.5,
+   "end_seconds": 1.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 183,
+     "width": 530,
+     "x": 76,
+     "y": 56
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.5,
+   "end_seconds": 2.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 165,
+     "width": 530,
+     "x": 72,
+     "y": 140
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.6,
+   "end_seconds": 1.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 100,
+     "width": 121,
+     "x": 105,
+     "y": 116
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 275,
+     "width": 333
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.45,
+   "end_seconds": 2.05,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 73,
+     "width": 114,
+     "x": 70,
+     "y": 229
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 219,
+     "width": 342
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.2,
+   "end_seconds": 3.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 168,
+     "width": 507,
+     "x": 91,
+     "y": 51
+    },
+    "fps": 20.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 26760,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1005,
+  "output_tokens_details": {
+   "reasoning_tokens": 167
+  },
+  "total_tokens": 27765
+ },
+ "seconds": 33.7,
+ "model": "gpt-6.3-astra"
+}

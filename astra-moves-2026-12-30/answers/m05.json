@@ -1,0 +1,146 @@
+{
+ "id": "m05",
+ "answer": {
+  "keep": 2,
+  "order": [
+   2,
+   1
+  ],
+  "why": "The hands rest convincingly on the thighs, and the forward lean transfers weight naturally before the rise.",
+  "faults": [
+   {
+    "start": 2.67,
+    "end": 3.0,
+    "body_part": "Right foot",
+    "what": "The leading foot hangs above the floor instead of settling into a weighted step."
+   },
+   {
+    "start": 2.43,
+    "end": 2.97,
+    "body_part": "Left ankle",
+    "what": "The supporting foot stays facing forward as the hips turn, twisting the ankle awkwardly."
+   },
+   {
+    "start": 1.7,
+    "end": 2.2,
+    "body_part": "Hands",
+    "what": "Both hands slide down the thighs in unusually rigid synchrony before releasing."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 3.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.1,
+   "end_seconds": 2.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 230,
+     "width": 168,
+     "x": 447,
+     "y": 90
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 395,
+     "width": 288
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.2,
+   "end_seconds": 3.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 213,
+     "width": 175,
+     "x": 445,
+     "y": 114
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 426,
+     "width": 350
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.1,
+   "end_seconds": 3.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 310,
+     "width": 540,
+     "x": 85,
+     "y": 23
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 264,
+     "width": 459
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 1.1,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 249,
+     "width": 500,
+     "x": 100,
+     "y": 60
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 194,
+     "width": 390
+    }
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 34887,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 35698
+ },
+ "seconds": 28.2,
+ "model": "gpt-6.3-astra"
+}

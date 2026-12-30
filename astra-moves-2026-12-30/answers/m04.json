@@ -1,0 +1,135 @@
+{
+ "id": "m04",
+ "answer": {
+  "verdict": "ok",
+  "sure": 5,
+  "faults": [
+   {
+    "start": 3.83,
+    "end": 4.0,
+    "body_part": "feet",
+    "what": "Right heel crowds the planted left heel, leaving both feet awkwardly splayed during the turn."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 4.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 12.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.2,
+   "end_seconds": 4.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 430,
+     "width": 260,
+     "x": 25,
+     "y": 50
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.833,
+   "end_seconds": 4.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 180,
+     "width": 180,
+     "x": 50,
+     "y": 300
+    },
+    "fps": 60.0,
+    "size": {
+     "height": 288,
+     "width": 288
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.1,
+   "end_seconds": 1.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 148,
+     "width": 275,
+     "x": 52,
+     "y": 332
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.5,
+   "end_seconds": 3.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 147,
+     "width": 275,
+     "x": 45,
+     "y": 333
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 3.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 145,
+     "width": 178,
+     "x": 70,
+     "y": 185
+    },
+    "fps": 20.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 26034,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 912,
+  "output_tokens_details": {
+   "reasoning_tokens": 255
+  },
+  "total_tokens": 26946
+ },
+ "seconds": 37.0,
+ "model": "gpt-6.3-astra"
+}

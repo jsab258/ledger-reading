@@ -1,0 +1,103 @@
+{
+ "id": "m06",
+ "answer": {
+  "verdict": "ok",
+  "sure": 4,
+  "faults": [
+   {
+    "start": 1.3,
+    "end": 4.5,
+    "body_part": "hands and fingers",
+    "what": "Fingers remain splayed throughout the lift and carry, never visibly securing the box."
+   },
+   {
+    "start": 2.5,
+    "end": 4.5,
+    "body_part": "arms and shoulders",
+    "what": "Arms hang almost straight with little visible tension or adjustment to the load."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 4.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.5,
+   "end_seconds": 2.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 243,
+     "width": 260,
+     "x": 130,
+     "y": 225
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.5,
+   "end_seconds": 4.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 290,
+     "width": 310,
+     "x": 170,
+     "y": 190
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 0.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 457,
+     "width": 200,
+     "x": 190,
+     "y": 15
+    },
+    "fps": 30.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 33451,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "reasoning_tokens": 371
+  },
+  "total_tokens": 34266
+ },
+ "seconds": 33.0,
+ "model": "gpt-6.3-astra"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "m07",
+ "answer": {
+  "verdict": "ok",
+  "sure": 4,
+  "faults": [
+   {
+    "start": 0.0,
+    "end": 0.85,
+    "body_part": "Hips and torso",
+    "what": "Legs cycle unusually fast beneath a nearly level torso, giving the walk a gliding quality."
+   },
+   {
+    "start": 3.5,
+    "end": 3.9,
+    "body_part": "Right foot",
+    "what": "Foot swivels nearly flat against the ground without a convincing weight transfer."
+   },
+   {
+    "start": 4.2,
+    "end": 5.2,
+    "body_part": "Arms and shoulders",
+    "what": "Arms hold the crate unnaturally steady, barely responding to successive footfalls."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 6.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 250,
+     "width": 471
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 1.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 200,
+     "width": 340,
+     "x": 166,
+     "y": 66
+    },
+    "fps": 24.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.15,
+   "end_seconds": 3.15,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 175,
+     "width": 126,
+     "x": 390,
+     "y": 78
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 239,
+     "width": 172
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.15,
+   "end_seconds": 4.35,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 190,
+     "width": 160,
+     "x": 360,
+     "y": 72
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 228,
+     "width": 192
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 4.3,
+   "end_seconds": 5.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 201,
+     "width": 280,
+     "x": 166,
+     "y": 72
+    },
+    "fps": 25.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.45,
+   "end_seconds": 6.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 182,
+     "width": 136,
+     "x": 160,
+     "y": 100
+    },
+    "fps": 24.0,
+    "size": {
+     "height": 273,
+     "width": 204
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.45,
+   "end_seconds": 4.1,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 72,
+     "width": 75,
+     "x": 409,
+     "y": 186
+    },
+    "fps": 24.0,
+    "size": {
+     "height": 216,
+     "width": 225
+    }
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 25576,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1054,
+  "output_tokens_details": {
+   "reasoning_tokens": 191
+  },
+  "total_tokens": 26630
+ },
+ "seconds": 43.1,
+ "model": "gpt-6.3-astra"
+}
