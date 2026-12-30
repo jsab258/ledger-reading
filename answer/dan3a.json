@@ -1,0 +1,99 @@
+{
+ "name": "dan3a",
+ "kind": "order",
+ "summary": {
+  "dan3a.1.mp3": {
+   "mean_place": 1,
+   "picked": 0,
+   "years": 32.5
+  },
+  "dan3a.2.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 36.5
+  },
+  "dan3a.3.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 32.0
+  },
+  "dan3a.4.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 31.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "dan3a.1.mp3",
+    "dan3a.4.mp3",
+    "dan3a.3.mp3",
+    "dan3a.2.mp3"
+   ],
+   "years": {
+    "dan3a.1.mp3": 34,
+    "dan3a.2.mp3": 39,
+    "dan3a.3.mp3": 32,
+    "dan3a.4.mp3": 33
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and measured, insufficiently Grimsby. Needs younger, wirier resonance, smoker’s rasp, faster uneven phrasing and laughter spilling into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan3a.1.mp3",
+    "dan3a.4.mp3",
+    "dan3a.3.mp3",
+    "dan3a.2.mp3"
+   ],
+   "years": {
+    "dan3a.2.mp3": 34,
+    "dan3a.3.mp3": 32,
+    "dan3a.4.mp3": 29,
+    "dan3a.1.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured and polite. Push pace and volume, add smoker’s rasp, strengthen Grimsby vowels, and let laughter spill into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan3a.1.mp3",
+    "dan3a.4.mp3",
+    "dan3a.3.mp3",
+    "dan3a.2.mp3"
+   ],
+   "years": {
+    "dan3a.3.mp3": 32,
+    "dan3a.4.mp3": 30,
+    "dan3a.1.mp3": 29,
+    "dan3a.2.mp3": 35
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too soft, clean and measured. Needs stronger Grimsby vowels, smoker’s rasp, faster delivery and laughter spilling into the words rather than between lines."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan3a.1.mp3",
+    "dan3a.4.mp3",
+    "dan3a.3.mp3",
+    "dan3a.2.mp3"
+   ],
+   "years": {
+    "dan3a.4.mp3": 32,
+    "dan3a.1.mp3": 34,
+    "dan3a.2.mp3": 38,
+    "dan3a.3.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured, polite and clean. Needs stronger Grimsby vowels, a smoker’s rasp, more projected swagger and laughter spilling into faster speech."
+  }
+ ],
+ "usd": 0.0996,
+ "usd_all": 0.71,
+ "cap": 3.0
+}
