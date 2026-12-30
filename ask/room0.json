@@ -1,0 +1,17 @@
+{
+ "kind": "room",
+ "who": "four people of the town: a docker of 58, a constable of 45, a pawnbroker of 56, a widow of 78",
+ "words": "each says lines of their own",
+ "clips": [
+  "room0.1.mp3",
+  "room0.2.mp3",
+  "room0.3.mp3",
+  "room0.4.mp3"
+ ],
+ "came_from": [
+  "ron.mp3",
+  "haigh.mp3",
+  "rita.mp3",
+  "ada.mp3"
+ ]
+}
