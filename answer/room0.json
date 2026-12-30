@@ -1,0 +1,53 @@
+{
+ "name": "room0",
+ "kind": "room",
+ "summary": {
+  "room0.1.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  },
+  "room0.2.mp3": {
+   "mean_place": 4,
+   "picked": 0
+  },
+  "room0.3.mp3": {
+   "mean_place": 1,
+   "picked": 0
+  },
+  "room0.4.mp3": {
+   "mean_place": 3,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "same": false,
+   "falls_out": [
+    "room0.2.mp3"
+   ],
+   "order": [
+    "room0.3.mp3",
+    "room0.1.mp3",
+    "room0.4.mp3",
+    "room0.2.mp3"
+   ],
+   "why": "A, C and D share a slightly distant, grainy sound and audible background hiss. B sounds closer, cleaner, fuller and more polished."
+  },
+  {
+   "same": false,
+   "falls_out": [
+    "room0.2.mp3"
+   ],
+   "order": [
+    "room0.3.mp3",
+    "room0.1.mp3",
+    "room0.4.mp3",
+    "room0.2.mp3"
+   ],
+   "why": "B, D and C share a faint noisy room bed and slightly veiled texture. A sounds cleaner, closer and more polished."
+  }
+ ],
+ "usd": 0.0384,
+ "usd_all": 0.038,
+ "cap": 3.0
+}
