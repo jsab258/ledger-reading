@@ -1,0 +1,99 @@
+{
+ "name": "dan1b",
+ "kind": "order",
+ "summary": {
+  "dan1b.1.mp3": {
+   "mean_place": 3.5,
+   "picked": 0,
+   "years": 27.5
+  },
+  "dan1b.2.mp3": {
+   "mean_place": 1.75,
+   "picked": 0,
+   "years": 41.0
+  },
+  "dan1b.3.mp3": {
+   "mean_place": 1.75,
+   "picked": 0,
+   "years": 32.0
+  },
+  "dan1b.4.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 28.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "dan1b.2.mp3",
+    "dan1b.3.mp3",
+    "dan1b.4.mp3",
+    "dan1b.1.mp3"
+   ],
+   "years": {
+    "dan1b.1.mp3": 25,
+    "dan1b.2.mp3": 41,
+    "dan1b.3.mp3": 32,
+    "dan1b.4.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Sounds too old, hushed and deliberate. Needs younger, wirier projection, quicker turns, audible laughter in the delivery and more convincing Grimsby vowels."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan1b.3.mp3",
+    "dan1b.4.mp3",
+    "dan1b.1.mp3",
+    "dan1b.2.mp3"
+   ],
+   "years": {
+    "dan1b.2.mp3": 43,
+    "dan1b.3.mp3": 32,
+    "dan1b.4.mp3": 26,
+    "dan1b.1.mp3": 29
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Needs stronger Humber vowels, more smoker’s rasp, quicker breathless runs and a laugh breaking through the punchlines."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan1b.2.mp3",
+    "dan1b.3.mp3",
+    "dan1b.4.mp3",
+    "dan1b.1.mp3"
+   ],
+   "years": {
+    "dan1b.3.mp3": 34,
+    "dan1b.4.mp3": 30,
+    "dan1b.1.mp3": 28,
+    "dan1b.2.mp3": 41
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too old, breathy and restrained. Reduce the conspicuous inhalations; retake with more projection, sharper Humber vowels and laughter spilling into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan1b.2.mp3",
+    "dan1b.3.mp3",
+    "dan1b.1.mp3",
+    "dan1b.4.mp3"
+   ],
+   "years": {
+    "dan1b.4.mp3": 30,
+    "dan1b.1.mp3": 27,
+    "dan1b.2.mp3": 39,
+    "dan1b.3.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too mature and carefully enunciated. Keep the breath and rasp, but accelerate the delivery, strengthen Grimsby vowels and let laughter break through."
+  }
+ ],
+ "usd": 0.1115,
+ "usd_all": 0.252,
+ "cap": 3.0
+}
