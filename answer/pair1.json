@@ -1,0 +1,37 @@
+{
+ "name": "pair1",
+ "kind": "pair",
+ "summary": {
+  "pair1.1.mp3": {
+   "mean_place": 1,
+   "picked": 2
+  },
+  "pair1.2.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "pick": "pair1.1.mp3",
+   "order": [
+    "pair1.1.mp3",
+    "pair1.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "B sounds older, softer and too measured. The breathy delivery and gentle falls lack Danny’s restless energy and swagger."
+  },
+  {
+   "pick": "pair1.1.mp3",
+   "order": [
+    "pair1.1.mp3",
+    "pair1.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "A sounds older, softer and almost soothing, with carefully measured pauses and little of Danny’s breathless, self-amused swagger."
+  }
+ ],
+ "usd": 0.0178,
+ "usd_all": 0.916,
+ "cap": 3.0
+}
