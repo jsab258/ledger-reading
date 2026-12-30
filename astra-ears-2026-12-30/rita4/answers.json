@@ -1,0 +1,77 @@
+{
+ "usd": 0.1102,
+ "answers": [
+  {
+   "turn": 0,
+   "pick": "none",
+   "order": [
+    "a1_B.mp3",
+    "a1_C.mp3",
+    "a1_D.mp3",
+    "a1_A.mp3"
+   ],
+   "years": {
+    "a1_A.mp3": 48,
+    "a1_B.mp3": 56,
+    "a1_C.mp3": 59,
+    "a1_D.mp3": 51
+   },
+   "best_is": "Still not right",
+   "wrong": "Breaths feel placed, and the melody is too carefully shaped for spontaneous speech."
+  },
+  {
+   "turn": 1,
+   "pick": "none",
+   "order": [
+    "a1_A.mp3",
+    "a1_B.mp3",
+    "a1_C.mp3",
+    "a1_D.mp3"
+   ],
+   "years": {
+    "a1_B.mp3": 59,
+    "a1_C.mp3": 63,
+    "a1_D.mp3": 48,
+    "a1_A.mp3": 55
+   },
+   "best_is": "Still not right",
+   "wrong": "Convincing weight and dryness, but vocal colour shifts and the phrasing feels intermittently manufactured."
+  },
+  {
+   "turn": 2,
+   "pick": "none",
+   "order": [
+    "a1_A.mp3",
+    "a1_B.mp3",
+    "a1_C.mp3",
+    "a1_D.mp3"
+   ],
+   "years": {
+    "a1_C.mp3": 64,
+    "a1_D.mp3": 49,
+    "a1_A.mp3": 55,
+    "a1_B.mp3": 59
+   },
+   "best_is": "Still not right",
+   "wrong": "The weight is convincing, but the breath and emphasis feel disconnected from the thought."
+  },
+  {
+   "turn": 3,
+   "pick": "none",
+   "order": [
+    "a1_C.mp3",
+    "a1_B.mp3",
+    "a1_A.mp3",
+    "a1_D.mp3"
+   ],
+   "years": {
+    "a1_D.mp3": 52,
+    "a1_A.mp3": 49,
+    "a1_B.mp3": 62,
+    "a1_C.mp3": 58
+   },
+   "best_is": "Still not right",
+   "wrong": "The same little breath repeats, and her voice changes weight abruptly between lines."
+  }
+ ]
+}

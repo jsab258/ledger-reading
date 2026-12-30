@@ -63,6 +63,13 @@
    "input_tokens": 23832,
    "output_tokens": 3530,
    "usd": 0.33
+  },
+  {
+   "date": "2026-12-30",
+   "what": "voices, Rita round 4, asked before he answered",
+   "input_tokens": null,
+   "output_tokens": null,
+   "usd": 0.11
   }
  ],
  "use_from_22_dec": "pictures, his word of 22 Dec 07:48; Astra no longer judges the AI tester's runs (Claude Opus 5.6 does)"
