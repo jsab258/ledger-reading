@@ -1,0 +1,99 @@
+{
+ "name": "evn1",
+ "kind": "order",
+ "summary": {
+  "evn1.1.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 31.5
+  },
+  "evn1.2.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 31.0
+  },
+  "evn1.3.mp3": {
+   "mean_place": 2.25,
+   "picked": 0,
+   "years": 32.0
+  },
+  "evn1.4.mp3": {
+   "mean_place": 1.75,
+   "picked": 0,
+   "years": 30.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "evn1.2.mp3",
+    "evn1.4.mp3",
+    "evn1.3.mp3",
+    "evn1.1.mp3"
+   ],
+   "years": {
+    "evn1.1.mp3": 33,
+    "evn1.2.mp3": 30,
+    "evn1.3.mp3": 32,
+    "evn1.4.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "The laughter is too regular, the voice too clean and polite. Needs more smoker’s rasp, Humber vowels and restless aggression between breaths."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "evn1.3.mp3",
+    "evn1.4.mp3",
+    "evn1.1.mp3",
+    "evn1.2.mp3"
+   ],
+   "years": {
+    "evn1.2.mp3": 33,
+    "evn1.3.mp3": 28,
+    "evn1.4.mp3": 29,
+    "evn1.1.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, too southern. Laughter pulses mechanically; carry breath and smoker’s rasp into speech. Give the threats more swagger and the punchlines more bite."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "evn1.4.mp3",
+    "evn1.1.mp3",
+    "evn1.2.mp3",
+    "evn1.3.mp3"
+   ],
+   "years": {
+    "evn1.3.mp3": 32,
+    "evn1.4.mp3": 28,
+    "evn1.1.mp3": 29,
+    "evn1.2.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and southern-sounding. Laughter feels detached from speech. Needs more Humber vowels, smoker’s rasp, continuous breath and aggressive, unpredictable emphasis."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "evn1.3.mp3",
+    "evn1.4.mp3",
+    "evn1.1.mp3",
+    "evn1.2.mp3"
+   ],
+   "years": {
+    "evn1.4.mp3": 33,
+    "evn1.1.mp3": 32,
+    "evn1.2.mp3": 31,
+    "evn1.3.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, polite and southern. Laughter sounds mechanically spaced. Carry breath and smoker’s rasp into speech; give the threats more swagger and bite."
+  }
+ ],
+ "usd": 0.1138,
+ "usd_all": 1.864,
+ "cap": 3.0
+}
