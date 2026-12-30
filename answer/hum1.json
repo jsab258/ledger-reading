@@ -1,0 +1,99 @@
+{
+ "name": "hum1",
+ "kind": "order",
+ "summary": {
+  "hum1.1.mp3": {
+   "mean_place": 1,
+   "picked": 2,
+   "years": 31.0
+  },
+  "hum1.2.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 33.0
+  },
+  "hum1.3.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 33.5
+  },
+  "hum1.4.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 33.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "hum1.1.mp3",
+    "hum1.2.mp3",
+    "hum1.3.mp3",
+    "hum1.4.mp3"
+   ],
+   "years": {
+    "hum1.1.mp3": 32,
+    "hum1.2.mp3": 31,
+    "hum1.3.mp3": 31,
+    "hum1.4.mp3": 34
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Needs stronger Grimsby vowels, more forward projection, wiry smoker’s grit, restless pitch changes and laughter spilling into the words."
+  },
+  {
+   "pick": "hum1.1.mp3",
+   "order": [
+    "hum1.1.mp3",
+    "hum1.2.mp3",
+    "hum1.3.mp3",
+    "hum1.4.mp3"
+   ],
+   "years": {
+    "hum1.2.mp3": 34,
+    "hum1.3.mp3": 33,
+    "hum1.4.mp3": 35,
+    "hum1.1.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, measured and polite. Needs stronger Grimsby vowels, more smoker’s rasp, louder restless delivery and a laugh spilling out after ‘did’."
+  },
+  {
+   "pick": "hum1.1.mp3",
+   "order": [
+    "hum1.1.mp3",
+    "hum1.2.mp3",
+    "hum1.3.mp3",
+    "hum1.4.mp3"
+   ],
+   "years": {
+    "hum1.3.mp3": 34,
+    "hum1.4.mp3": 32,
+    "hum1.1.mp3": 30,
+    "hum1.2.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured and clean. Needs sharper Humber vowels, more wiry projection and smoker’s grain. Second laugh sounds like a sigh; final laugh missing."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "hum1.1.mp3",
+    "hum1.2.mp3",
+    "hum1.3.mp3",
+    "hum1.4.mp3"
+   ],
+   "years": {
+    "hum1.4.mp3": 31,
+    "hum1.1.mp3": 32,
+    "hum1.2.mp3": 35,
+    "hum1.3.mp3": 35
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, measured and polite. Needs stronger Grimsby vowels, more smoker’s rasp, louder pitch swings and laughter spilling into the words."
+  }
+ ],
+ "usd": 0.0931,
+ "usd_all": 1.326,
+ "cap": 3.0
+}
