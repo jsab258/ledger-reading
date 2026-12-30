@@ -1,0 +1,37 @@
+{
+ "name": "pair2",
+ "kind": "pair",
+ "summary": {
+  "pair2.1.mp3": {
+   "mean_place": 1,
+   "picked": 2
+  },
+  "pair2.2.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "pick": "pair2.1.mp3",
+   "order": [
+    "pair2.1.mp3",
+    "pair2.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "B sounds older, soft and almost paternal. The measured pauses and breathy, rounded vowels lack Danny’s restless, self-amused swagger."
+  },
+  {
+   "pick": "pair2.1.mp3",
+   "order": [
+    "pair2.1.mp3",
+    "pair2.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "A sounds older, softer and more measured, with a breathy, almost paternal cadence rather than a young chancer’s restless swagger."
+  }
+ ],
+ "usd": 0.0174,
+ "usd_all": 0.933,
+ "cap": 3.0
+}
