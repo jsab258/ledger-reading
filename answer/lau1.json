@@ -1,0 +1,99 @@
+{
+ "name": "lau1",
+ "kind": "order",
+ "summary": {
+  "lau1.1.mp3": {
+   "mean_place": 3.25,
+   "picked": 0,
+   "years": 34.5
+  },
+  "lau1.2.mp3": {
+   "mean_place": 2.25,
+   "picked": 0,
+   "years": 32.0
+  },
+  "lau1.3.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 30.5
+  },
+  "lau1.4.mp3": {
+   "mean_place": 2.5,
+   "picked": 0,
+   "years": 32.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "lau1.3.mp3",
+    "lau1.4.mp3",
+    "lau1.2.mp3",
+    "lau1.1.mp3"
+   ],
+   "years": {
+    "lau1.1.mp3": 36,
+    "lau1.2.mp3": 33,
+    "lau1.3.mp3": 30,
+    "lau1.4.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, measured and polite. Needs stronger Humber vowels, smoker’s rasp, louder restless energy and laughter spilling into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "lau1.4.mp3",
+    "lau1.3.mp3",
+    "lau1.2.mp3",
+    "lau1.1.mp3"
+   ],
+   "years": {
+    "lau1.2.mp3": 34,
+    "lau1.3.mp3": 31,
+    "lau1.4.mp3": 30,
+    "lau1.1.mp3": 35
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polite and southern. Needs a stronger Grimsby accent, more smoker’s rasp, louder swagger, less measured phrasing and spontaneous laughter spilling into speech."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "lau1.2.mp3",
+    "lau1.1.mp3",
+    "lau1.4.mp3",
+    "lau1.3.mp3"
+   ],
+   "years": {
+    "lau1.3.mp3": 34,
+    "lau1.4.mp3": 33,
+    "lau1.1.mp3": 31,
+    "lau1.2.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too southern, clean and measured. Smooth the abrupt vocal weight change on ‘Nobody’; add smoker’s rasp and let laughter spill into speech."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "lau1.3.mp3",
+    "lau1.2.mp3",
+    "lau1.1.mp3",
+    "lau1.4.mp3"
+   ],
+   "years": {
+    "lau1.4.mp3": 36,
+    "lau1.1.mp3": 34,
+    "lau1.2.mp3": 31,
+    "lau1.3.mp3": 29
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, polite and southern. Needs more Humber vowels, smoky rasp, restless acceleration and laughter spilling naturally into the words."
+  }
+ ],
+ "usd": 0.0987,
+ "usd_all": 1.136,
+ "cap": 3.0
+}
