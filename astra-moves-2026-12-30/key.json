@@ -1,0 +1,161 @@
+{
+ "m01": {
+  "name": "smoke",
+  "his": "ok",
+  "fault": null
+ },
+ "m02": {
+  "name": "p1",
+  "his": "B",
+  "ways": [
+   "B",
+   "A"
+  ],
+  "fault": null
+ },
+ "m03": {
+  "name": "bribe",
+  "his": "bad",
+  "fault": null
+ },
+ "m04": {
+  "name": "walk",
+  "his": "ok",
+  "fault": null
+ },
+ "m05": {
+  "name": "p2",
+  "his": "B",
+  "ways": [
+   "A",
+   "B"
+  ],
+  "fault": "left foot stays stuck for too long while he turns"
+ },
+ "m06": {
+  "name": "k06",
+  "his": "bad",
+  "fault": null
+ },
+ "m07": {
+  "name": "crate",
+  "his": "ok",
+  "fault": null
+ },
+ "m08": {
+  "name": "keys",
+  "his": "bad",
+  "fault": null
+ },
+ "m09": {
+  "name": "p3",
+  "his": "B",
+  "ways": [
+   "C",
+   "B",
+   "A"
+  ],
+  "fault": "legs spread out in a weird way"
+ },
+ "m10": {
+  "name": "k01",
+  "his": "ok",
+  "fault": "his hands melt into the thighs"
+ },
+ "m11": {
+  "name": "envelope",
+  "his": "bad",
+  "fault": null
+ },
+ "m12": {
+  "name": "p4",
+  "his": "BC",
+  "ways": [
+   "A",
+   "C",
+   "B"
+  ],
+  "fault": null
+ },
+ "m13": {
+  "name": "run",
+  "his": "ok",
+  "fault": null
+ },
+ "m14": {
+  "name": "up2",
+  "his": "bad",
+  "fault": null
+ },
+ "m15": {
+  "name": "k08",
+  "his": "ok",
+  "fault": "he looks up too high"
+ },
+ "m16": {
+  "name": "p5",
+  "his": "B",
+  "ways": [
+   "B",
+   "A"
+  ],
+  "fault": null
+ },
+ "m17": {
+  "name": "box2",
+  "his": "bad",
+  "fault": null
+ },
+ "m18": {
+  "name": "k02",
+  "his": null,
+  "fault": "seems to push off his thighs without touching them"
+ },
+ "m19": {
+  "name": "p1r",
+  "his": "B",
+  "ways": [
+   "A",
+   "B"
+  ],
+  "fault": null
+ },
+ "m20": {
+  "name": "p2r",
+  "his": "B",
+  "ways": [
+   "B",
+   "A"
+  ],
+  "fault": "left foot stays stuck for too long while he turns"
+ },
+ "m21": {
+  "name": "p3r",
+  "his": "B",
+  "ways": [
+   "A",
+   "B",
+   "C"
+  ],
+  "fault": "legs spread out in a weird way"
+ },
+ "m22": {
+  "name": "p4r",
+  "his": "BC",
+  "ways": [
+   "B",
+   "C",
+   "A"
+  ],
+  "fault": null
+ },
+ "m23": {
+  "name": "p5r",
+  "his": "B",
+  "ways": [
+   "A",
+   "B"
+  ],
+  "fault": null
+ }
+}

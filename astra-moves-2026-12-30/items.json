@@ -1,0 +1,163 @@
+[
+ {
+  "id": "m01",
+  "kind": "verdict",
+  "film": "m01.mp4",
+  "what": "a man leans on a rail and smokes: first from a distance, then from near",
+  "note": ""
+ },
+ {
+  "id": "m02",
+  "kind": "pick",
+  "film": "m02.mp4",
+  "what": "a man sits down on a chair",
+  "ways": 2
+ },
+ {
+  "id": "m03",
+  "kind": "verdict",
+  "film": "m03.mp4",
+  "what": "one man hands another something small",
+  "note": ""
+ },
+ {
+  "id": "m04",
+  "kind": "verdict",
+  "film": "m04.mp4",
+  "what": "a man walks (camera goes along, at the end he turns)",
+  "note": ""
+ },
+ {
+  "id": "m05",
+  "kind": "pick",
+  "film": "m05.mp4",
+  "what": "a man gets up from a chair and turns away",
+  "ways": 2
+ },
+ {
+  "id": "m06",
+  "kind": "verdict",
+  "film": "m06.mp4",
+  "what": "a man picks up a box and carries it away",
+  "note": "The box itself is not drawn on purpose."
+ },
+ {
+  "id": "m07",
+  "kind": "verdict",
+  "film": "m07.mp4",
+  "what": "a man walks up, lifts a crate, turns and carries it",
+  "note": ""
+ },
+ {
+  "id": "m08",
+  "kind": "verdict",
+  "film": "m08.mp4",
+  "what": "one man takes keys out of another man's coat",
+  "note": "The coat is not drawn on purpose."
+ },
+ {
+  "id": "m09",
+  "kind": "pick",
+  "film": "m09.mp4",
+  "what": "a man picks up a box, stands up and walks off with it",
+  "ways": 3
+ },
+ {
+  "id": "m10",
+  "kind": "verdict",
+  "film": "m10.mp4",
+  "what": "a man sits down",
+  "note": "The chair is not drawn on purpose."
+ },
+ {
+  "id": "m11",
+  "kind": "verdict",
+  "film": "m11.mp4",
+  "what": "one man gives another an envelope: first from a distance, then from near",
+  "note": ""
+ },
+ {
+  "id": "m12",
+  "kind": "pick",
+  "film": "m12.mp4",
+  "what": "one man pulls another up out of a chair",
+  "ways": 3
+ },
+ {
+  "id": "m13",
+  "kind": "verdict",
+  "film": "m13.mp4",
+  "what": "a man goes from walking into running (camera goes along)",
+  "note": ""
+ },
+ {
+  "id": "m14",
+  "kind": "verdict",
+  "film": "m14.mp4",
+  "what": "one man helps another up from the ground",
+  "note": ""
+ },
+ {
+  "id": "m15",
+  "kind": "verdict",
+  "film": "m15.mp4",
+  "what": "a man walks and looks over his shoulder",
+  "note": ""
+ },
+ {
+  "id": "m16",
+  "kind": "pick",
+  "film": "m16.mp4",
+  "what": "one man holds another from behind, a forearm across the throat (a scene in a crime game)",
+  "ways": 2
+ },
+ {
+  "id": "m17",
+  "kind": "verdict",
+  "film": "m17.mp4",
+  "what": "a man walks up, lifts a box and carries it",
+  "note": ""
+ },
+ {
+  "id": "m18",
+  "kind": "verdict",
+  "film": "m18.mp4",
+  "what": "a man gets up from a chair",
+  "note": "The chair is not drawn on purpose."
+ },
+ {
+  "id": "m19",
+  "kind": "pick",
+  "film": "m19.mp4",
+  "what": "a man sits down on a chair",
+  "ways": 2
+ },
+ {
+  "id": "m20",
+  "kind": "pick",
+  "film": "m20.mp4",
+  "what": "a man gets up from a chair and turns away",
+  "ways": 2
+ },
+ {
+  "id": "m21",
+  "kind": "pick",
+  "film": "m21.mp4",
+  "what": "a man picks up a box, stands up and walks off with it",
+  "ways": 3
+ },
+ {
+  "id": "m22",
+  "kind": "pick",
+  "film": "m22.mp4",
+  "what": "one man pulls another up out of a chair",
+  "ways": 3
+ },
+ {
+  "id": "m23",
+  "kind": "pick",
+  "film": "m23.mp4",
+  "what": "one man holds another from behind, a forearm across the throat (a scene in a crime game)",
+  "ways": 2
+ }
+]
