@@ -1,0 +1,99 @@
+{
+ "name": "dan1a",
+ "kind": "order",
+ "summary": {
+  "dan1a.1.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 39.0
+  },
+  "dan1a.2.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 33.0
+  },
+  "dan1a.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 32.5
+  },
+  "dan1a.4.mp3": {
+   "mean_place": 1.25,
+   "picked": 0,
+   "years": 28.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "dan1a.4.mp3",
+    "dan1a.2.mp3",
+    "dan1a.3.mp3",
+    "dan1a.1.mp3"
+   ],
+   "years": {
+    "dan1a.1.mp3": 39,
+    "dan1a.2.mp3": 34,
+    "dan1a.3.mp3": 31,
+    "dan1a.4.mp3": 28
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Needs Humber vowels, a smoker’s rasp, more explosive pace and audible laughter in the delivery. Remove intermittent hiss."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan1a.4.mp3",
+    "dan1a.3.mp3",
+    "dan1a.2.mp3",
+    "dan1a.1.mp3"
+   ],
+   "years": {
+    "dan1a.2.mp3": 36,
+    "dan1a.3.mp3": 32,
+    "dan1a.4.mp3": 28,
+    "dan1a.1.mp3": 38
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured, too polished, not enough Humber accent. Needs more forward energy, smoker’s rasp and laughter in the delivery. Remove intermittent hiss."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan1a.4.mp3",
+    "dan1a.2.mp3",
+    "dan1a.3.mp3",
+    "dan1a.1.mp3"
+   ],
+   "years": {
+    "dan1a.3.mp3": 34,
+    "dan1a.4.mp3": 28,
+    "dan1a.1.mp3": 39,
+    "dan1a.2.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too southern and measured. Needs Grimsby vowels, faster attacks, smoker’s rasp and a breathless laugh through his own jokes. Remove the static bursts."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan1a.2.mp3",
+    "dan1a.4.mp3",
+    "dan1a.3.mp3",
+    "dan1a.1.mp3"
+   ],
+   "years": {
+    "dan1a.4.mp3": 26,
+    "dan1a.1.mp3": 42,
+    "dan1a.2.mp3": 29,
+    "dan1a.3.mp3": 33
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured, clean and southern. Needs a Grimsby accent, faster attack, louder projection, smoker’s rasp and laughter spilling into the words."
+  }
+ ],
+ "usd": 0.1023,
+ "usd_all": 0.141,
+ "cap": 3.0
+}
