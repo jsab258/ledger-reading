@@ -1,0 +1,31 @@
+{
+ "id": "r2.a4",
+ "turn": 0,
+ "shown": [
+  "clips/028.mp3"
+ ],
+ "answer": {
+  "pick": "A bit too young",
+  "years": 47,
+  "why": "Mature resonance, but too smooth and lightly breathed to suggest a worn-down man of 58."
+ },
+ "usage": {
+  "input_tokens": 474,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 67,
+  "output_tokens_details": {
+   "reasoning_tokens": 26
+  },
+  "total_tokens": 541
+ },
+ "seconds": 4.2,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

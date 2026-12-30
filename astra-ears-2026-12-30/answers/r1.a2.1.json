@@ -1,0 +1,37 @@
+{
+ "id": "r1.a2",
+ "turn": 1,
+ "shown": [
+  "clips/005.mp3",
+  "clips/006.mp3",
+  "clips/004.mp3"
+ ],
+ "answer": {
+  "pick": "clips/004.mp3",
+  "order": [
+   "clips/004.mp3",
+   "clips/005.mp3",
+   "clips/006.mp3"
+  ],
+  "why": "C has more vocal grain, believable weariness and natural conversational timing. B sounds overly deliberate."
+ },
+ "usage": {
+  "input_tokens": 453,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 67,
+  "output_tokens_details": {
+   "reasoning_tokens": 25
+  },
+  "total_tokens": 520
+ },
+ "seconds": 3.7,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

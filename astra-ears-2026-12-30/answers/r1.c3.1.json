@@ -1,0 +1,35 @@
+{
+ "id": "r1.c3",
+ "turn": 1,
+ "shown": [
+  "clips/024.mp3",
+  "clips/023.mp3"
+ ],
+ "answer": {
+  "pick": "clips/024.mp3",
+  "order": [
+   "clips/024.mp3",
+   "clips/023.mp3"
+  ],
+  "why": "A has natural breath, vocal weight and expressive timing; B sounds flatter and more synthetic."
+ },
+ "usage": {
+  "input_tokens": 292,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 63,
+  "output_tokens_details": {
+   "reasoning_tokens": 24
+  },
+  "total_tokens": 355
+ },
+ "seconds": 2.8,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

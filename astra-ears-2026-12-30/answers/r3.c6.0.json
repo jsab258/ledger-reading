@@ -1,0 +1,35 @@
+{
+ "id": "r3.c6",
+ "turn": 0,
+ "shown": [
+  "clips/045.mp3",
+  "clips/044.mp3"
+ ],
+ "answer": {
+  "pick": "clips/044.mp3",
+  "order": [
+   "clips/044.mp3",
+   "clips/045.mp3"
+  ],
+  "why": "B has natural conversational rhythm, subtle breathiness and believable age. A sounds unnaturally segmented."
+ },
+ "usage": {
+  "input_tokens": 362,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 55,
+  "output_tokens_details": {
+   "reasoning_tokens": 14
+  },
+  "total_tokens": 417
+ },
+ "seconds": 3.1,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

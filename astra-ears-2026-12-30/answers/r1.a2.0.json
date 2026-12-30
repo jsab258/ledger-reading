@@ -1,0 +1,37 @@
+{
+ "id": "r1.a2",
+ "turn": 0,
+ "shown": [
+  "clips/004.mp3",
+  "clips/006.mp3",
+  "clips/005.mp3"
+ ],
+ "answer": {
+  "pick": "clips/004.mp3",
+  "order": [
+   "clips/004.mp3",
+   "clips/005.mp3",
+   "clips/006.mp3"
+  ],
+  "why": "A has believable weight and conversational rhythm. C sounds younger; B feels unnaturally stretched."
+ },
+ "usage": {
+  "input_tokens": 453,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 99,
+  "output_tokens_details": {
+   "reasoning_tokens": 57
+  },
+  "total_tokens": 552
+ },
+ "seconds": 4.5,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

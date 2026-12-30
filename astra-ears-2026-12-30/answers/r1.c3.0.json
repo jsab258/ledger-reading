@@ -1,0 +1,35 @@
+{
+ "id": "r1.c3",
+ "turn": 0,
+ "shown": [
+  "clips/023.mp3",
+  "clips/024.mp3"
+ ],
+ "answer": {
+  "pick": "clips/024.mp3",
+  "order": [
+   "clips/024.mp3",
+   "clips/023.mp3"
+  ],
+  "why": "B has audible breath, natural pitch variation, and more expressive, believable storytelling rhythm."
+ },
+ "usage": {
+  "input_tokens": 292,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 57,
+  "output_tokens_details": {
+   "reasoning_tokens": 19
+  },
+  "total_tokens": 349
+ },
+ "seconds": 3.2,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "r1.c1",
+ "turn": 0,
+ "shown": [
+  "clips/020.mp3",
+  "clips/019.mp3"
+ ],
+ "answer": {
+  "pick": "clips/020.mp3",
+  "order": [
+   "clips/020.mp3",
+   "clips/019.mp3"
+  ],
+  "why": "Audible breathing, subtle pitch changes and thoughtful pauses make A sound more naturally human."
+ },
+ "usage": {
+  "input_tokens": 350,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 55,
+  "output_tokens_details": {
+   "reasoning_tokens": 17
+  },
+  "total_tokens": 405
+ },
+ "seconds": 3.3,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

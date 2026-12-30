@@ -1,0 +1,37 @@
+{
+ "id": "r1.b2",
+ "turn": 0,
+ "shown": [
+  "clips/018.mp3",
+  "clips/017.mp3",
+  "clips/016.mp3"
+ ],
+ "answer": {
+  "pick": "clips/018.mp3",
+  "order": [
+   "clips/018.mp3",
+   "clips/016.mp3",
+   "clips/017.mp3"
+  ],
+  "why": "A slips “boss” naturally into the sentence; C overemphasises it, B sounds painfully segmented."
+ },
+ "usage": {
+  "input_tokens": 520,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 95,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 615
+ },
+ "seconds": 4.1,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

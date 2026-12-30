@@ -1,0 +1,31 @@
+{
+ "id": "r2.a5",
+ "turn": 1,
+ "shown": [
+  "clips/029.mp3"
+ ],
+ "answer": {
+  "pick": "Yes, 58",
+  "years": 57,
+  "why": "Low, mature resonance with slight grain and tiredness, but still plenty of vocal strength."
+ },
+ "usage": {
+  "input_tokens": 486,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 71,
+  "output_tokens_details": {
+   "reasoning_tokens": 32
+  },
+  "total_tokens": 557
+ },
+ "seconds": 3.9,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

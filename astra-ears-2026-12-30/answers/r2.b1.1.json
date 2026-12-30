@@ -1,0 +1,41 @@
+{
+ "id": "r2.b1",
+ "turn": 1,
+ "shown": [
+  "clips/029.mp3",
+  "clips/026.mp3",
+  "clips/025.mp3",
+  "clips/027.mp3",
+  "clips/028.mp3"
+ ],
+ "answer": {
+  "pick": "clips/027.mp3",
+  "order": [
+   "clips/027.mp3",
+   "clips/025.mp3",
+   "clips/029.mp3",
+   "clips/026.mp3",
+   "clips/028.mp3"
+  ],
+  "why": "D has the weight, weathered grain, northern vowels and unforced pauses of a tired docker."
+ },
+ "usage": {
+  "input_tokens": 1610,
+  "input_tokens_details": {
+   "cache_write_tokens": 1607,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 1607
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 94,
+  "output_tokens_details": {
+   "reasoning_tokens": 47
+  },
+  "total_tokens": 1704
+ },
+ "seconds": 3.9,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

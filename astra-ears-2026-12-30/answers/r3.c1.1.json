@@ -1,0 +1,35 @@
+{
+ "id": "r3.c1",
+ "turn": 1,
+ "shown": [
+  "clips/035.mp3",
+  "clips/034.mp3"
+ ],
+ "answer": {
+  "pick": "clips/035.mp3",
+  "order": [
+   "clips/035.mp3",
+   "clips/034.mp3"
+  ],
+  "why": "A has natural conversational rhythm and emphasis; B sounds laboriously spaced and mechanically deliberate."
+ },
+ "usage": {
+  "input_tokens": 401,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 51,
+  "output_tokens_details": {
+   "reasoning_tokens": 13
+  },
+  "total_tokens": 452
+ },
+ "seconds": 2.8,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

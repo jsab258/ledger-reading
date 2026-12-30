@@ -1,0 +1,39 @@
+{
+ "id": "r3.a1",
+ "turn": 0,
+ "shown": [
+  "clips/033.mp3",
+  "clips/031.mp3",
+  "clips/032.mp3",
+  "clips/030.mp3"
+ ],
+ "answer": {
+  "pick": "clips/032.mp3",
+  "order": [
+   "clips/032.mp3",
+   "clips/033.mp3",
+   "clips/031.mp3",
+   "clips/030.mp3"
+  ],
+  "why": "C has convincing middle-aged weight, worn resonance, audible breath and naturally uneven timing."
+ },
+ "usage": {
+  "input_tokens": 1413,
+  "input_tokens_details": {
+   "cache_write_tokens": 1410,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 1410
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 113,
+  "output_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "total_tokens": 1526
+ },
+ "seconds": 4.6,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

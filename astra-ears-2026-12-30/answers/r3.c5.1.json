@@ -1,0 +1,35 @@
+{
+ "id": "r3.c5",
+ "turn": 1,
+ "shown": [
+  "clips/043.mp3",
+  "clips/042.mp3"
+ ],
+ "answer": {
+  "pick": "clips/042.mp3",
+  "order": [
+   "clips/042.mp3",
+   "clips/043.mp3"
+  ],
+  "why": "B has mature vocal weight, natural phrasing and believable pauses. A sounds mechanically spaced."
+ },
+ "usage": {
+  "input_tokens": 463,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 92,
+  "output_tokens_details": {
+   "reasoning_tokens": 53
+  },
+  "total_tokens": 555
+ },
+ "seconds": 4.9,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

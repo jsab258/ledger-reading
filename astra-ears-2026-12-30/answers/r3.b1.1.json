@@ -1,0 +1,31 @@
+{
+ "id": "r3.b1",
+ "turn": 1,
+ "shown": [
+  "clips/032.mp3"
+ ],
+ "answer": {
+  "pick": "Yes, 58",
+  "years": 59,
+  "why": "His deep, slightly gravelly voice has the breathy wear of a man nearing sixty."
+ },
+ "usage": {
+  "input_tokens": 524,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 97,
+  "output_tokens_details": {
+   "reasoning_tokens": 58
+  },
+  "total_tokens": 621
+ },
+ "seconds": 5.2,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

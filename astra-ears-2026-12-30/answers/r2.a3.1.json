@@ -1,0 +1,31 @@
+{
+ "id": "r2.a3",
+ "turn": 1,
+ "shown": [
+  "clips/027.mp3"
+ ],
+ "answer": {
+  "pick": "Yes, 58",
+  "years": 57,
+  "why": "Mature, slightly grainy resonance and measured delivery sound convincingly late fifties."
+ },
+ "usage": {
+  "input_tokens": 482,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 67,
+  "output_tokens_details": {
+   "reasoning_tokens": 28
+  },
+  "total_tokens": 549
+ },
+ "seconds": 3.8,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

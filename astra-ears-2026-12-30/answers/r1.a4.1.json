@@ -1,0 +1,37 @@
+{
+ "id": "r1.a4",
+ "turn": 1,
+ "shown": [
+  "clips/010.mp3",
+  "clips/011.mp3",
+  "clips/012.mp3"
+ ],
+ "answer": {
+  "pick": "clips/012.mp3",
+  "order": [
+   "clips/012.mp3",
+   "clips/010.mp3",
+   "clips/011.mp3"
+  ],
+  "why": "C has convincing vocal weight, natural pauses and a weary, conversational cadence."
+ },
+ "usage": {
+  "input_tokens": 485,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 67,
+  "output_tokens_details": {
+   "reasoning_tokens": 29
+  },
+  "total_tokens": 552
+ },
+ "seconds": 4.4,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

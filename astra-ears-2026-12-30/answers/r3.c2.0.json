@@ -1,0 +1,35 @@
+{
+ "id": "r3.c2",
+ "turn": 0,
+ "shown": [
+  "clips/036.mp3",
+  "clips/037.mp3"
+ ],
+ "answer": {
+  "pick": "clips/036.mp3",
+  "order": [
+   "clips/036.mp3",
+   "clips/037.mp3"
+  ],
+  "why": "A has more natural phrasing, mature vocal texture and convincing dry wit. B sounds laboured."
+ },
+ "usage": {
+  "input_tokens": 368,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 55,
+  "output_tokens_details": {
+   "reasoning_tokens": 14
+  },
+  "total_tokens": 423
+ },
+ "seconds": 2.7,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}

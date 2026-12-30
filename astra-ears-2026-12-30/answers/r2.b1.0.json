@@ -1,0 +1,41 @@
+{
+ "id": "r2.b1",
+ "turn": 0,
+ "shown": [
+  "clips/028.mp3",
+  "clips/027.mp3",
+  "clips/025.mp3",
+  "clips/026.mp3",
+  "clips/029.mp3"
+ ],
+ "answer": {
+  "pick": "clips/027.mp3",
+  "order": [
+   "clips/027.mp3",
+   "clips/025.mp3",
+   "clips/026.mp3",
+   "clips/029.mp3",
+   "clips/028.mp3"
+  ],
+  "why": "B has the weary weight, northern vowels and unforced pauses of an older working man."
+ },
+ "usage": {
+  "input_tokens": 1610,
+  "input_tokens_details": {
+   "cache_write_tokens": 1607,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 1607
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "total_tokens": 1763
+ },
+ "seconds": 5.7,
+ "model": "gpt-6.3-astra",
+ "effort": "high"
+}
