@@ -1,0 +1,99 @@
+{
+ "name": "src1",
+ "kind": "order",
+ "summary": {
+  "src1.1.mp3": {
+   "mean_place": 3.25,
+   "picked": 0,
+   "years": 32.5
+  },
+  "src1.2.mp3": {
+   "mean_place": 3.25,
+   "picked": 0,
+   "years": 30.5
+  },
+  "src1.3.mp3": {
+   "mean_place": 1,
+   "picked": 0,
+   "years": 27.5
+  },
+  "src1.4.mp3": {
+   "mean_place": 2.5,
+   "picked": 0,
+   "years": 31.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "src1.3.mp3",
+    "src1.4.mp3",
+    "src1.1.mp3",
+    "src1.2.mp3"
+   ],
+   "years": {
+    "src1.1.mp3": 35,
+    "src1.2.mp3": 32,
+    "src1.3.mp3": 27,
+    "src1.4.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and polite. Needs stronger Humber vowels, more smoker’s rasp, louder projection and restless momentum. Let the laughter spill into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "src1.3.mp3",
+    "src1.4.mp3",
+    "src1.1.mp3",
+    "src1.2.mp3"
+   ],
+   "years": {
+    "src1.2.mp3": 34,
+    "src1.3.mp3": 28,
+    "src1.4.mp3": 31,
+    "src1.1.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too southern and polite. Needs Grimsby vowels, louder projection, smoker’s rasp and restless pace. Let laughter spill into the words rather than interrupt them."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "src1.3.mp3",
+    "src1.4.mp3",
+    "src1.2.mp3",
+    "src1.1.mp3"
+   ],
+   "years": {
+    "src1.3.mp3": 28,
+    "src1.4.mp3": 32,
+    "src1.1.mp3": 33,
+    "src1.2.mp3": 29
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean, polite and southern. Needs Grimsby vowels, smoker's rasp, louder projection and laughs that spill into the words rather than interrupt them."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "src1.3.mp3",
+    "src1.2.mp3",
+    "src1.1.mp3",
+    "src1.4.mp3"
+   ],
+   "years": {
+    "src1.4.mp3": 35,
+    "src1.1.mp3": 32,
+    "src1.2.mp3": 29,
+    "src1.3.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Needs a stronger Humber accent, more wiry smoker’s rasp, louder attack and laughter that spills naturally into speech."
+  }
+ ],
+ "usd": 0.0999,
+ "usd_all": 1.528,
+ "cap": 3.0
+}
