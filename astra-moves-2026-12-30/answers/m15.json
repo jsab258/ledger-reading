@@ -1,0 +1,124 @@
+{
+ "id": "m15",
+ "answer": {
+  "verdict": "ok",
+  "sure": 4,
+  "faults": [
+   {
+    "start": 1.2,
+    "end": 3.3,
+    "body_part": "Head and neck",
+    "what": "Chin lifts too high; the second glance reads more upward than over the shoulder."
+   },
+   {
+    "start": 0.0,
+    "end": 4.4,
+    "body_part": "Hands and fingers",
+    "what": "Fingers stay rigidly spread throughout the arm swings instead of relaxing naturally."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 4.4,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 336,
+     "width": 448
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 2.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 122,
+     "width": 270,
+     "x": 180,
+     "y": 348
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.2,
+   "end_seconds": 4.4,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 122,
+     "width": 270,
+     "x": 180,
+     "y": 348
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 1.8,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 298,
+     "width": 160,
+     "x": 218,
+     "y": 24
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.8,
+   "end_seconds": 4.4,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 298,
+     "width": 160,
+     "x": 218,
+     "y": 24
+    },
+    "fps": 20.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 24046,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 677,
+  "output_tokens_details": {
+   "reasoning_tokens": 109
+  },
+  "total_tokens": 24723
+ },
+ "seconds": 21.9,
+ "model": "gpt-6.3-astra"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "m10",
+ "answer": {
+  "verdict": "ok",
+  "sure": 4,
+  "faults": [
+   {
+    "start": 2.7,
+    "end": 4.5,
+    "body_part": "left hand and thigh",
+    "what": "The palm sinks into the thigh as he reclines, leaving the fingers partially buried."
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 4.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 360,
+     "width": 480
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.2,
+   "end_seconds": 2.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 445,
+     "width": 210,
+     "x": 170,
+     "y": 15
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.5,
+   "end_seconds": 3.8,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 320,
+     "width": 235,
+     "x": 190,
+     "y": 130
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.45,
+   "end_seconds": 3.65,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 94,
+     "width": 106,
+     "x": 224,
+     "y": 240
+    },
+    "fps": 8.0,
+    "size": {
+     "height": 282,
+     "width": 318
+    }
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 22502,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 610,
+  "output_tokens_details": {
+   "reasoning_tokens": 160
+  },
+  "total_tokens": 23112
+ },
+ "seconds": 22.8,
+ "model": "gpt-6.3-astra"
+}

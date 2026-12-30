@@ -77,6 +77,13 @@
    "input_tokens": 188993,
    "output_tokens": 6277,
    "usd": 1.76
+  },
+  {
+   "date": "2026-12-30",
+   "what": "movement, does Astra judge like him, second part",
+   "input_tokens": 135134,
+   "output_tokens": 4304,
+   "usd": 1.26
   }
  ],
  "use_from_22_dec": "pictures, his word of 22 Dec 07:48; Astra no longer judges the AI tester's runs (Claude Opus 5.6 does)"
