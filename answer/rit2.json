@@ -1,0 +1,99 @@
+{
+ "name": "rit2",
+ "kind": "order",
+ "summary": {
+  "rit2.1.mp3": {
+   "mean_place": 1.75,
+   "picked": 3,
+   "years": 56.5
+  },
+  "rit2.2.mp3": {
+   "mean_place": 2.5,
+   "picked": 0,
+   "years": 51.5
+  },
+  "rit2.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 51.5
+  },
+  "rit2.4.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 52.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "rit2.2.mp3",
+    "rit2.4.mp3",
+    "rit2.3.mp3",
+    "rit2.1.mp3"
+   ],
+   "years": {
+    "rit2.1.mp3": 59,
+    "rit2.2.mp3": 49,
+    "rit2.3.mp3": 48,
+    "rit2.4.mp3": 49
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too light and clipped. Give the lower register more grain, leave breathing room after ‘two’, and smooth the conspicuous changes in vocal weight."
+  },
+  {
+   "pick": "rit2.1.mp3",
+   "order": [
+    "rit2.1.mp3",
+    "rit2.3.mp3",
+    "rit2.2.mp3",
+    "rit2.4.mp3"
+   ],
+   "years": {
+    "rit2.2.mp3": 58,
+    "rit2.3.mp3": 57,
+    "rit2.4.mp3": 58,
+    "rit2.1.mp3": 54
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Remove the repeated sharp breath noises, tighten the pause after ‘two’, and give the voice more low-mid weight and less melodic sweetness."
+  },
+  {
+   "pick": "rit2.1.mp3",
+   "order": [
+    "rit2.1.mp3",
+    "rit2.4.mp3",
+    "rit2.2.mp3",
+    "rit2.3.mp3"
+   ],
+   "years": {
+    "rit2.3.mp3": 49,
+    "rit2.4.mp3": 53,
+    "rit2.1.mp3": 56,
+    "rit2.2.mp3": 50
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Two conspicuously similar inhalations, slightly overlong pauses, and a soft, lilting delivery. Needs more chest resonance, grain and northern bite."
+  },
+  {
+   "pick": "rit2.1.mp3",
+   "order": [
+    "rit2.1.mp3",
+    "rit2.3.mp3",
+    "rit2.2.mp3",
+    "rit2.4.mp3"
+   ],
+   "years": {
+    "rit2.4.mp3": 52,
+    "rit2.1.mp3": 57,
+    "rit2.2.mp3": 53,
+    "rit2.3.mp3": 54
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Remove the conspicuously repeated inhalations. Reduce the melodic lifts and airy endings; retain more low chest resonance, dry grain and northern vowels."
+  }
+ ],
+ "usd": 0.1089,
+ "usd_all": 1.75,
+ "cap": 3.0
+}
