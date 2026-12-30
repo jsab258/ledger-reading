@@ -1,0 +1,62 @@
+{
+ "name": "room1",
+ "kind": "room",
+ "summary": {
+  "room1.1.mp3": {
+   "mean_place": 4,
+   "picked": 0
+  },
+  "room1.2.mp3": {
+   "mean_place": 2.5,
+   "picked": 0
+  },
+  "room1.3.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  },
+  "room1.4.mp3": {
+   "mean_place": 3,
+   "picked": 0
+  },
+  "room1.5.mp3": {
+   "mean_place": 3.5,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "same": false,
+   "falls_out": [
+    "room1.2.mp3",
+    "room1.5.mp3"
+   ],
+   "order": [
+    "room1.3.mp3",
+    "room1.4.mp3",
+    "room1.1.mp3",
+    "room1.2.mp3",
+    "room1.5.mp3"
+   ],
+   "why": "C, D and A share a slightly distant, grainy, boxy sound. B and E sound closer, clearer, drier and more evenly finished."
+  },
+  {
+   "same": false,
+   "falls_out": [
+    "room1.3.mp3",
+    "room1.4.mp3",
+    "room1.1.mp3"
+   ],
+   "order": [
+    "room1.2.mp3",
+    "room1.5.mp3",
+    "room1.3.mp3",
+    "room1.4.mp3",
+    "room1.1.mp3"
+   ],
+   "why": "A and D share a clear, dry presence. B sounds thinner and noisier, C more distant and uneven, E markedly muffled and boomy."
+  }
+ ],
+ "usd": 0.0406,
+ "usd_all": 0.61,
+ "cap": 3.0
+}
