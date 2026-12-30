@@ -1,0 +1,99 @@
+{
+ "name": "rit1",
+ "kind": "order",
+ "summary": {
+  "rit1.1.mp3": {
+   "mean_place": 1.75,
+   "picked": 2,
+   "years": 56.5
+  },
+  "rit1.2.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 52.0
+  },
+  "rit1.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 50.0
+  },
+  "rit1.4.mp3": {
+   "mean_place": 1.5,
+   "picked": 2,
+   "years": 55.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "rit1.1.mp3",
+   "order": [
+    "rit1.1.mp3",
+    "rit1.4.mp3",
+    "rit1.3.mp3",
+    "rit1.2.mp3"
+   ],
+   "years": {
+    "rit1.1.mp3": 58,
+    "rit1.2.mp3": 49,
+    "rit1.3.mp3": 47,
+    "rit1.4.mp3": 53
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Identical sharp breaths recur after 'two' and 'that way'. Vary the breaths, shorten the first pause, and smooth the abrupt changes in vocal weight."
+  },
+  {
+   "pick": "rit1.4.mp3",
+   "order": [
+    "rit1.4.mp3",
+    "rit1.3.mp3",
+    "rit1.1.mp3",
+    "rit1.2.mp3"
+   ],
+   "years": {
+    "rit1.2.mp3": 61,
+    "rit1.3.mp3": 58,
+    "rit1.4.mp3": 55,
+    "rit1.1.mp3": 53
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Voice colour shifts between sentences. Preserve the low husky register, restore natural breaths and give the dry punchlines a little more space."
+  },
+  {
+   "pick": "rit1.4.mp3",
+   "order": [
+    "rit1.4.mp3",
+    "rit1.1.mp3",
+    "rit1.3.mp3",
+    "rit1.2.mp3"
+   ],
+   "years": {
+    "rit1.3.mp3": 51,
+    "rit1.4.mp3": 55,
+    "rit1.1.mp3": 58,
+    "rit1.2.mp3": 53
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "The vocal weight shifts between sentences. Keep the lower, grainier register consistent and allow a longer, more natural breath after “two.”"
+  },
+  {
+   "pick": "rit1.1.mp3",
+   "order": [
+    "rit1.1.mp3",
+    "rit1.4.mp3",
+    "rit1.3.mp3",
+    "rit1.2.mp3"
+   ],
+   "years": {
+    "rit1.4.mp3": 58,
+    "rit1.1.mp3": 55,
+    "rit1.2.mp3": 51,
+    "rit1.3.mp3": 49
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Remove the repeated breath clicks, tighten the long pauses and tame the lilting pitch. She needs more chest weight and a drier, huskier edge."
+  }
+ ],
+ "usd": 0.113,
+ "usd_all": 1.641,
+ "cap": 3.0
+}
