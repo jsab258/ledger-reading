@@ -1,0 +1,99 @@
+{
+ "name": "dan4b",
+ "kind": "order",
+ "summary": {
+  "dan4b.1.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 35.0
+  },
+  "dan4b.2.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 37.0
+  },
+  "dan4b.3.mp3": {
+   "mean_place": 1.75,
+   "picked": 0,
+   "years": 34.5
+  },
+  "dan4b.4.mp3": {
+   "mean_place": 1.25,
+   "picked": 0,
+   "years": 34.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "dan4b.4.mp3",
+    "dan4b.3.mp3",
+    "dan4b.1.mp3",
+    "dan4b.2.mp3"
+   ],
+   "years": {
+    "dan4b.1.mp3": 36,
+    "dan4b.2.mp3": 35,
+    "dan4b.3.mp3": 31,
+    "dan4b.4.mp3": 33
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too mature, smooth and measured. Needs sharper Humber vowels, smoker’s rasp, more restless pitch movement and laughter that spills naturally into speech."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan4b.4.mp3",
+    "dan4b.3.mp3",
+    "dan4b.1.mp3",
+    "dan4b.2.mp3"
+   ],
+   "years": {
+    "dan4b.2.mp3": 36,
+    "dan4b.3.mp3": 34,
+    "dan4b.4.mp3": 32,
+    "dan4b.1.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too measured, clean and middle-class. Needs stronger Grimsby vowels, wirier smoker’s rasp, faster changes of pitch and laughter spilling into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan4b.4.mp3",
+    "dan4b.3.mp3",
+    "dan4b.1.mp3",
+    "dan4b.2.mp3"
+   ],
+   "years": {
+    "dan4b.3.mp3": 39,
+    "dan4b.4.mp3": 36,
+    "dan4b.1.mp3": 34,
+    "dan4b.2.mp3": 38
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too mature, smooth and measured. Needs a stronger Humber accent, younger wiry energy, smoker’s rasp, louder projection and more spontaneous laughter."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan4b.3.mp3",
+    "dan4b.4.mp3",
+    "dan4b.1.mp3",
+    "dan4b.2.mp3"
+   ],
+   "years": {
+    "dan4b.4.mp3": 38,
+    "dan4b.1.mp3": 36,
+    "dan4b.2.mp3": 39,
+    "dan4b.3.mp3": 35
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too mature, polite and clean. Shorten the mechanical laughter, sharpen the Grimsby vowels, add smoker’s rasp and push the pace and volume."
+  }
+ ],
+ "usd": 0.0923,
+ "usd_all": 0.898,
+ "cap": 3.0
+}
