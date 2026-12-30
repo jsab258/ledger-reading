@@ -1,0 +1,156 @@
+{
+ "r1.a1": {
+  "his": "clips/003.mp3",
+  "what": {
+   "clips/001.mp3": "big",
+   "clips/002.mp3": "game",
+   "clips/003.mp3": "small"
+  }
+ },
+ "r1.a2": {
+  "his": "clips/005.mp3",
+  "what": {
+   "clips/004.mp3": "small",
+   "clips/005.mp3": "big",
+   "clips/006.mp3": "game"
+  }
+ },
+ "r1.a3": {
+  "his": "clips/007.mp3",
+  "what": {
+   "clips/007.mp3": "big",
+   "clips/008.mp3": "small",
+   "clips/009.mp3": "game"
+  }
+ },
+ "r1.a4": {
+  "his": "clips/011.mp3",
+  "what": {
+   "clips/010.mp3": "game",
+   "clips/011.mp3": "big",
+   "clips/012.mp3": "small"
+  }
+ },
+ "r1.b1": {
+  "his": "clips/014.mp3",
+  "what": {
+   "clips/013.mp3": "game",
+   "clips/014.mp3": "small",
+   "clips/015.mp3": "big"
+  }
+ },
+ "r1.b2": {
+  "his": "clips/018.mp3",
+  "what": {
+   "clips/016.mp3": "small",
+   "clips/017.mp3": "game",
+   "clips/018.mp3": "big"
+  }
+ },
+ "r1.c1": {
+  "his": "clips/020.mp3",
+  "what": {
+   "clips/019.mp3": "big",
+   "clips/020.mp3": "reader"
+  }
+ },
+ "r1.c2": {
+  "his": "clips/021.mp3",
+  "what": {
+   "clips/021.mp3": "reader",
+   "clips/022.mp3": "big"
+  }
+ },
+ "r1.c3": {
+  "his": "clips/024.mp3",
+  "what": {
+   "clips/023.mp3": "big",
+   "clips/024.mp3": "reader"
+  }
+ },
+ "r2.a1": {
+  "his": "A bit too young",
+  "what": "older"
+ },
+ "r2.a2": {
+  "his": "A bit too young",
+  "what": "round1"
+ },
+ "r2.a3": {
+  "his": "A bit too young",
+  "what": "older2"
+ },
+ "r2.a4": {
+  "his": "Much too young",
+  "what": "north"
+ },
+ "r2.a5": {
+  "his": "A bit too young",
+  "what": "mixed"
+ },
+ "r2.b1": {
+  "his": "clips/029.mp3",
+  "what": {
+   "clips/025.mp3": "older",
+   "clips/026.mp3": "round1",
+   "clips/027.mp3": "older2",
+   "clips/028.mp3": "north",
+   "clips/029.mp3": "mixed"
+  }
+ },
+ "r3.a1": {
+  "his": "clips/032.mp3",
+  "what": {
+   "clips/030.mp3": "mixed",
+   "clips/031.mp3": "older",
+   "clips/032.mp3": "worn",
+   "clips/033.mp3": "heavy2"
+  }
+ },
+ "r3.b1": {
+  "his": "Yes, 58",
+  "what": "worn"
+ },
+ "r3.c1": {
+  "his": "clips/035.mp3",
+  "what": {
+   "clips/034.mp3": "game",
+   "clips/035.mp3": "ours"
+  }
+ },
+ "r3.c2": {
+  "his": null,
+  "what": {
+   "clips/036.mp3": "ours",
+   "clips/037.mp3": "game"
+  }
+ },
+ "r3.c3": {
+  "his": "clips/039.mp3",
+  "what": {
+   "clips/038.mp3": "game",
+   "clips/039.mp3": "ours"
+  }
+ },
+ "r3.c4": {
+  "his": "clips/041.mp3",
+  "what": {
+   "clips/040.mp3": "game",
+   "clips/041.mp3": "ours"
+  }
+ },
+ "r3.c5": {
+  "his": "none",
+  "what": {
+   "clips/042.mp3": "ours",
+   "clips/043.mp3": "game"
+  }
+ },
+ "r3.c6": {
+  "his": "clips/044.mp3",
+  "what": {
+   "clips/044.mp3": "ours",
+   "clips/045.mp3": "game"
+  }
+ }
+}

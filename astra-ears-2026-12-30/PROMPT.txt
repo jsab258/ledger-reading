@@ -1,0 +1,6 @@
+A small paid test, about ten minutes, nothing to build. In this repository (ledger-reading) open the folder astra-ears-2026-12-30 and read README.md. Then:
+1. python3 astra-trial-2026-12-21/tools/check_openai.py. If it does not print "openai ok", stop and say so in one line. Never look for, read or print a key.
+2. In astra-ears-2026-12-30: python3 astra_ears.py, then python3 score.py. The first stops itself at US$0.95: do not raise the cap, do not change questions, clips, effort or marks. Only if the API refuses the shape of the request, mend that part of astra_ears.py after reading developers.openai.com/api/docs/guides/audio-understanding, and say what you changed.
+3. Add a line for the cost to astra-judge/SPEND.json ("runs" list, same shape as the others, "what": "voices, does Astra hear like him").
+4. Commit answers/, RESULT.md and SPEND.json and push to main of this repository. Nothing else goes anywhere.
+Nobody answers questions; decide yourself. End with the table of RESULT.md.

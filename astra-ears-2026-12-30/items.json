@@ -1,0 +1,313 @@
+[
+ {
+  "id": "r1.a1",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it.",
+  "question": "Which one sounds most like a man talking to you?",
+  "none": "All the same to me",
+  "clips": [
+   "clips/001.mp3",
+   "clips/002.mp3",
+   "clips/003.mp3"
+  ]
+ },
+ {
+  "id": "r1.a2",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "You sold it. I'd four pound paid on that.",
+  "question": "Which one sounds most like a man talking to you?",
+  "none": "All the same to me",
+  "clips": [
+   "clips/004.mp3",
+   "clips/006.mp3",
+   "clips/005.mp3"
+  ]
+ },
+ {
+  "id": "r2.a2",
+  "kind": "age",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Does he sound 58?",
+  "options": [
+   "Much too young",
+   "A bit too young",
+   "Yes, 58",
+   "Too old"
+  ],
+  "clips": [
+   "clips/026.mp3"
+  ]
+ },
+ {
+  "id": "r3.b1",
+  "kind": "age",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Does he sound 58?",
+  "options": [
+   "Much too young",
+   "A bit too young",
+   "Yes, 58",
+   "Too old"
+  ],
+  "clips": [
+   "clips/032.mp3"
+  ]
+ },
+ {
+  "id": "r3.c4",
+  "kind": "pick",
+  "who": "Constable Haigh, a man of 45, a policeman in a British port town",
+  "words": "I'll put that down as well. It doesn't take anything off. Hands.",
+  "question": "The same words, two voices. Which one sounds more like a real person?",
+  "none": "Neither",
+  "clips": [
+   "clips/041.mp3",
+   "clips/040.mp3"
+  ]
+ },
+ {
+  "id": "r2.a3",
+  "kind": "age",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Does he sound 58?",
+  "options": [
+   "Much too young",
+   "A bit too young",
+   "Yes, 58",
+   "Too old"
+  ],
+  "clips": [
+   "clips/027.mp3"
+  ]
+ },
+ {
+  "id": "r1.a3",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "You've no need to talk like that to me.",
+  "question": "Which one sounds most like a man talking to you?",
+  "none": "All the same to me",
+  "clips": [
+   "clips/008.mp3",
+   "clips/009.mp3",
+   "clips/007.mp3"
+  ]
+ },
+ {
+  "id": "r1.b1",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "There's blood on that hand, boss.",
+  "question": "Which one says the word “boss” right, the way a real person would?",
+  "none": "None of them",
+  "clips": [
+   "clips/015.mp3",
+   "clips/014.mp3",
+   "clips/013.mp3"
+  ]
+ },
+ {
+  "id": "r2.a5",
+  "kind": "age",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Does he sound 58?",
+  "options": [
+   "Much too young",
+   "A bit too young",
+   "Yes, 58",
+   "Too old"
+  ],
+  "clips": [
+   "clips/029.mp3"
+  ]
+ },
+ {
+  "id": "r3.c3",
+  "kind": "pick",
+  "who": "Ada, a woman of 78 in a British port town",
+  "words": "I was stood here when you did it. I've nothing else to tell you.",
+  "question": "The same words, two voices. Which one sounds more like a real person?",
+  "none": "Neither",
+  "clips": [
+   "clips/038.mp3",
+   "clips/039.mp3"
+  ]
+ },
+ {
+  "id": "r2.a1",
+  "kind": "age",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Does he sound 58?",
+  "options": [
+   "Much too young",
+   "A bit too young",
+   "Yes, 58",
+   "Too old"
+  ],
+  "clips": [
+   "clips/025.mp3"
+  ]
+ },
+ {
+  "id": "r1.c3",
+  "kind": "pick",
+  "who": "a man reading from a story",
+  "words": "I searched this room carefully before lunch.",
+  "question": "Two men say the same words. Which one sounds more like a real person talking?",
+  "none": "Can't choose",
+  "clips": [
+   "clips/023.mp3",
+   "clips/024.mp3"
+  ]
+ },
+ {
+  "id": "r2.a4",
+  "kind": "age",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Does he sound 58?",
+  "options": [
+   "Much too young",
+   "A bit too young",
+   "Yes, 58",
+   "Too old"
+  ],
+  "clips": [
+   "clips/028.mp3"
+  ]
+ },
+ {
+  "id": "r3.c5",
+  "kind": "pick",
+  "who": "Rita, a woman of 56 who keeps a pawnshop in a British port town",
+  "words": "I've buried two. I opened because there were people wanted their coats back.",
+  "question": "The same words, two voices. Which one sounds more like a real person?",
+  "none": "Neither",
+  "clips": [
+   "clips/042.mp3",
+   "clips/043.mp3"
+  ]
+ },
+ {
+  "id": "r3.a1",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Which one sounds 58?",
+  "none": "None of them",
+  "clips": [
+   "clips/033.mp3",
+   "clips/031.mp3",
+   "clips/032.mp3",
+   "clips/030.mp3"
+  ]
+ },
+ {
+  "id": "r1.a4",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She went up in her hat. I said morning. She said it back.",
+  "question": "Which one sounds most like a man talking to you?",
+  "none": "All the same to me",
+  "clips": [
+   "clips/012.mp3",
+   "clips/011.mp3",
+   "clips/010.mp3"
+  ]
+ },
+ {
+  "id": "r3.c6",
+  "kind": "pick",
+  "who": "Ada, a woman of 78 in a British port town",
+  "words": "He said he'd a nephew. He was looking at his cup.",
+  "question": "The same words, two voices. Which one sounds more like a real person?",
+  "none": "Neither",
+  "clips": [
+   "clips/045.mp3",
+   "clips/044.mp3"
+  ]
+ },
+ {
+  "id": "r2.b1",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "She carries that bag like there's a bird in it. / You sold it. I'd four pound paid on that. / You've no need to talk like that to me. / She went up in her hat. I said morning. She said it back.",
+  "question": "Five men say the same lines. Which one is Ron?",
+  "none": "None of them",
+  "clips": [
+   "clips/028.mp3",
+   "clips/027.mp3",
+   "clips/025.mp3",
+   "clips/026.mp3",
+   "clips/029.mp3"
+  ]
+ },
+ {
+  "id": "r1.b2",
+  "kind": "pick",
+  "who": "Ron, a man of 58, a docker in Hull until 1989, big and heavy, a worn, tired voice",
+  "words": "I saw Darren Milner at Rita's window, boss, middle of the day.",
+  "question": "Which one says the word “boss” right, the way a real person would?",
+  "none": "None of them",
+  "clips": [
+   "clips/018.mp3",
+   "clips/017.mp3",
+   "clips/016.mp3"
+  ]
+ },
+ {
+  "id": "r1.c2",
+  "kind": "pick",
+  "who": "a man reading from a story",
+  "words": "That's just what I do mean to say.",
+  "question": "Two men say the same words. Which one sounds more like a real person talking?",
+  "none": "Can't choose",
+  "clips": [
+   "clips/022.mp3",
+   "clips/021.mp3"
+  ]
+ },
+ {
+  "id": "r3.c1",
+  "kind": "pick",
+  "who": "Constable Haigh, a man of 45, a policeman in a British port town",
+  "words": "The week before, sir, at that door. He said it was a cold one.",
+  "question": "The same words, two voices. Which one sounds more like a real person?",
+  "none": "Neither",
+  "clips": [
+   "clips/034.mp3",
+   "clips/035.mp3"
+  ]
+ },
+ {
+  "id": "r3.c2",
+  "kind": "pick",
+  "who": "Rita, a woman of 56 who keeps a pawnshop in a British port town",
+  "words": "He owes everybody the same amount. He's fair that way.",
+  "question": "The same words, two voices. Which one sounds more like a real person?",
+  "none": "Neither",
+  "clips": [
+   "clips/036.mp3",
+   "clips/037.mp3"
+  ]
+ },
+ {
+  "id": "r1.c1",
+  "kind": "pick",
+  "who": "a man reading from a story",
+  "words": "Oh, he mentioned his name, did he? That was imprudent.",
+  "question": "Two men say the same words. Which one sounds more like a real person talking?",
+  "none": "Can't choose",
+  "clips": [
+   "clips/020.mp3",
+   "clips/019.mp3"
+  ]
+ }
+]
