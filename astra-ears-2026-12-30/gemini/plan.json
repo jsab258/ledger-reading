@@ -1,0 +1,266 @@
+{
+ "0": {
+  "p01.mp3": {
+   "id": "r1.a1",
+   "clips": [
+    "clips/001.mp3",
+    "clips/002.mp3",
+    "clips/003.mp3"
+   ]
+  },
+  "p02.mp3": {
+   "id": "r1.a2",
+   "clips": [
+    "clips/004.mp3",
+    "clips/006.mp3",
+    "clips/005.mp3"
+   ]
+  },
+  "p03.mp3": {
+   "id": "r3.c4",
+   "clips": [
+    "clips/041.mp3",
+    "clips/040.mp3"
+   ]
+  },
+  "p04.mp3": {
+   "id": "r1.a3",
+   "clips": [
+    "clips/008.mp3",
+    "clips/009.mp3",
+    "clips/007.mp3"
+   ]
+  },
+  "p05.mp3": {
+   "id": "r1.b1",
+   "clips": [
+    "clips/015.mp3",
+    "clips/014.mp3",
+    "clips/013.mp3"
+   ]
+  },
+  "p06.mp3": {
+   "id": "r3.c3",
+   "clips": [
+    "clips/038.mp3",
+    "clips/039.mp3"
+   ]
+  },
+  "p07.mp3": {
+   "id": "r1.c3",
+   "clips": [
+    "clips/023.mp3",
+    "clips/024.mp3"
+   ]
+  },
+  "p08.mp3": {
+   "id": "r3.c5",
+   "clips": [
+    "clips/042.mp3",
+    "clips/043.mp3"
+   ]
+  },
+  "p09.mp3": {
+   "id": "r3.a1",
+   "clips": [
+    "clips/033.mp3",
+    "clips/031.mp3",
+    "clips/032.mp3",
+    "clips/030.mp3"
+   ]
+  },
+  "p10.mp3": {
+   "id": "r1.a4",
+   "clips": [
+    "clips/012.mp3",
+    "clips/011.mp3",
+    "clips/010.mp3"
+   ]
+  },
+  "p11.mp3": {
+   "id": "r3.c6",
+   "clips": [
+    "clips/045.mp3",
+    "clips/044.mp3"
+   ]
+  },
+  "p12.mp3": {
+   "id": "r2.b1",
+   "clips": [
+    "clips/028.mp3",
+    "clips/027.mp3",
+    "clips/025.mp3",
+    "clips/026.mp3",
+    "clips/029.mp3"
+   ]
+  },
+  "p13.mp3": {
+   "id": "r1.b2",
+   "clips": [
+    "clips/018.mp3",
+    "clips/017.mp3",
+    "clips/016.mp3"
+   ]
+  },
+  "p14.mp3": {
+   "id": "r1.c2",
+   "clips": [
+    "clips/022.mp3",
+    "clips/021.mp3"
+   ]
+  },
+  "p15.mp3": {
+   "id": "r3.c1",
+   "clips": [
+    "clips/034.mp3",
+    "clips/035.mp3"
+   ]
+  },
+  "p16.mp3": {
+   "id": "r3.c2",
+   "clips": [
+    "clips/036.mp3",
+    "clips/037.mp3"
+   ]
+  },
+  "p17.mp3": {
+   "id": "r1.c1",
+   "clips": [
+    "clips/020.mp3",
+    "clips/019.mp3"
+   ]
+  }
+ },
+ "1": {
+  "r01.mp3": {
+   "id": "r1.c1",
+   "clips": [
+    "clips/019.mp3",
+    "clips/020.mp3"
+   ]
+  },
+  "r02.mp3": {
+   "id": "r3.c2",
+   "clips": [
+    "clips/037.mp3",
+    "clips/036.mp3"
+   ]
+  },
+  "r03.mp3": {
+   "id": "r3.c1",
+   "clips": [
+    "clips/035.mp3",
+    "clips/034.mp3"
+   ]
+  },
+  "r04.mp3": {
+   "id": "r1.c2",
+   "clips": [
+    "clips/021.mp3",
+    "clips/022.mp3"
+   ]
+  },
+  "r05.mp3": {
+   "id": "r1.b2",
+   "clips": [
+    "clips/016.mp3",
+    "clips/017.mp3",
+    "clips/018.mp3"
+   ]
+  },
+  "r06.mp3": {
+   "id": "r2.b1",
+   "clips": [
+    "clips/029.mp3",
+    "clips/026.mp3",
+    "clips/025.mp3",
+    "clips/027.mp3",
+    "clips/028.mp3"
+   ]
+  },
+  "r07.mp3": {
+   "id": "r3.c6",
+   "clips": [
+    "clips/044.mp3",
+    "clips/045.mp3"
+   ]
+  },
+  "r08.mp3": {
+   "id": "r1.a4",
+   "clips": [
+    "clips/010.mp3",
+    "clips/011.mp3",
+    "clips/012.mp3"
+   ]
+  },
+  "r09.mp3": {
+   "id": "r3.a1",
+   "clips": [
+    "clips/030.mp3",
+    "clips/032.mp3",
+    "clips/031.mp3",
+    "clips/033.mp3"
+   ]
+  },
+  "r10.mp3": {
+   "id": "r3.c5",
+   "clips": [
+    "clips/043.mp3",
+    "clips/042.mp3"
+   ]
+  },
+  "r11.mp3": {
+   "id": "r1.c3",
+   "clips": [
+    "clips/024.mp3",
+    "clips/023.mp3"
+   ]
+  },
+  "r12.mp3": {
+   "id": "r3.c3",
+   "clips": [
+    "clips/039.mp3",
+    "clips/038.mp3"
+   ]
+  },
+  "r13.mp3": {
+   "id": "r1.b1",
+   "clips": [
+    "clips/013.mp3",
+    "clips/014.mp3",
+    "clips/015.mp3"
+   ]
+  },
+  "r14.mp3": {
+   "id": "r1.a3",
+   "clips": [
+    "clips/007.mp3",
+    "clips/009.mp3",
+    "clips/008.mp3"
+   ]
+  },
+  "r15.mp3": {
+   "id": "r3.c4",
+   "clips": [
+    "clips/040.mp3",
+    "clips/041.mp3"
+   ]
+  },
+  "r16.mp3": {
+   "id": "r1.a2",
+   "clips": [
+    "clips/005.mp3",
+    "clips/006.mp3",
+    "clips/004.mp3"
+   ]
+  },
+  "r17.mp3": {
+   "id": "r1.a1",
+   "clips": [
+    "clips/003.mp3",
+    "clips/002.mp3",
+    "clips/001.mp3"
+   ]
+  }
+ }
+}
