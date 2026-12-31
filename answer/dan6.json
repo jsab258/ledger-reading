@@ -1,0 +1,99 @@
+{
+ "name": "dan6",
+ "kind": "order",
+ "summary": {
+  "dan6.1.mp3": {
+   "mean_place": 2.75,
+   "picked": 1,
+   "years": 28.5
+  },
+  "dan6.2.mp3": {
+   "mean_place": 3.25,
+   "picked": 0,
+   "years": 28.5
+  },
+  "dan6.3.mp3": {
+   "mean_place": 2.25,
+   "picked": 0,
+   "years": 34.0
+  },
+  "dan6.4.mp3": {
+   "mean_place": 1.75,
+   "picked": 1,
+   "years": 31.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "none",
+   "order": [
+    "dan6.4.mp3",
+    "dan6.3.mp3",
+    "dan6.1.mp3",
+    "dan6.2.mp3"
+   ],
+   "years": {
+    "dan6.1.mp3": 33,
+    "dan6.2.mp3": 33,
+    "dan6.3.mp3": 35,
+    "dan6.4.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Vocal weight shifts abruptly between lines. Needs consistent wiry smoker’s grain, Humber vowels and laughter flowing naturally into speech."
+  },
+  {
+   "pick": "dan6.4.mp3",
+   "order": [
+    "dan6.4.mp3",
+    "dan6.3.mp3",
+    "dan6.2.mp3",
+    "dan6.1.mp3"
+   ],
+   "years": {
+    "dan6.2.mp3": 30,
+    "dan6.3.mp3": 34,
+    "dan6.4.mp3": 29,
+    "dan6.1.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "The voice suddenly gains weight on ‘You're stood next to me.’ Match the resonance across lines; keep the laughs sharper and less breathy."
+  },
+  {
+   "pick": "dan6.1.mp3",
+   "order": [
+    "dan6.1.mp3",
+    "dan6.2.mp3",
+    "dan6.4.mp3",
+    "dan6.3.mp3"
+   ],
+   "years": {
+    "dan6.3.mp3": 34,
+    "dan6.4.mp3": 31,
+    "dan6.1.mp3": 27,
+    "dan6.2.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and restrained. Needs more Grimsby vowels, smoky vocal grit and swagger. The final laugh sounds like a tired sigh."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan6.3.mp3",
+    "dan6.4.mp3",
+    "dan6.1.mp3",
+    "dan6.2.mp3"
+   ],
+   "years": {
+    "dan6.4.mp3": 32,
+    "dan6.1.mp3": 27,
+    "dan6.2.mp3": 27,
+    "dan6.3.mp3": 33
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern. Keep the vocal weight consistent, roughen the edges, and let laughter carry into speech rather than punctuating it."
+  }
+ ],
+ "usd": 0.1186,
+ "usd_all": 2.199,
+ "cap": 3.0
+}
