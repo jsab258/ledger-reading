@@ -1,0 +1,77 @@
+{
+ "id": "danny",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "points": 91,
+    "doubled_or_echo": false,
+    "faults": [
+     "First funny sounds slightly flat.",
+     "Laugh starts rather abruptly, but breath sounds convincing."
+    ]
+   },
+   {
+    "clip": "B",
+    "points": 68,
+    "doubled_or_echo": true,
+    "faults": [
+     "Opening sounds compressed and hurried.",
+     "Slight doubled, metallic quality on told me and final funny.",
+     "Voice sounds older and thinner than A."
+    ]
+   },
+   {
+    "clip": "C",
+    "points": 65,
+    "doubled_or_echo": true,
+    "faults": [
+     "Policeman and door have a hollow, slightly doubled resonance.",
+     "First clause rushes past without much expressive variation.",
+     "Mother sounds metallic and unnaturally pitched.",
+     "Voice sounds older than twenty-seven."
+    ]
+   },
+   {
+    "clip": "D",
+    "points": 92,
+    "doubled_or_echo": false,
+    "faults": [
+     "Opening syllables run together slightly.",
+     "Pause before in front feels a little calculated."
+    ]
+   },
+   {
+    "clip": "E",
+    "points": 84,
+    "doubled_or_echo": false,
+    "faults": [
+     "Slightly muffled, particularly through never asked in.",
+     "Nephew feels hurried and insufficiently separated from tea.",
+     "More resigned than physically tired."
+    ]
+   }
+  ],
+  "better_AB": "A",
+  "better_CD": "D"
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 746,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 774,
+  "output_tokens_details": {
+   "reasoning_tokens": 408
+  },
+  "total_tokens": 1520
+ },
+ "seconds": 20.1,
+ "model": "gpt-6.3-astra"
+}

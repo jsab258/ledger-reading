@@ -1,0 +1,69 @@
+{
+ "id": "ron",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "from": "Yorkshire, probably West Yorkshire",
+    "north_or_south": "North",
+    "sure": 4,
+    "points": 72,
+    "age": 57,
+    "faults": [
+     "Slight metallic doubling underneath the gravelly voice.",
+     "Voice changes texture noticeably after 'know'.",
+     "Some vowels sound unnaturally stretched and flattened.",
+     "Last two sentences feel hurried."
+    ]
+   },
+   {
+    "clip": "B",
+    "from": "London or the surrounding southeast",
+    "north_or_south": "South",
+    "sure": 5,
+    "points": 88,
+    "age": 61,
+    "faults": [
+     "Slightly muffled, with a hollow quality behind the voice.",
+     "Rather even melody across successive statements.",
+     "Final question comes out a little quickly."
+    ]
+   },
+   {
+    "clip": "C",
+    "from": "Northern England, probably Yorkshire",
+    "north_or_south": "North",
+    "sure": 4,
+    "points": 65,
+    "age": 49,
+    "faults": [
+     "Almost sounds like two different men either side of 'know'.",
+     "Sudden change in brightness, pitch and vocal weight.",
+     "Audible breath followed by an unusually clean speech onset.",
+     "Some consonants sound doubled or electronically sharpened.",
+     "Too brisk and youthful for the character."
+    ]
+   }
+  ],
+  "most_real": "B"
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 884,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "reasoning_tokens": 467
+  },
+  "total_tokens": 1699
+ },
+ "seconds": 24.8,
+ "model": "gpt-6.3-astra"
+}
