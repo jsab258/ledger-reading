@@ -1,0 +1,265 @@
+{
+ "movements": [
+  {
+   "number": 1,
+   "verdict": "ok",
+   "sure": 3,
+   "faults": [
+    {
+     "start": 1.2,
+     "end": 3.7,
+     "body_part": "reaching arm and back",
+     "what": "Stands too far off, bends and stretches her arm full length to touch"
+    },
+    {
+     "start": 1.3,
+     "end": 5.9,
+     "body_part": "other woman's whole body",
+     "what": "Hardly answers the touch; lowers her hands and stands there stiffly"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "verdict": "ok",
+   "sure": 3,
+   "faults": [
+    {
+     "start": 14.6,
+     "end": 15.2,
+     "body_part": "old man's trunk and legs",
+     "what": "Comes up tilted backwards like a plank, his feet never take his weight"
+    },
+    {
+     "start": 20.5,
+     "end": 21.0,
+     "body_part": "both heads and chests",
+     "what": "Helper swings round him so close that faces and chests nearly pass through"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "verdict": "bad",
+   "sure": 3,
+   "faults": [
+    {
+     "start": 27.4,
+     "end": 28.0,
+     "body_part": "both bodies",
+     "what": "Shove is a small nudge; no weight behind it, back never strikes the wall"
+    },
+    {
+     "start": 28.0,
+     "end": 33.6,
+     "body_part": "both men, victim's arms",
+     "what": "Then both freeze for seconds; victim's arms hang, he does not resist"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "verdict": "ok",
+   "sure": 2,
+   "faults": [
+    {
+     "start": 45.2,
+     "end": 48.5,
+     "body_part": "both bodies",
+     "what": "Hold stands still like a photograph; no pulling, no struggling legs"
+    },
+    {
+     "start": 41.0,
+     "end": 43.3,
+     "body_part": "held man's free arm",
+     "what": "Raised fist hangs in the air, neither grabbing nor hitting"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 53.4,
+     "end": 54.3,
+     "body_part": "trunk and head",
+     "what": "Folds very low before rising, like an old man, not a young lad"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 62.0,
+     "end": 70.9,
+     "body_part": "shoulders, hands and legs",
+     "what": "Only the head moves; hands, shoulders and legs stay frozen"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "verdict": "ok",
+   "sure": 3,
+   "faults": [
+    {
+     "start": 77.2,
+     "end": 80.9,
+     "body_part": "upper back and shoulders",
+     "what": "Only the lower back meets the wall; shoulders hang clear, weight not given"
+    },
+    {
+     "start": 71.0,
+     "end": 77.0,
+     "body_part": "trunk and arms",
+     "what": "Body like a statue, only the head turns"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 81.2,
+     "end": 89.9,
+     "body_part": "trunk and arms",
+     "what": "Arms and trunk stay locked, hardly any shift of weight"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 90.2,
+     "end": 99.0,
+     "body_part": "arms and shoulders",
+     "what": "Arms stay fixed in the pockets, shoulders never loosen"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "verdict": "ok",
+   "sure": 3,
+   "faults": [
+    {
+     "start": 107.6,
+     "end": 108.5,
+     "body_part": "head, mouth and cup",
+     "what": "Head twists sideways into the cup, which covers the nose, not the lips"
+    },
+    {
+     "start": 108.7,
+     "end": 110.0,
+     "body_part": "mouth and cup",
+     "what": "Cup rests at the corner of the mouth without a real sip"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "verdict": "bad",
+   "sure": 3,
+   "faults": [
+    {
+     "start": 117.5,
+     "end": 117.9,
+     "body_part": "right hand",
+     "what": "Page turns over by itself; the hand stays behind and does not lead it"
+    },
+    {
+     "start": 119.0,
+     "end": 122.5,
+     "body_part": "right hand",
+     "what": "Open palm lies under the paper, no fingers holding it"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 128.7,
+     "end": 131.6,
+     "body_part": "upper hand and face",
+     "what": "Fist and end of the handle keep running into his mouth"
+    },
+    {
+     "start": 123.0,
+     "end": 128.6,
+     "body_part": "arms",
+     "what": "Strokes short and hasty, little pressure on the ground"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 137.4,
+     "end": 138.4,
+     "body_part": "both hands",
+     "what": "Fingers stay half open, rope hangs there without a firm grip"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 150.2,
+     "end": 151.0,
+     "body_part": "right arm and trunk",
+     "what": "Box flies up and out sideways, its weight is not felt"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 158.3,
+     "end": 160.6,
+     "body_part": "knees and back",
+     "what": "Stays crouched with bent knees at the door, as if creeping"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "verdict": "ok",
+   "sure": 4,
+   "faults": [
+    {
+     "start": 170.1,
+     "end": 171.2,
+     "body_part": "trunk and feet",
+     "what": "Leans far over to the handle instead of stepping up to it"
+    }
+   ]
+  }
+ ],
+ "weakest": [
+  3,
+  11,
+  4
+ ]
+}
