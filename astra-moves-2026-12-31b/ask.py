@@ -3,7 +3,7 @@
 It never opens key.json. Stops before the money cap. Again after a break: it skips what is done."""
 import json, os, re, sys, time, uuid, urllib.error, urllib.request
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-API, CAP, IN, OUT = 'https://api.openai.com/v1', 1.10, 8.0, 40.0      # two films
+API, CAP, IN, OUT = 'https://api.openai.com/v1', 2.40, 8.0, 40.0      # four films, sixteen movements; the owner topped up US$10 on 31 December, 16:19
 ONLY = sys.argv[1:]          # python3 ask.py m09 m10 ... asks these, in this order
 S = 'answers/spent.json'; spent = json.load(open(S))['usd'] if os.path.exists(S) else 0.0
 def call(url, body=None, ctype='application/json', method='POST'):
