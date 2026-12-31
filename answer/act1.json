@@ -1,0 +1,31 @@
+{
+ "name": "act1",
+ "kind": "pair",
+ "summary": {
+  "act1.1.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  },
+  "act1.2.mp3": {
+   "mean_place": 1,
+   "picked": 1
+  }
+ },
+ "turns": [
+  {
+   "pick": "act1.2.mp3",
+   "order": [
+    "act1.2.mp3",
+    "act1.1.mp3"
+   ],
+   "sure": 5,
+   "gives_away": "A's first line is an exaggerated, breathy whisper; the next two sound like a different woman, with markedly different vocal weight and resonance."
+  },
+  {
+   "stopped": "the cap"
+  }
+ ],
+ "usd": 0.0076,
+ "usd_all": 2.907,
+ "cap": 3.0
+}
