@@ -1,0 +1,13 @@
+{
+ "name": "act2",
+ "kind": "pair",
+ "summary": {},
+ "turns": [
+  {
+   "stopped": "the cap"
+  }
+ ],
+ "usd": 0.0,
+ "usd_all": 2.907,
+ "cap": 3.0
+}
