@@ -1,0 +1,99 @@
+{
+ "name": "rit5",
+ "kind": "order",
+ "summary": {
+  "rit5.1.mp3": {
+   "mean_place": 2,
+   "picked": 2,
+   "years": 57.5
+  },
+  "rit5.2.mp3": {
+   "mean_place": 2,
+   "picked": 2,
+   "years": 56.5
+  },
+  "rit5.3.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 56.5
+  },
+  "rit5.4.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 57.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "rit5.2.mp3",
+   "order": [
+    "rit5.2.mp3",
+    "rit5.3.mp3",
+    "rit5.4.mp3",
+    "rit5.1.mp3"
+   ],
+   "years": {
+    "rit5.1.mp3": 60,
+    "rit5.2.mp3": 56,
+    "rit5.3.mp3": 55,
+    "rit5.4.mp3": 54
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too lilting on ‘opened’ and ‘fair’. Reduce pitch excursions, tighten the pause after ‘because’, and give the lower register more husky weight."
+  },
+  {
+   "pick": "rit5.1.mp3",
+   "order": [
+    "rit5.1.mp3",
+    "rit5.4.mp3",
+    "rit5.3.mp3",
+    "rit5.2.mp3"
+   ],
+   "years": {
+    "rit5.2.mp3": 61,
+    "rit5.3.mp3": 58,
+    "rit5.4.mp3": 57,
+    "rit5.1.mp3": 56
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too much melodic lift on ‘opened’ and ‘fair’. Needs more chest resonance, less airy sweetness, and a more convincing northern vowel colour."
+  },
+  {
+   "pick": "rit5.2.mp3",
+   "order": [
+    "rit5.2.mp3",
+    "rit5.1.mp3",
+    "rit5.4.mp3",
+    "rit5.3.mp3"
+   ],
+   "years": {
+    "rit5.3.mp3": 62,
+    "rit5.4.mp3": 58,
+    "rit5.1.mp3": 59,
+    "rit5.2.mp3": 57
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Slightly hollow, processed resonance; breath tails cut away too neatly. Restore chest weight and natural room tone between phrases."
+  },
+  {
+   "pick": "rit5.1.mp3",
+   "order": [
+    "rit5.1.mp3",
+    "rit5.2.mp3",
+    "rit5.3.mp3",
+    "rit5.4.mp3"
+   ],
+   "years": {
+    "rit5.4.mp3": 61,
+    "rit5.1.mp3": 56,
+    "rit5.2.mp3": 54,
+    "rit5.3.mp3": 53
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Shorten the hesitation after 'because'. Give the voice more chest resonance, less airy softness, and flatten the conspicuous melodic emphasis on 'fair'."
+  }
+ ],
+ "usd": 0.1211,
+ "usd_all": 2.437,
+ "cap": 3.0
+}
