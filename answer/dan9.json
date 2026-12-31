@@ -1,0 +1,99 @@
+{
+ "name": "dan9",
+ "kind": "order",
+ "summary": {
+  "dan9.1.mp3": {
+   "mean_place": 1,
+   "picked": 4,
+   "years": 28.0
+  },
+  "dan9.2.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 23.0
+  },
+  "dan9.3.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 32.0
+  },
+  "dan9.4.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 34.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "dan9.1.mp3",
+   "order": [
+    "dan9.1.mp3",
+    "dan9.3.mp3",
+    "dan9.4.mp3",
+    "dan9.2.mp3"
+   ],
+   "years": {
+    "dan9.1.mp3": 28,
+    "dan9.2.mp3": 24,
+    "dan9.3.mp3": 32,
+    "dan9.4.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and southern-sounding. Needs stronger Grimsby vowels, a little smoker’s rasp and more cocky bite on the punchline."
+  },
+  {
+   "pick": "dan9.1.mp3",
+   "order": [
+    "dan9.1.mp3",
+    "dan9.3.mp3",
+    "dan9.4.mp3",
+    "dan9.2.mp3"
+   ],
+   "years": {
+    "dan9.2.mp3": 23,
+    "dan9.3.mp3": 32,
+    "dan9.4.mp3": 34,
+    "dan9.1.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and polite. Needs more smoker’s rasp, stronger Grimsby vowels and a louder, less self-conscious laugh spilling into the second line."
+  },
+  {
+   "pick": "dan9.1.mp3",
+   "order": [
+    "dan9.1.mp3",
+    "dan9.3.mp3",
+    "dan9.4.mp3",
+    "dan9.2.mp3"
+   ],
+   "years": {
+    "dan9.3.mp3": 31,
+    "dan9.4.mp3": 34,
+    "dan9.1.mp3": 28,
+    "dan9.2.mp3": 23
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "The chuckle is too restrained, the voice too clean. Needs more smoker’s rasp, louder swagger and a stronger Grimsby vowel sound."
+  },
+  {
+   "pick": "dan9.1.mp3",
+   "order": [
+    "dan9.1.mp3",
+    "dan9.3.mp3",
+    "dan9.4.mp3",
+    "dan9.2.mp3"
+   ],
+   "years": {
+    "dan9.4.mp3": 34,
+    "dan9.1.mp3": 28,
+    "dan9.2.mp3": 23,
+    "dan9.3.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Slightly too clean and polite. Needs more smoker’s rasp, stronger Grimsby vowels and a laugh that spills into the next phrase."
+  }
+ ],
+ "usd": 0.0562,
+ "usd_all": 2.882,
+ "cap": 3.0
+}
