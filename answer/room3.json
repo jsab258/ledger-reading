@@ -1,0 +1,49 @@
+{
+ "name": "room3",
+ "kind": "room",
+ "summary": {
+  "room3.1.mp3": {
+   "mean_place": 5,
+   "picked": 0
+  },
+  "room3.2.mp3": {
+   "mean_place": 1,
+   "picked": 0
+  },
+  "room3.3.mp3": {
+   "mean_place": 4,
+   "picked": 0
+  },
+  "room3.4.mp3": {
+   "mean_place": 3,
+   "picked": 0
+  },
+  "room3.5.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "refused": "HTTP 503: {\n  \"error\": {\n    \"code\": \"audio_processing_unavailable\",\n    \"message\": \"Audio processing is temporarily unavailable. Please try again.\",\n    \"param\": null,\n    \"type\": \"service_unavailable_error\"\n  }\n}"
+  },
+  {
+   "same": false,
+   "falls_out": [
+    "room3.3.mp3",
+    "room3.1.mp3"
+   ],
+   "order": [
+    "room3.2.mp3",
+    "room3.5.mp3",
+    "room3.4.mp3",
+    "room3.3.mp3",
+    "room3.1.mp3"
+   ],
+   "why": "A, D and C share a fairly consistent close, dry sound. B sounds thinner and more distant; E changes markedly in level and texture."
+  }
+ ],
+ "usd": 0.0186,
+ "usd_all": 2.72,
+ "cap": 3.0
+}
