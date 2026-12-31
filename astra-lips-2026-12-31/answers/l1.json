@@ -1,0 +1,396 @@
+{
+ "id": "l1",
+ "answer": {
+  "heard_audio": true,
+  "like_a_real_man": 71,
+  "would_he_say": "bad",
+  "faults": [
+   {
+    "start": 15.7,
+    "end": 16.6,
+    "sound": "that, it's a letter, that's",
+    "body_part": "jaw, chin, corners and cheeks",
+    "what": "Repeated quick jaw drops look mechanical. Both corners stay remarkably level and the cheeks barely respond."
+   },
+   {
+    "start": 13.97,
+    "end": 14.47,
+    "sound": "Ah",
+    "body_part": "lips and jaw",
+    "what": "The mouth opens, shows teeth and starts closing in silence before opening again for the actual sound."
+   },
+   {
+    "start": 16.83,
+    "end": 17.17,
+    "sound": "from my",
+    "body_part": "lower lip and jaw",
+    "what": "The F contact rolls almost straight into the M seal, barely opening for the vowel in between."
+   },
+   {
+    "start": 3.8,
+    "end": 4.13,
+    "sound": "breath after docks",
+    "body_part": "lips and cheeks",
+    "what": "The lips seal during the audible intake of breath, then spring open without any visible breathing effort."
+   },
+   {
+    "start": 10.5,
+    "end": 10.8,
+    "sound": "fifty",
+    "body_part": "lower lip and upper teeth",
+    "what": "Both F contacts register, but the whole lower lip rises rigidly without visibly yielding against the teeth."
+   }
+  ],
+  "best_moment": "The M in man seals cleanly, then releases into convincing rounding for twice."
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 19.116666666666667,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 212,
+     "width": 166
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.3,
+   "end_seconds": 2.5,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 165,
+     "width": 234,
+     "x": 64,
+     "y": 278
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.5,
+   "end_seconds": 4.85,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 150,
+     "width": 218,
+     "x": 78,
+     "y": 280
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 4.85,
+   "end_seconds": 6.95,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 150,
+     "width": 218,
+     "x": 78,
+     "y": 280
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 8.1,
+   "end_seconds": 10.0,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 158,
+     "width": 230,
+     "x": 74,
+     "y": 268
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 10.0,
+   "end_seconds": 11.7,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 158,
+     "width": 226,
+     "x": 75,
+     "y": 269
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 11.7,
+   "end_seconds": 12.8,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 158,
+     "width": 226,
+     "x": 75,
+     "y": 269
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 13.9,
+   "end_seconds": 15.7,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 158,
+     "width": 226,
+     "x": 58,
+     "y": 290
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 15.7,
+   "end_seconds": 17.3,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 158,
+     "width": 226,
+     "x": 63,
+     "y": 284
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 17.3,
+   "end_seconds": 18.6,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 158,
+     "width": 226,
+     "x": 63,
+     "y": 284
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.45,
+   "end_seconds": 1.22,
+   "modalities": [
+    "audio",
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 95,
+     "width": 150,
+     "x": 94,
+     "y": 310
+    },
+    "fps": 10.0
+   }
+  },
+  {
+   "start_seconds": 3.73,
+   "end_seconds": 4.17,
+   "modalities": [
+    "audio",
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 95,
+     "width": 160,
+     "x": 110,
+     "y": 299
+    },
+    "fps": 12.0
+   }
+  },
+  {
+   "start_seconds": 8.25,
+   "end_seconds": 8.8,
+   "modalities": [
+    "audio",
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 95,
+     "width": 160,
+     "x": 110,
+     "y": 299
+    },
+    "fps": 10.0
+   }
+  },
+  {
+   "start_seconds": 14.0,
+   "end_seconds": 14.47,
+   "modalities": [
+    "audio",
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 95,
+     "width": 150,
+     "x": 94,
+     "y": 310
+    },
+    "fps": 10.0
+   }
+  },
+  {},
+  {},
+  {},
+  {},
+  {
+   "start_seconds": 10.4333,
+   "end_seconds": 10.89,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 75,
+     "width": 155,
+     "x": 108,
+     "y": 304
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 210,
+     "width": 434
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 16.8,
+   "end_seconds": 17.2,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 79,
+     "width": 155,
+     "x": 96,
+     "y": 314
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 221,
+     "width": 434
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.4,
+   "end_seconds": 4.48,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 256,
+     "width": 323,
+     "x": 22,
+     "y": 224
+    },
+    "fps": 12.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 15.4,
+   "end_seconds": 16.81,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 265,
+     "width": 335,
+     "x": 4,
+     "y": 218
+    },
+    "fps": 15.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 51253,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 2577,
+  "output_tokens_details": {
+   "reasoning_tokens": 457
+  },
+  "total_tokens": 53830
+ },
+ "seconds": 108.6,
+ "model": "gpt-6.3-astra"
+}

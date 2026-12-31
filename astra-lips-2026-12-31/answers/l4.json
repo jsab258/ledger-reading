@@ -1,0 +1,214 @@
+{
+ "id": "l4",
+ "answer": {
+  "heard_audio": true,
+  "points": {
+   "1": 83,
+   "2": 80,
+   "3": 61,
+   "4": 52,
+   "5": 38
+  },
+  "order": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "why_best": "1 rounds naturally for “who” and “was,” with convincing jaw movement, vowel openings and relaxed transitions between syllables.",
+  "why_worst": "5 repeatedly exposes too much lower teeth, misses rounded vowels and snaps shut prematurely, making the jaw look mechanically disconnected from speech."
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 5.7,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 171,
+     "width": 867
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.3667,
+   "end_seconds": 1.367,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 94,
+     "width": 1350,
+     "x": 47,
+     "y": 111
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.4,
+   "end_seconds": 2.16,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 88,
+     "width": 1350,
+     "x": 45,
+     "y": 117
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.1666,
+   "end_seconds": 2.967,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 94,
+     "width": 1350,
+     "x": 50,
+     "y": 110
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.0,
+   "end_seconds": 3.9,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 94,
+     "width": 1350,
+     "x": 50,
+     "y": 116
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.9,
+   "end_seconds": 4.8,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 100,
+     "width": 1350,
+     "x": 50,
+     "y": 106
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.92,
+   "end_seconds": 1.95,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 160,
+     "width": 526,
+     "x": 3,
+     "y": 85
+    },
+    "fps": 15.0,
+    "size": {
+     "height": 230,
+     "width": 757
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.47,
+   "end_seconds": 4.62,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 160,
+     "width": 514,
+     "x": 22,
+     "y": 85
+    },
+    "fps": 15.0,
+    "size": {
+     "height": 230,
+     "width": 740
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.34,
+   "end_seconds": 3.08,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 160,
+     "width": 514,
+     "x": 22,
+     "y": 85
+    },
+    "fps": 15.0,
+    "size": {
+     "height": 230,
+     "width": 740
+    }
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 48670,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1367,
+  "output_tokens_details": {
+   "reasoning_tokens": 312
+  },
+  "total_tokens": 50037
+ },
+ "seconds": 67.9,
+ "model": "gpt-6.3-astra"
+}

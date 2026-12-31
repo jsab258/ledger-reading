@@ -1,0 +1,416 @@
+{
+ "id": "l2",
+ "answer": {
+  "heard_audio": true,
+  "like_a_real_man": 68,
+  "would_he_say": "bad",
+  "faults": [
+   {
+    "start": 0.37,
+    "end": 0.93,
+    "sound": "Before Morning",
+    "body_part": "Jaw and lips",
+    "what": "Mouth opens, hangs there, then closes for M. Looks like an extra silent syllable rather than a breath."
+   },
+   {
+    "start": 9.5,
+    "end": 10.13,
+    "sound": "Who",
+    "body_part": "Lips and jaw",
+    "what": "Another prolonged teeth-baring opening in silence before the lips finally round for the vowel."
+   },
+   {
+    "start": 7.47,
+    "end": 7.93,
+    "sound": "keep it that way",
+    "body_part": "Lower lip, chin and corners",
+    "what": "The P closes, but the following shapes snap between extremes with very little muscular follow-through."
+   },
+   {
+    "start": 10.23,
+    "end": 10.57,
+    "sound": "told",
+    "body_part": "Lips and corners",
+    "what": "The stressed vowel stays a shallow horizontal slit, with too little rounding or change in jaw height."
+   },
+   {
+    "start": 12.7,
+    "end": 13.65,
+    "sound": "was, wasn't it",
+    "body_part": "Cheeks, chin and mouth corners",
+    "what": "Repeated symmetrical pinching and spreading barely engages the surrounding cheeks. The mouth looks isolated from the face."
+   }
+  ],
+  "best_moment": "The B in about seals cleanly, releases promptly and flows into the rounded vowel."
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 5.0,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 336,
+     "width": 264
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.0,
+   "end_seconds": 10.0,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 336,
+     "width": 264
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 10.0,
+   "end_seconds": 14.783333333333333,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "fps": 10.0,
+    "size": {
+     "height": 336,
+     "width": 264
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.2,
+   "end_seconds": 1.6,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 164,
+     "width": 236,
+     "x": 68,
+     "y": 280
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.6,
+   "end_seconds": 3.1,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 132,
+     "width": 226,
+     "x": 78,
+     "y": 290
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 4.2,
+   "end_seconds": 5.6,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 144,
+     "width": 224,
+     "x": 48,
+     "y": 292
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.6,
+   "end_seconds": 6.8,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 144,
+     "width": 224,
+     "x": 56,
+     "y": 290
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 6.8,
+   "end_seconds": 8.3,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 144,
+     "width": 224,
+     "x": 52,
+     "y": 288
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 9.3,
+   "end_seconds": 10.7,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 144,
+     "width": 222,
+     "x": 68,
+     "y": 290
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 10.7,
+   "end_seconds": 12.3,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 156,
+     "width": 228,
+     "x": 68,
+     "y": 280
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 12.3,
+   "end_seconds": 13.9,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 154,
+     "width": 228,
+     "x": 70,
+     "y": 282
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.35,
+   "end_seconds": 0.91,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 0.91,
+   "end_seconds": 1.29,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 4.25,
+   "end_seconds": 4.82,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 9.42,
+   "end_seconds": 10.0,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 10.0,
+   "end_seconds": 10.26,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 10.26,
+   "end_seconds": 10.56,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+   "start_seconds": 0.8,
+   "end_seconds": 1.0,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 5.5,
+   "end_seconds": 5.81,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 5.81,
+   "end_seconds": 6.04,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 7.15,
+   "end_seconds": 7.5,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 7.5,
+   "end_seconds": 7.75,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 12.38,
+   "end_seconds": 12.72,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {
+   "start_seconds": 12.72,
+   "end_seconds": 13.12,
+   "modalities": [
+    "audio"
+   ]
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+   "start_seconds": 7.3,
+   "end_seconds": 7.9,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 242,
+     "width": 292,
+     "x": 20,
+     "y": 234
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.7,
+   "end_seconds": 1.4,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 240,
+     "width": 302,
+     "x": 28,
+     "y": 232
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.65,
+   "end_seconds": 6.25,
+   "modalities": [
+    "frames",
+    "audio"
+   ],
+   "frames": {
+    "crop": {
+     "height": 238,
+     "width": 296,
+     "x": 24,
+     "y": 238
+    },
+    "fps": 30.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 48980,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 3063,
+  "output_tokens_details": {
+   "reasoning_tokens": 424
+  },
+  "total_tokens": 52043
+ },
+ "seconds": 122.5,
+ "model": "gpt-6.3-astra"
+}
