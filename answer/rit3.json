@@ -1,0 +1,99 @@
+{
+ "name": "rit3",
+ "kind": "order",
+ "summary": {
+  "rit3.1.mp3": {
+   "mean_place": 1.25,
+   "picked": 3,
+   "years": 55.5
+  },
+  "rit3.2.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 52.5
+  },
+  "rit3.3.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 59.5
+  },
+  "rit3.4.mp3": {
+   "mean_place": 2,
+   "picked": 1,
+   "years": 57.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "rit3.1.mp3",
+   "order": [
+    "rit3.1.mp3",
+    "rit3.4.mp3",
+    "rit3.2.mp3",
+    "rit3.3.mp3"
+   ],
+   "years": {
+    "rit3.1.mp3": 57,
+    "rit3.2.mp3": 48,
+    "rit3.3.mp3": 51,
+    "rit3.4.mp3": 52
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Remove repeated mouth clicks, match room tone between lines, and smooth abrupt changes in vocal weight. The melody is occasionally too polished and genteel."
+  },
+  {
+   "pick": "rit3.4.mp3",
+   "order": [
+    "rit3.4.mp3",
+    "rit3.1.mp3",
+    "rit3.2.mp3",
+    "rit3.3.mp3"
+   ],
+   "years": {
+    "rit3.2.mp3": 59,
+    "rit3.3.mp3": 61,
+    "rit3.4.mp3": 56,
+    "rit3.1.mp3": 49
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Voice loses weight and turns sing-song on ‘everybody’. Smooth the pause after ‘because’ and retain the opening’s low, husky texture throughout."
+  },
+  {
+   "pick": "rit3.1.mp3",
+   "order": [
+    "rit3.1.mp3",
+    "rit3.4.mp3",
+    "rit3.2.mp3",
+    "rit3.3.mp3"
+   ],
+   "years": {
+    "rit3.3.mp3": 62,
+    "rit3.4.mp3": 58,
+    "rit3.1.mp3": 55,
+    "rit3.2.mp3": 52
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Remove the repeated identical intake of breath, match vocal weight across lines, and soften the conspicuous pitch resets between sentences."
+  },
+  {
+   "pick": "rit3.1.mp3",
+   "order": [
+    "rit3.1.mp3",
+    "rit3.2.mp3",
+    "rit3.4.mp3",
+    "rit3.3.mp3"
+   ],
+   "years": {
+    "rit3.4.mp3": 62,
+    "rit3.1.mp3": 56,
+    "rit3.2.mp3": 53,
+    "rit3.3.mp3": 58
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Identical little inhalations recur after “two” and “that way.” Keep the lower, huskier register consistent; some phrases turn too sweet and airy."
+  }
+ ],
+ "usd": 0.117,
+ "usd_all": 2.08,
+ "cap": 3.0
+}
