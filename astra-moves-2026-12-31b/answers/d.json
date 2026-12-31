@@ -1,0 +1,492 @@
+{
+ "id": "d",
+ "answer": {
+  "movements": [
+   {
+    "number": 1,
+    "verdict": "ok",
+    "sure": 4,
+    "faults": [
+     {
+      "start": 6.5,
+      "end": 6.85,
+      "body_part": "Right thumb and fingers",
+      "what": "Page flips across with barely any visible finger action to propel it."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "verdict": "ok",
+    "sure": 5,
+    "faults": []
+   },
+   {
+    "number": 3,
+    "verdict": "ok",
+    "sure": 3,
+    "faults": [
+     {
+      "start": 31.85,
+      "end": 32.35,
+      "body_part": "Right arm and torso",
+      "what": "Pulling the rope wide draws it through his torso instead of clearing his body."
+     },
+     {
+      "start": 30.25,
+      "end": 31.35,
+      "body_part": "Left hand",
+      "what": "Fingers remain spread as the coil hangs, barely tightening to secure the incoming loop."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "verdict": "ok",
+    "sure": 5,
+    "faults": []
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 6.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 156,
+     "width": 294
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 6.0,
+   "end_seconds": 10.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 196,
+     "width": 369
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.71,
+   "end_seconds": 7.22,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 258,
+     "width": 460,
+     "x": 382,
+     "y": 422
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 151,
+     "width": 270
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 10.0,
+   "end_seconds": 16.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 173,
+     "width": 326
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 16.0,
+   "end_seconds": 21.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 181,
+     "width": 340
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 21.0,
+   "end_seconds": 26.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 192,
+     "width": 360
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 17.83,
+   "end_seconds": 19.51,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 280,
+     "width": 391,
+     "x": 335,
+     "y": 130
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 159,
+     "width": 222
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 19.38,
+   "end_seconds": 21.09,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 330,
+     "width": 655,
+     "x": 233,
+     "y": 350
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 137,
+     "width": 272
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 26.0,
+   "end_seconds": 30.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 190,
+     "width": 358
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 30.5,
+   "end_seconds": 35.75,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 202,
+     "width": 380
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 35.75,
+   "end_seconds": 41.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 199,
+     "width": 374
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 41.0,
+   "end_seconds": 46.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 230,
+     "width": 432
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 44.26,
+   "end_seconds": 46.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 418,
+     "width": 330,
+     "x": 883,
+     "y": 115
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 239,
+     "width": 189
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 42.31,
+   "end_seconds": 43.31,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 235,
+     "width": 240,
+     "x": 236,
+     "y": 385
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 198,
+     "width": 202
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 31.31,
+   "end_seconds": 32.82,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 635,
+     "width": 626,
+     "x": 363,
+     "y": 0
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 252,
+     "width": 248
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 33.24,
+   "end_seconds": 34.55,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 300,
+     "width": 370,
+     "x": 510,
+     "y": 0
+    },
+    "fps": 18.0,
+    "size": {
+     "height": 201,
+     "width": 248
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 34.55,
+   "end_seconds": 35.58,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 640,
+     "width": 700,
+     "x": 320,
+     "y": 0
+    },
+    "fps": 18.0,
+    "size": {
+     "height": 219,
+     "width": 239
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 6.38,
+   "end_seconds": 6.97,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 264,
+     "width": 300,
+     "x": 470,
+     "y": 416
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 7.46,
+   "end_seconds": 8.46,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 270,
+     "width": 470,
+     "x": 362,
+     "y": 410
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 172,
+     "width": 300
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 12.39,
+   "end_seconds": 13.86,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 335,
+     "width": 547,
+     "x": 590,
+     "y": 275
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 165,
+     "width": 270
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 40.48,
+   "end_seconds": 41.68,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 300,
+     "width": 490,
+     "x": 466,
+     "y": 270
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 168,
+     "width": 275
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 30.12,
+   "end_seconds": 31.12,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 292,
+     "width": 418,
+     "x": 460,
+     "y": 0
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 202,
+     "width": 289
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.78,
+   "end_seconds": 3.45,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 220,
+     "width": 237,
+     "x": 485,
+     "y": 310
+    },
+    "fps": 20.0
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 64418,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 3158,
+  "output_tokens_details": {
+   "reasoning_tokens": 722
+  },
+  "total_tokens": 67576
+ },
+ "seconds": 132.2,
+ "model": "gpt-6.3-astra"
+}
