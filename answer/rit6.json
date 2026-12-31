@@ -1,0 +1,71 @@
+{
+ "name": "rit6",
+ "kind": "order",
+ "summary": {
+  "rit6.1.mp3": {
+   "mean_place": 1.33,
+   "picked": 2,
+   "years": 55
+  },
+  "rit6.2.mp3": {
+   "mean_place": 2.33,
+   "picked": 0,
+   "years": 52
+  },
+  "rit6.3.mp3": {
+   "mean_place": 2.33,
+   "picked": 1,
+   "years": 50
+  }
+ },
+ "turns": [
+  {
+   "pick": "rit6.1.mp3",
+   "order": [
+    "rit6.1.mp3",
+    "rit6.2.mp3",
+    "rit6.3.mp3"
+   ],
+   "years": {
+    "rit6.1.mp3": 57,
+    "rit6.2.mp3": 52,
+    "rit6.3.mp3": 50
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and lilting. Needs more chest weight, slight throat grain, less deliberate emphasis and a flatter, drier ending on ‘fair that way’."
+  },
+  {
+   "pick": "rit6.3.mp3",
+   "order": [
+    "rit6.3.mp3",
+    "rit6.1.mp3",
+    "rit6.2.mp3"
+   ],
+   "years": {
+    "rit6.2.mp3": 61,
+    "rit6.3.mp3": 56,
+    "rit6.1.mp3": 53
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Slightly muffled, with too little breath and grain. The emphasis on “fair” telegraphs the joke; the northern vowels need more character."
+  },
+  {
+   "pick": "rit6.1.mp3",
+   "order": [
+    "rit6.1.mp3",
+    "rit6.2.mp3",
+    "rit6.3.mp3"
+   ],
+   "years": {
+    "rit6.3.mp3": 49,
+    "rit6.1.mp3": 55,
+    "rit6.2.mp3": 52
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "A slightly hollow, processed edge to sustained vowels. Ease the emphatic lift on 'opened' and make 'fair' drier, less deliberately pointed."
+  }
+ ],
+ "usd": 0.057,
+ "usd_all": 2.701,
+ "cap": 3.0
+}
