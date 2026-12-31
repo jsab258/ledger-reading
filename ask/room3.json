@@ -1,0 +1,19 @@
+{
+ "kind": "room",
+ "who": "five people of one town in one game, each speaking lines of their own",
+ "words": "-",
+ "clips": [
+  "room3.1.mp3",
+  "room3.2.mp3",
+  "room3.3.mp3",
+  "room3.4.mp3",
+  "room3.5.mp3"
+ ],
+ "came_from": [
+  "room3.1.mp3",
+  "room3.2.mp3",
+  "room3.3.mp3",
+  "room3.4.mp3",
+  "room3.5.mp3"
+ ]
+}
