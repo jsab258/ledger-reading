@@ -1,0 +1,579 @@
+{
+ "id": "b",
+ "answer": {
+  "movements": [
+   {
+    "number": 1,
+    "verdict": "ok",
+    "sure": 5,
+    "faults": [
+     {
+      "start": 1.65,
+      "end": 2.35,
+      "body_part": "Left foot",
+      "what": "The planted foot slides sideways across the pavement as he pulls the door open."
+     },
+     {
+      "start": 3.33,
+      "end": 3.42,
+      "body_part": "Right hand",
+      "what": "Fingers pass through the lever rather than clearing it on release."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "verdict": "ok",
+    "sure": 5,
+    "faults": [
+     {
+      "start": 35.53,
+      "end": 35.65,
+      "body_part": "Right hand",
+      "what": "Fingers briefly pass through the interior door handle before closing around it."
+     }
+    ]
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 5.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 180,
+     "width": 339
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.0,
+   "end_seconds": 10.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 208,
+     "width": 392
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 10.0,
+   "end_seconds": 15.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 194,
+     "width": 366
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 15.0,
+   "end_seconds": 20.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 194,
+     "width": 366
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 20.0,
+   "end_seconds": 24.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 208,
+     "width": 392
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 24.5,
+   "end_seconds": 29.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 208,
+     "width": 392
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 29.5,
+   "end_seconds": 33.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 239,
+     "width": 450
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 33.5,
+   "end_seconds": 37.1,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 260,
+     "width": 490
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 7.16,
+   "end_seconds": 8.51,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 150,
+     "width": 415,
+     "x": 460,
+     "y": 305
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 110,
+     "width": 303
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 2.46,
+   "end_seconds": 3.96,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 208,
+     "width": 253,
+     "x": 440,
+     "y": 238
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 160,
+     "width": 195
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 9.16,
+   "end_seconds": 10.76,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 215,
+     "width": 454,
+     "x": 615,
+     "y": 245
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 123,
+     "width": 259
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 0.8,
+   "end_seconds": 4.55,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 235,
+     "width": 351,
+     "x": 381,
+     "y": 445
+    },
+    "fps": 12.0,
+    "size": {
+     "height": 115,
+     "width": 172
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.5,
+   "end_seconds": 2.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 167,
+     "width": 425,
+     "x": 234,
+     "y": 513
+    },
+    "fps": 10.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.0,
+   "end_seconds": 4.36,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 178,
+     "width": 198,
+     "x": 425,
+     "y": 502
+    },
+    "fps": 15.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 12.13,
+   "end_seconds": 14.93,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 362,
+     "width": 391,
+     "x": 509,
+     "y": 318
+    },
+    "fps": 15.0,
+    "size": {
+     "height": 180,
+     "width": 194
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 14.75,
+   "end_seconds": 16.55,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 415,
+     "width": 333,
+     "x": 510,
+     "y": 202
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 229,
+     "width": 184
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 32.1,
+   "end_seconds": 32.79,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 150,
+     "width": 180,
+     "x": 398,
+     "y": 375
+    },
+    "fps": 24.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 33.05,
+   "end_seconds": 34.6,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 170,
+     "width": 310,
+     "x": 579,
+     "y": 278
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 115,
+     "width": 210
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 34.6,
+   "end_seconds": 36.61,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 388,
+     "width": 480,
+     "x": 397,
+     "y": 292
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 204,
+     "width": 252
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 25.35,
+   "end_seconds": 27.9,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 495,
+     "width": 358,
+     "x": 476,
+     "y": 161
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 245,
+     "width": 177
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 27.8,
+   "end_seconds": 29.7,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 454,
+     "width": 375,
+     "x": 520,
+     "y": 208
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 246,
+     "width": 203
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 29.05,
+   "end_seconds": 29.7,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 127,
+     "width": 174,
+     "x": 522,
+     "y": 322
+    },
+    "fps": 30.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 28.2,
+   "end_seconds": 29.05,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 160,
+     "width": 230,
+     "x": 650,
+     "y": 501
+    },
+    "fps": 20.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 29.88,
+   "end_seconds": 31.38,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 246,
+     "width": 380,
+     "x": 620,
+     "y": 434
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 133,
+     "width": 205
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 3.26,
+   "end_seconds": 3.46,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 110,
+     "width": 124,
+     "x": 573,
+     "y": 338
+    },
+    "fps": 60.0,
+    "size": {
+     "height": 220,
+     "width": 248
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 9.56,
+   "end_seconds": 9.84,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 112,
+     "width": 130,
+     "x": 787,
+     "y": 340
+    },
+    "fps": 45.0,
+    "size": {
+     "height": 168,
+     "width": 195
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 35.5,
+   "end_seconds": 35.96,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 133,
+     "width": 164,
+     "x": 655,
+     "y": 362
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 170,
+     "width": 210
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 32.19,
+   "end_seconds": 32.61,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 92,
+     "width": 114,
+     "x": 428,
+     "y": 407
+    },
+    "fps": 30.0,
+    "size": {
+     "height": 184,
+     "width": 228
+    }
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 71898,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 3578,
+  "output_tokens_details": {
+   "reasoning_tokens": 565
+  },
+  "total_tokens": 75476
+ },
+ "seconds": 161.9,
+ "model": "gpt-6.3-astra"
+}
