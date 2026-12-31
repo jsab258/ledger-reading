@@ -1,0 +1,60 @@
+{
+ "name": "room4",
+ "kind": "room",
+ "summary": {
+  "room4.1.mp3": {
+   "mean_place": 5,
+   "picked": 0
+  },
+  "room4.2.mp3": {
+   "mean_place": 1,
+   "picked": 0
+  },
+  "room4.3.mp3": {
+   "mean_place": 4,
+   "picked": 0
+  },
+  "room4.4.mp3": {
+   "mean_place": 3,
+   "picked": 0
+  },
+  "room4.5.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "same": false,
+   "falls_out": [
+    "room4.1.mp3",
+    "room4.3.mp3"
+   ],
+   "order": [
+    "room4.2.mp3",
+    "room4.5.mp3",
+    "room4.4.mp3",
+    "room4.3.mp3",
+    "room4.1.mp3"
+   ],
+   "why": "B, E and D share a fairly consistent intimate sound. C changes texture abruptly; A has conspicuous shifts in proximity and background noise."
+  },
+  {
+   "same": false,
+   "falls_out": [
+    "room4.1.mp3"
+   ],
+   "order": [
+    "room4.2.mp3",
+    "room4.5.mp3",
+    "room4.4.mp3",
+    "room4.3.mp3",
+    "room4.1.mp3"
+   ],
+   "why": "E sounds markedly darker, boomier and more processed, with inconsistent proximity and background noise between phrases. The others share broadly similar acoustic space."
+  }
+ ],
+ "usd": 0.0376,
+ "usd_all": 2.757,
+ "cap": 3.0
+}
