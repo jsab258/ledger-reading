@@ -1,0 +1,99 @@
+{
+ "name": "dan7",
+ "kind": "order",
+ "summary": {
+  "dan7.1.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 34.0
+  },
+  "dan7.2.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 30.5
+  },
+  "dan7.3.mp3": {
+   "mean_place": 2.5,
+   "picked": 1,
+   "years": 30.5
+  },
+  "dan7.4.mp3": {
+   "mean_place": 1.5,
+   "picked": 2,
+   "years": 33.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "dan7.4.mp3",
+   "order": [
+    "dan7.4.mp3",
+    "dan7.1.mp3",
+    "dan7.3.mp3",
+    "dan7.2.mp3"
+   ],
+   "years": {
+    "dan7.1.mp3": 34,
+    "dan7.2.mp3": 29,
+    "dan7.3.mp3": 31,
+    "dan7.4.mp3": 32
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and mature. Needs a stronger Humber accent, more smoker’s rasp, and laughter that spills naturally into the words."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan7.4.mp3",
+    "dan7.1.mp3",
+    "dan7.3.mp3",
+    "dan7.2.mp3"
+   ],
+   "years": {
+    "dan7.2.mp3": 33,
+    "dan7.3.mp3": 32,
+    "dan7.4.mp3": 34,
+    "dan7.1.mp3": 34
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too mature, polished and southern. Needs a lighter, raspier Humber voice, more restless pace and less rhythmically regular laughter."
+  },
+  {
+   "pick": "dan7.4.mp3",
+   "order": [
+    "dan7.4.mp3",
+    "dan7.1.mp3",
+    "dan7.3.mp3",
+    "dan7.2.mp3"
+   ],
+   "years": {
+    "dan7.3.mp3": 29,
+    "dan7.4.mp3": 31,
+    "dan7.1.mp3": 32,
+    "dan7.2.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too polished and southern for Grimsby. Needs more wiry smoker’s rasp, quicker breath turns and less rhythmically regular laughter."
+  },
+  {
+   "pick": "dan7.3.mp3",
+   "order": [
+    "dan7.3.mp3",
+    "dan7.1.mp3",
+    "dan7.4.mp3",
+    "dan7.2.mp3"
+   ],
+   "years": {
+    "dan7.4.mp3": 35,
+    "dan7.1.mp3": 34,
+    "dan7.2.mp3": 32,
+    "dan7.3.mp3": 30
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and southern. Keep the first chuckle’s smoky rasp in the speech, sharpen the Humber vowels and let the final laugh decay naturally."
+  }
+ ],
+ "usd": 0.1153,
+ "usd_all": 2.552,
+ "cap": 3.0
+}
