@@ -1,0 +1,37 @@
+{
+ "name": "pr.month",
+ "kind": "pair",
+ "summary": {
+  "pr.month.1.mp3": {
+   "mean_place": 1,
+   "picked": 2
+  },
+  "pr.month.2.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "pick": "pr.month.1.mp3",
+   "order": [
+    "pr.month.1.mp3",
+    "pr.month.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "B sounds too mellow and measured, with a conspicuous mid-line breath and little of Danny’s restless, self-amused swagger."
+  },
+  {
+   "pick": "pr.month.1.mp3",
+   "order": [
+    "pr.month.1.mp3",
+    "pr.month.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "A sounds older and gentler. The conspicuous breath after ‘ago’ breaks the momentum, and the punchline lacks Danny’s cocky delight."
+  }
+ ],
+ "usd": 0.0141,
+ "usd_all": 2.813,
+ "cap": 3.0
+}
