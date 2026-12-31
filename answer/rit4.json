@@ -1,0 +1,99 @@
+{
+ "name": "rit4",
+ "kind": "order",
+ "summary": {
+  "rit4.1.mp3": {
+   "mean_place": 2.75,
+   "picked": 1,
+   "years": 57.0
+  },
+  "rit4.2.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 57.5
+  },
+  "rit4.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 1,
+   "years": 57.5
+  },
+  "rit4.4.mp3": {
+   "mean_place": 1.75,
+   "picked": 2,
+   "years": 55.0
+  }
+ },
+ "turns": [
+  {
+   "pick": "rit4.4.mp3",
+   "order": [
+    "rit4.4.mp3",
+    "rit4.2.mp3",
+    "rit4.3.mp3",
+    "rit4.1.mp3"
+   ],
+   "years": {
+    "rit4.1.mp3": 61,
+    "rit4.2.mp3": 58,
+    "rit4.3.mp3": 58,
+    "rit4.4.mp3": 55
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Slightly over-articulated, with unnatural gaps after stressed words. Smooth the breath transitions, particularly after ‘because’, and soften the abrupt phrase endings."
+  },
+  {
+   "pick": "rit4.3.mp3",
+   "order": [
+    "rit4.3.mp3",
+    "rit4.1.mp3",
+    "rit4.4.mp3",
+    "rit4.2.mp3"
+   ],
+   "years": {
+    "rit4.2.mp3": 62,
+    "rit4.3.mp3": 57,
+    "rit4.4.mp3": 53,
+    "rit4.1.mp3": 57
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Tame the sustained hiss on ‘price’ and match the abrupt change in vocal weight and proximity on ‘I’ve had your name.’"
+  },
+  {
+   "pick": "rit4.4.mp3",
+   "order": [
+    "rit4.4.mp3",
+    "rit4.2.mp3",
+    "rit4.3.mp3",
+    "rit4.1.mp3"
+   ],
+   "years": {
+    "rit4.3.mp3": 60,
+    "rit4.4.mp3": 55,
+    "rit4.1.mp3": 56,
+    "rit4.2.mp3": 57
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "The voice thins and changes colour between lines. Match the resonance, retain more chest grain, and ease the conspicuous pauses around “because”."
+  },
+  {
+   "pick": "rit4.1.mp3",
+   "order": [
+    "rit4.1.mp3",
+    "rit4.4.mp3",
+    "rit4.2.mp3",
+    "rit4.3.mp3"
+   ],
+   "years": {
+    "rit4.4.mp3": 61,
+    "rit4.1.mp3": 57,
+    "rit4.2.mp3": 55,
+    "rit4.3.mp3": 55
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Remove the repeated mouth clicks. Match the louder, harsher final line to the earlier vocal weight and room tone. Keep the delivery understated."
+  }
+ ],
+ "usd": 0.1168,
+ "usd_all": 2.316,
+ "cap": 3.0
+}
