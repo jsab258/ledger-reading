@@ -84,6 +84,13 @@
    "input_tokens": 135134,
    "output_tokens": 4304,
    "usd": 1.26
+  },
+  {
+   "date": "2026-12-31",
+   "what": "movement, faults in the envelope film of 31 December",
+   "input_tokens": 41529,
+   "output_tokens": 1394,
+   "usd": 0.39
   }
  ],
  "use_from_22_dec": "pictures, his word of 22 Dec 07:48; Astra no longer judges the AI tester's runs (Claude Opus 5.6 does)"
