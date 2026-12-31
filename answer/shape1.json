@@ -1,0 +1,37 @@
+{
+ "name": "shape1",
+ "kind": "pair",
+ "summary": {
+  "shape1.1.mp3": {
+   "mean_place": 1,
+   "picked": 2
+  },
+  "shape1.2.mp3": {
+   "mean_place": 2,
+   "picked": 0
+  }
+ },
+ "turns": [
+  {
+   "pick": "shape1.1.mp3",
+   "order": [
+    "shape1.1.mp3",
+    "shape1.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "B rushes through the little words, with less breath, less vocal grain and a curiously uniform weight behind each phrase."
+  },
+  {
+   "pick": "shape1.1.mp3",
+   "order": [
+    "shape1.1.mp3",
+    "shape1.2.mp3"
+   ],
+   "sure": 4,
+   "gives_away": "A rushes the connective words and lands its stresses rather mechanically. B has more breath, vocal weight and a convincing undercurrent of impatience."
+  }
+ ],
+ "usd": 0.0174,
+ "usd_all": 2.9,
+ "cap": 3.0
+}
