@@ -1,0 +1,99 @@
+{
+ "name": "dan8",
+ "kind": "order",
+ "summary": {
+  "dan8.1.mp3": {
+   "mean_place": 2.75,
+   "picked": 1,
+   "years": 29.5
+  },
+  "dan8.2.mp3": {
+   "mean_place": 2.25,
+   "picked": 1,
+   "years": 26.5
+  },
+  "dan8.3.mp3": {
+   "mean_place": 2.75,
+   "picked": 0,
+   "years": 34.5
+  },
+  "dan8.4.mp3": {
+   "mean_place": 2.25,
+   "picked": 1,
+   "years": 30.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "dan8.4.mp3",
+   "order": [
+    "dan8.4.mp3",
+    "dan8.3.mp3",
+    "dan8.2.mp3",
+    "dan8.1.mp3"
+   ],
+   "years": {
+    "dan8.1.mp3": 35,
+    "dan8.2.mp3": 32,
+    "dan8.3.mp3": 31,
+    "dan8.4.mp3": 28
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and southern-sounding. Needs stronger Humber vowels, more smoker’s rasp and less of a pitch jump into the laugh."
+  },
+  {
+   "pick": "none",
+   "order": [
+    "dan8.4.mp3",
+    "dan8.3.mp3",
+    "dan8.2.mp3",
+    "dan8.1.mp3"
+   ],
+   "years": {
+    "dan8.2.mp3": 24,
+    "dan8.3.mp3": 34,
+    "dan8.4.mp3": 29,
+    "dan8.1.mp3": 28
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and southern-sounding. The pitch jumps into a boyish register on ‘funny’. Needs more smoker’s grain, Humber vowels and sustained swagger."
+  },
+  {
+   "pick": "dan8.2.mp3",
+   "order": [
+    "dan8.2.mp3",
+    "dan8.1.mp3",
+    "dan8.4.mp3",
+    "dan8.3.mp3"
+   ],
+   "years": {
+    "dan8.3.mp3": 35,
+    "dan8.4.mp3": 32,
+    "dan8.1.mp3": 30,
+    "dan8.2.mp3": 27
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and light through the throat. Needs more smoker’s grain, a stronger Humber accent and less abrupt pitch changes around the laugh."
+  },
+  {
+   "pick": "dan8.1.mp3",
+   "order": [
+    "dan8.1.mp3",
+    "dan8.2.mp3",
+    "dan8.3.mp3",
+    "dan8.4.mp3"
+   ],
+   "years": {
+    "dan8.4.mp3": 35,
+    "dan8.1.mp3": 29,
+    "dan8.2.mp3": 26,
+    "dan8.3.mp3": 37
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "The shout suddenly sounds older and heavier. Keep the wiry edge throughout, roughen the breath slightly and strengthen the Grimsby vowels."
+  }
+ ],
+ "usd": 0.0918,
+ "usd_all": 2.644,
+ "cap": 3.0
+}
