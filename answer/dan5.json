@@ -1,0 +1,99 @@
+{
+ "name": "dan5",
+ "kind": "order",
+ "summary": {
+  "dan5.1.mp3": {
+   "mean_place": 2,
+   "picked": 0,
+   "years": 31.0
+  },
+  "dan5.2.mp3": {
+   "mean_place": 1,
+   "picked": 4,
+   "years": 27.5
+  },
+  "dan5.3.mp3": {
+   "mean_place": 4,
+   "picked": 0,
+   "years": 34.0
+  },
+  "dan5.4.mp3": {
+   "mean_place": 3,
+   "picked": 0,
+   "years": 31.5
+  }
+ },
+ "turns": [
+  {
+   "pick": "dan5.2.mp3",
+   "order": [
+    "dan5.2.mp3",
+    "dan5.1.mp3",
+    "dan5.4.mp3",
+    "dan5.3.mp3"
+   ],
+   "years": {
+    "dan5.1.mp3": 32,
+    "dan5.2.mp3": 28,
+    "dan5.3.mp3": 34,
+    "dan5.4.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Laughs are too rhythmically similar. Vocal weight and resonance shift between lines. Needs more smoker’s rasp and a stronger Humber accent."
+  },
+  {
+   "pick": "dan5.2.mp3",
+   "order": [
+    "dan5.2.mp3",
+    "dan5.1.mp3",
+    "dan5.4.mp3",
+    "dan5.3.mp3"
+   ],
+   "years": {
+    "dan5.2.mp3": 26,
+    "dan5.3.mp3": 34,
+    "dan5.4.mp3": 32,
+    "dan5.1.mp3": 29
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and southern-sounding. Needs more Humber vowels, smoker’s rasp, chest weight and reckless swagger. Laughter should spill more naturally into speech."
+  },
+  {
+   "pick": "dan5.2.mp3",
+   "order": [
+    "dan5.2.mp3",
+    "dan5.1.mp3",
+    "dan5.4.mp3",
+    "dan5.3.mp3"
+   ],
+   "years": {
+    "dan5.3.mp3": 35,
+    "dan5.4.mp3": 31,
+    "dan5.1.mp3": 30,
+    "dan5.2.mp3": 28
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and polite. Needs more smoker’s rasp, stronger Grimsby vowels, and laughter spilling into the words rather than sitting between them."
+  },
+  {
+   "pick": "dan5.2.mp3",
+   "order": [
+    "dan5.2.mp3",
+    "dan5.1.mp3",
+    "dan5.4.mp3",
+    "dan5.3.mp3"
+   ],
+   "years": {
+    "dan5.4.mp3": 32,
+    "dan5.1.mp3": 34,
+    "dan5.2.mp3": 27,
+    "dan5.3.mp3": 31
+   },
+   "best_is": "Still not right",
+   "wrong_with_best": "Too clean and light, with southern-sounding vowels. Needs more Grimsby, a smoker’s edge, and laughter that spills into the words."
+  }
+ ],
+ "usd": 0.0995,
+ "usd_all": 1.963,
+ "cap": 3.0
+}
