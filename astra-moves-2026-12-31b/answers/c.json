@@ -1,0 +1,739 @@
+{
+ "id": "c",
+ "answer": {
+  "movements": [
+   {
+    "number": 1,
+    "verdict": "ok",
+    "sure": 5,
+    "faults": [
+     {
+      "start": 6.6,
+      "end": 8.1,
+      "body_part": "hands and thighs",
+      "what": "Several fingertips sink into the thighs before the hands release."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "verdict": "ok",
+    "sure": 4,
+    "faults": [
+     {
+      "start": 13.5,
+      "end": 15.2,
+      "body_part": "neck and shoulders",
+      "what": "The large upward head turn gets very little accompanying movement from the shoulders."
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "verdict": "ok",
+    "sure": 4,
+    "faults": [
+     {
+      "start": 19.2,
+      "end": 29.2,
+      "body_part": "chest and hips",
+      "what": "Breathing is barely perceptible; the body stays unusually rigid beneath the turning head."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "verdict": "ok",
+    "sure": 4,
+    "faults": []
+   },
+   {
+    "number": 5,
+    "verdict": "ok",
+    "sure": 5,
+    "faults": []
+   },
+   {
+    "number": 6,
+    "verdict": "ok",
+    "sure": 4,
+    "faults": [
+     {
+      "start": 55.65,
+      "end": 56.95,
+      "body_part": "head and right wrist",
+      "what": "The pronounced sideways head roll while sipping makes the mug follow an awkward arc."
+     },
+     {
+      "start": 56.95,
+      "end": 58.35,
+      "body_part": "lips and jaw",
+      "what": "Little visible lip adjustment against the rim or swallowing movement as the mug leaves."
+     }
+    ]
+   }
+  ]
+ },
+ "reads": [
+  {
+   "start_seconds": 0.0,
+   "end_seconds": 5.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 170,
+     "width": 320
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 5.0,
+   "end_seconds": 10.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 170,
+     "width": 320
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 10.0,
+   "end_seconds": 15.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 136,
+     "width": 256
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 15.0,
+   "end_seconds": 20.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 170,
+     "width": 320
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 20.0,
+   "end_seconds": 25.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 640,
+     "width": 340,
+     "x": 490,
+     "y": 40
+    },
+    "fps": 8.0,
+    "size": {
+     "height": 283,
+     "width": 150
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 25.0,
+   "end_seconds": 30.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 153,
+     "width": 288
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 30.0,
+   "end_seconds": 35.0,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 680,
+     "width": 510,
+     "x": 375,
+     "y": 0
+    },
+    "fps": 8.0,
+    "size": {
+     "height": 240,
+     "width": 180
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 35.0,
+   "end_seconds": 39.25,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 187,
+     "width": 352
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 39.25,
+   "end_seconds": 44.25,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 680,
+     "width": 460,
+     "x": 410,
+     "y": 0
+    },
+    "fps": 8.0,
+    "size": {
+     "height": 238,
+     "width": 161
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 44.25,
+   "end_seconds": 49.25,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 170,
+     "width": 320
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 49.25,
+   "end_seconds": 54.25,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 560,
+     "width": 580,
+     "x": 350,
+     "y": 20
+    },
+    "fps": 8.0,
+    "size": {
+     "height": 232,
+     "width": 240
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 54.25,
+   "end_seconds": 59.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "fps": 8.0,
+    "size": {
+     "height": 204,
+     "width": 384
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.7,
+   "end_seconds": 3.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 218,
+     "width": 288,
+     "x": 460,
+     "y": 462
+    },
+    "fps": 24.0,
+    "size": {
+     "height": 168,
+     "width": 222
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 7.2,
+   "end_seconds": 8.55,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 242,
+     "width": 374,
+     "x": 442,
+     "y": 298
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 194,
+     "width": 300
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 6.8,
+   "end_seconds": 7.05,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 300,
+     "width": 450,
+     "x": 410,
+     "y": 310
+    },
+    "fps": 20.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 16.6,
+   "end_seconds": 17.6,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 340,
+     "width": 411,
+     "x": 448,
+     "y": 275
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 225,
+     "width": 272
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 13.45,
+   "end_seconds": 14.95,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 344,
+     "width": 280,
+     "x": 484,
+     "y": 169
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 226,
+     "width": 184
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 21.4,
+   "end_seconds": 22.55,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 416,
+     "width": 240,
+     "x": 550,
+     "y": 56
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 270,
+     "width": 156
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 26.1,
+   "end_seconds": 27.1,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 585,
+     "width": 312,
+     "x": 439,
+     "y": 0
+    },
+    "fps": 12.0,
+    "size": {
+     "height": 390,
+     "width": 208
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 27.25,
+   "end_seconds": 27.65,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 195,
+     "width": 198,
+     "x": 536,
+     "y": 393
+    },
+    "fps": 15.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 37.0,
+   "end_seconds": 37.8,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 546,
+     "width": 500,
+     "x": 486,
+     "y": 0
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 284,
+     "width": 260
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 34.45,
+   "end_seconds": 34.95,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 226,
+     "width": 407,
+     "x": 526,
+     "y": 300
+    },
+    "fps": 12.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 38.23,
+   "end_seconds": 38.8,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 338,
+     "width": 280,
+     "x": 507,
+     "y": 0
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 220,
+     "width": 182
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 44.0,
+   "end_seconds": 45.3,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 345,
+     "width": 558,
+     "x": 375,
+     "y": 110
+    },
+    "fps": 12.0,
+    "size": {
+     "height": 171,
+     "width": 276
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 45.6,
+   "end_seconds": 45.8,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 374,
+     "width": 486,
+     "x": 346,
+     "y": 60
+    },
+    "fps": 15.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 54.5,
+   "end_seconds": 55.5,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 521,
+     "width": 258,
+     "x": 401,
+     "y": 155
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 297,
+     "width": 147
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 55.42,
+   "end_seconds": 56.82,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 264,
+     "width": 284,
+     "x": 453,
+     "y": 42
+    },
+    "fps": 20.0,
+    "size": {
+     "height": 212,
+     "width": 228
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 56.82,
+   "end_seconds": 58.4,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 192,
+     "width": 220,
+     "x": 428,
+     "y": 118
+    },
+    "fps": 20.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 48.57,
+   "end_seconds": 50.22,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 316,
+     "width": 218,
+     "x": 491,
+     "y": 93
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 213,
+     "width": 147
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 52.07,
+   "end_seconds": 53.61,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 274,
+     "width": 219,
+     "x": 488,
+     "y": 151
+    },
+    "fps": 16.0,
+    "size": {
+     "height": 189,
+     "width": 151
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 29.5,
+   "end_seconds": 30.2,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 625,
+     "width": 339,
+     "x": 500,
+     "y": 55
+    },
+    "fps": 12.0,
+    "size": {
+     "height": 387,
+     "width": 210
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 1.4,
+   "end_seconds": 2.63,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 489,
+     "width": 295,
+     "x": 438,
+     "y": 159
+    },
+    "fps": 15.0,
+    "size": {
+     "height": 262,
+     "width": 158
+    }
+   }
+  },
+  {},
+  {
+   "start_seconds": 25.3,
+   "end_seconds": 29.19,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 437,
+     "width": 270,
+     "x": 470,
+     "y": 0
+    },
+    "fps": 2.0
+   }
+  },
+  {},
+  {
+   "start_seconds": 15.22,
+   "end_seconds": 19.18,
+   "modalities": [
+    "frames"
+   ],
+   "frames": {
+    "crop": {
+     "height": 590,
+     "width": 420,
+     "x": 429,
+     "y": 0
+    },
+    "fps": 2.0,
+    "size": {
+     "height": 384,
+     "width": 273
+    }
+   }
+  },
+  {}
+ ],
+ "usage": {
+  "input_tokens": 71302,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 4448,
+  "output_tokens_details": {
+   "reasoning_tokens": 830
+  },
+  "total_tokens": 75750
+ },
+ "seconds": 188.5,
+ "model": "gpt-6.3-astra"
+}
