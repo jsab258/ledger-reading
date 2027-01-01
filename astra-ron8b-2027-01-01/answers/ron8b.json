@@ -1,0 +1,66 @@
+{
+ "id": "ron8b",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "points": 82,
+    "from": "Southern England, fairly standard English",
+    "age": 55,
+    "sentences": "natural",
+    "faults": [
+     "Slightly boxy, grainy sound",
+     "Last two sentences delivered rather briskly",
+     "More polished than a weathered docker"
+    ]
+   },
+   {
+    "clip": "B",
+    "points": 72,
+    "from": "Southern England, fairly standard English",
+    "age": 57,
+    "sentences": "cut apart",
+    "faults": [
+     "Long dead pause before the admission",
+     "Slight metallic doubling around funeral flowers",
+     "Final sentence sounds softer and more muffled",
+     "Little emotional movement in the delivery"
+    ]
+   },
+   {
+    "clip": "C",
+    "points": 78,
+    "from": "Southern England, slight London colouring",
+    "age": 58,
+    "sentences": "natural",
+    "faults": [
+     "First two thoughts run together slightly",
+     "Rather conspicuous silence before the last sentence",
+     "Faint hollow metallic quality to the voice",
+     "Ending sounds slightly muffled"
+    ]
+   }
+  ],
+  "same_man": true,
+  "worst": "B. The long silence and change in vocal texture make the confession sound assembled rather than spoken to somebody."
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 681,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 0,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 457,
+  "output_tokens_details": {
+   "reasoning_tokens": 237
+  },
+  "total_tokens": 1138
+ },
+ "seconds": 11.6,
+ "model": "gpt-6.3-astra"
+}
