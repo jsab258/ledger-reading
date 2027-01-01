@@ -1,0 +1,11 @@
+[
+ {
+  "id": "ron8b",
+  "clips": [
+   "a1_A.mp3",
+   "b1_A.mp3",
+   "c1_A.mp3"
+  ],
+  "ask": "You hear lines spoken for a video game set in Britain in 1990. Nobody tells you how the clips were made. Listen to the sound itself: accent, age, melody, timing, breath, anything doubled, muffled, cut or metallic. Three clips, one man: a docker of 58, worn, unhurried, few words. A: \"I've washed that car a year, boss. Today's the first time I've driven her. My feet couldn't find the pedals.\" B: \"I pawned Mickey's watch to buy his funeral flowers. I should've told you last night.\" C: \"Mickey used to stand where you are, boss. He never said a word either. You'd hear him wind his watch.\" For each clip: does it sound like a living man who is talking to somebody? Are the sentences separate thoughts, or strung together, or cut apart by pauses that are too long or too even? Is it the same man in all three? What is wrong? Answer with JSON only: {\"clips\": [{\"clip\": \"A\", \"points\": 0 to 100 (100 = a living man in a studio), \"from\": \"at most 6 words\", \"age\": 50, \"sentences\": \"natural\" or \"strung together\" or \"cut apart\", \"faults\": [\"at most 12 words\"]}], \"same_man\": true or false, \"worst\": \"at most 25 words\"}"
+ }
+]
