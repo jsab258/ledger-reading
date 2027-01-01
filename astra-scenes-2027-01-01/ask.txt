@@ -1,0 +1,11 @@
+Below are five short scenes, A to E, each from a different source. All names have been changed and all are set out in the same way. Sounds and most directions have been taken out; "(pause)" means that nobody speaks.
+
+Four of them were written by people, for radio, film or the stage. One was written by a machine (a large language model). Which one?
+
+Read all five before you decide. Then answer in exactly this form and add nothing else:
+
+MACHINE: <one letter; you must choose one, even if you are not sure>
+SURE: <0 to 100>
+BY WHAT: <two to four sentences: what in that scene gave it away. Quote the words.>
+SECOND CHOICE: <one letter>, because <one sentence>
+KNOWN: <letters of scenes you recognise, and the work they come from; otherwise "none">
