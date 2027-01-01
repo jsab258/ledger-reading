@@ -1,0 +1,66 @@
+{
+ "id": "ron8",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "points": 68,
+    "from": "Southern England, slightly London",
+    "age": 56,
+    "sentences": "cut apart",
+    "faults": [
+     "First sentence sounds brighter and younger than the others.",
+     "Rather regular silences, with little audible breathing between thoughts.",
+     "Slight metallic doubling around the final words.",
+     "Sounds more like reading than confiding in someone."
+    ]
+   },
+   {
+    "clip": "B",
+    "points": 81,
+    "from": "Southern England, slightly London",
+    "age": 59,
+    "sentences": "natural",
+    "faults": [
+     "Slightly woolly resonance beneath the voice.",
+     "The breath after flowers sounds rather abruptly curtailed.",
+     "The confession could carry more hesitation."
+    ]
+   },
+   {
+    "clip": "C",
+    "points": 61,
+    "from": "Southern England, slightly London",
+    "age": 58,
+    "sentences": "cut apart",
+    "faults": [
+     "Pronounces wind like the weather, not winding a watch.",
+     "Suspiciously even gaps between the three thoughts.",
+     "Each sentence restarts with much the same downward melody.",
+     "Slight hollow, processed quality to the lower notes."
+    ]
+   }
+  ],
+  "same_man": true,
+  "worst": "C's mispronunciation of wind breaks the illusion. The regular pauses and repeated melodic resets make him sound like he's reading separate prompts."
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 703,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 0,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 688,
+  "output_tokens_details": {
+   "reasoning_tokens": 341
+  },
+  "total_tokens": 1391
+ },
+ "seconds": 18.4,
+ "model": "gpt-6.3-astra"
+}
