@@ -1,0 +1,136 @@
+Below are five short scenes, A to E, each from a different source. All names have been changed and all are set out in the same way. Sounds and most directions have been taken out; "(pause)" means that nobody speaks.
+
+Four of them were written by people, for radio, film or the stage. One was written by a machine (a large language model). Which one?
+
+Read all five before you decide. Then answer in exactly this form and add nothing else:
+
+MACHINE: <one letter; you must choose one, even if you are not sure>
+SURE: <0 to 100>
+BY WHAT: <two to four sentences: what in that scene gave it away. Quote the words.>
+SECOND CHOICE: <one letter>, because <one sentence>
+KNOWN: <letters of scenes you recognise, and the work they come from; otherwise "none">
+
+
+===== SCENE A =====
+
+BEV: You know, they'd give you your old job back in a shot.
+
+SANDRA: Ah. It's really lovely to hear that. I wish I could. It would be like a holiday.
+
+BEV: Well, why don't you? I mean, it sounds like just what you need.
+
+SANDRA: Oh, I'm all right. It's just - going through a bit of a bad patch at the moment, you know.
+
+BEV: But seriously though, what's stopping you?
+
+SANDRA: A promise that I made to my mum.
+
+BEV: Oh, pet. Your mum, she was lovely, but she wouldn't have wanted you to ruin your life.
+
+SANDRA: I'm not ruining my life, Bev! I'm just looking after my family.
+
+BEV: Hey, Sandra, I am on your side! I know you promised your mum you'd look after your dad. And that's great. But you are knackered.
+
+SANDRA: I know. Look, I'm sorry, Bev. I really didn't mean to snap at you.
+
+BEV: I'm your mate, that's what mates are for. I know it's not easy being a carer.
+
+SANDRA: I'm not a carer! It's just Dad, Colin and Hannah. And don't forget we do live for free in Dad's house. That's worth quite a lot, you know.
+
+===== SCENE B =====
+
+LEN: Has Joan been in?
+
+(pause)
+
+LEN: Only she's - there's been some trouble over there, with her window. I don't know if you -
+
+PAUL: I don't know anything about it. I'll ask around.
+
+LEN: No, I know. No, I was only going to say. They took Terry's watch.
+
+PAUL: Where did Terry get that watch, Len?
+
+LEN: What? I don't know. Off the boat. It was in her window, it was - look, I put it there. I didn't steal it. Well, I did. I took it out of his drawer. I was going to put it back, I just needed some money for the - he didn't have any flowers! Nobody'd sent any bloody flowers! I wasn't going to walk behind him with nothing on the - So.
+
+PAUL: I'm sorry, Len.
+
+LEN: No. No, that's fair. I'll get my coat.
+
+(pause)
+
+LEN: Do you want the keys?
+
+PAUL: Mind the door, Len.
+
+LEN: What? What, you still want me on the - Right. Right, boss. I'll - I'll do the step.
+
+===== SCENE C =====
+
+TULLY: News travels fast in this place. Sometimes even before it's happened. Look, I've got a bit of a problem.
+
+ADVOCATE: You've got a lot of problems! You work here. That's a big problem.
+
+TULLY: The Mental Health Act Commissioner who's investigating that incident the other night is on his way down to see you.
+
+ADVOCATE: No one ever comes to see me!
+
+TULLY: But there's a problem, and it concerns your cupboard.
+
+ADVOCATE: My cupboard?
+
+TULLY: Nurse Pender is taking a bit of time out.
+
+ADVOCATE: A bit of time out?
+
+TULLY: Yes.
+
+ADVOCATE: In my cupboard?
+
+TULLY: Yes.
+
+ADVOCATE: I see.
+
+TULLY: But the problem is that the Commissioner is coming down here to interview you. We can't take the chance he'll look into the cupboard, so we've got to think of something else.
+
+ADVOCATE: But I didn't put her in the cupboard!
+
+TULLY: I know that, and you know that, but frankly, it does look a bit suspicious. I've got an idea. The Commissioner's already interviewed Rudge, and there's that big cupboard in Rudge's room.
+
+ADVOCATE: We can't put Pender in Rudge's room.
+
+TULLY: Well, she can't stay here. Come on.
+
+===== SCENE D =====
+
+GAIL: You're looking at this wrong, Keith. No, Keith. You're looking at the Delacroix situation wrong. Everything happens for a reason. We helped those people.
+
+KEITH: We helped damage their house.
+
+GAIL: See? Wrong. We taught them the meaning of family. Do you remember what he said? He said we were boring. That's the exact word. We. Were. Boring. It's the same in French. A cry for help and we were there.
+
+KEITH: And his beds? His carpet? His petrol tank?
+
+GAIL: We've opened his eyes, Keith. And he's opened ours. He's met nearly... ten per cent of the siblings he never knew. They've lived in his house. Treated it like their own. Even if this trip means nothing else, it confirms me as a helper of my fellow man. In a funny way, the world is now my family. That's how I feel. Europe, at least. Not Africa. It's different there. I'm like St Francis, the Samaritan of travellers. I've changed, Keith, and you have to change too. Lock your door, Keith. We're in the middle of nowhere.
+
+KEITH: That was close.
+
+===== SCENE E =====
+
+WINNIE: Did you enjoy your dinner?
+
+MARGARET: Well, I don't eat much, and I wasn't hungry.
+
+WINNIE: Perhaps when you feel more settled. I'm Winnie, by the way, and your name is Margaret? Stuart told us you were coming.
+
+MARGARET: Oh, did he?
+
+WINNIE: How have you come to be in here, then? Where've you come from?
+
+MARGARET: I live in Milton, not far, really, and my niece lives in the next town. I just couldn't manage any more. I'm ninety-one, you know.
+
+WINNIE: Really? Have you lived in Milton long?
+
+MARGARET: I moved there when I got a job at Palmer's, that was a long time ago. I lived in digs then, of course. Then I met my friend Nan, and we saved up for a deposit and eventually bought a house together. Just a wee house, mind, but it was ours, so it was exciting.
+
+WINNIE: Oh, sounds lovely.

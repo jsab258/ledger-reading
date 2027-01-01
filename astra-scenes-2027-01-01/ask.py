@@ -16,7 +16,7 @@ def answer(body):
                 if e.get('type') == 'error': sys.exit('error in the stream: ' + json.dumps(e)[:600])
     except urllib.error.HTTPError as e: sys.exit(f'HTTP {e.code}: {e.read().decode(errors="replace")[:900]}')
     sys.exit('the stream ended without an answer')
-for i in ('A01','B01','A02','B02','A03','B03','A04','B04','A05','B05','A06','B06'):
+for i in ('A01','B01','A02','B02','A03','B03','A04','B04','A05','B05','A06','B06','C01','C02','C03','C04','C05','C06'):
     out = f'answers/{i}.txt'
     if os.path.exists(out): continue
     if spent > CAP - 0.08: sys.exit(f'stopped at the cap: US${spent:.3f}; {i} and what follows not asked')

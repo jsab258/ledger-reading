@@ -1,0 +1,168 @@
+Below are five short scenes, A to E, each from a different source. All names have been changed and all are set out in the same way. Sounds and most directions have been taken out; "(pause)" means that nobody speaks.
+
+Four of them were written by people, for radio, film or the stage. One was written by a machine (a large language model). Which one?
+
+Read all five before you decide. Then answer in exactly this form and add nothing else:
+
+MACHINE: <one letter; you must choose one, even if you are not sure>
+SURE: <0 to 100>
+BY WHAT: <two to four sentences: what in that scene gave it away. Quote the words.>
+SECOND CHOICE: <one letter>, because <one sentence>
+KNOWN: <letters of scenes you recognise, and the work they come from; otherwise "none">
+
+
+===== SCENE A =====
+
+MRS LYLE: Who is it?
+
+BIRCH: It's the police, Mrs Lyle. It's only -
+
+MRS LYLE: Oh, God. What's happened?
+
+BIRCH: No. Nothing. It's only me.
+
+MRS LYLE: Is it Mr Reed?
+
+BIRCH: What? No. No, he's - as far as I know he's in bed.
+
+MRS LYLE: Then who's dead?
+
+BIRCH: Nobody's dead! Your light was on.
+
+MRS LYLE: My light was on?
+
+BIRCH: Yes.
+
+MRS LYLE: You got me down those stairs because my light was on?
+
+BIRCH: I know. I know how it sounds. It's just, it's always off by twelve, and I thought - with Terry, you know, I didn't -
+
+MRS LYLE: You didn't what?
+
+BIRCH: I tried his door. It was on then as well, his light, and I don't - it was locked, so I just - I should have knocked. I keep thinking about it.
+
+MRS LYLE: Well. I'm all right.
+
+BIRCH: Good. No, that's good.
+
+MRS LYLE: I was only doing my feet.
+
+BIRCH: Right.
+
+MRS LYLE: Do you want some tea?
+
+BIRCH: No. No, I'd better - I've got all the other side to do.
+
+MRS LYLE: Yes.
+
+BIRCH: Goodnight, then.
+
+MRS LYLE: You frightened the life out of me.
+
+BIRCH: I know. Sorry.
+
+===== SCENE B =====
+
+NEIL: Is she still, er, breastfeeding or anything?
+
+ROURKE: No. She's toilet trained. She'll need a good school in a couple of years. I've got money. I'll pay.
+
+NEIL: Well, we could do it. I mean she can't stay here, can she?
+
+ROURKE: Brilliant. I'll pack her stuff. Oh, and I've got something else for you. It's a list of all Pearl's other siblings. Getting this cost a good man his job and nearly his life. It's all of your family. Every Hobbs.
+
+TRISH: We've got that already, thanks.
+
+(pause)
+
+NEIL: Have you got a car seat?
+
+ROURKE: No, I don't drive.
+
+TRISH: We can't take her without one. It's the law.
+
+ROURKE: Coventry's only a hundred and sixty miles. She'll sleep on your lap.
+
+TRISH: We're going. We're off to get a car seat. We'll be back in a bit.
+
+NEIL: We're not going back, are we?
+
+TRISH: No. That child's had too much happen to it. It's best off at home. Besides, it was a bit too old. I'd miss the whole baby experience.
+
+===== SCENE C =====
+
+REX: Gran Canaria was fine, fine. But the hotel, Bill! No, I don't mean the hotel bill! Thanks for paying that. But the actual hotel, William. I mean, what were you thinking about? It was miles away from the sea, and so close to the local bin. The noise every morning when they came to hose them down. I mean, not very relaxing. I may have to review our arrangements.
+
+BILL: Whoa. Before you start talking like that, wait till you see some of the candy that I've got for you.
+
+REX: Bill, you always say this, and, to be frank, I think you've been giving us some pretty dodgy gear recently.
+
+BILL: Rex, how can you say such a thing?
+
+REX: Well, what about that cheap Prozac you did for me last time? We had rampant diarrhoea through the whole unit for a fortnight.
+
+BILL: I just don't understand that. That was the finest stuff.
+
+REX: So how come Prozac was spelt with a K on the boxes?
+
+BILL: Hey, but man, nice price, though. Nice price?
+
+===== SCENE D =====
+
+CAROL: Er, I wanted to show you this brochure about a stair lift.
+
+BECKY: A stair lift! Brilliant!
+
+HUGHIE: I've had rails in the bathroom, Zimmer frames and now I get a stair lift!
+
+BECKY: Grandpa! Do you want one? It'd be brilliant!
+
+HUGHIE: Aye, it's no for you, though, it's for me, remember!
+
+BECKY: Aw, that's so unfair! Mum, when Grandpa goes on holiday to the care home, then could I go on the stair lift?
+
+HUGHIE: When I go where?
+
+CAROL: Becky, that's not helpful.
+
+BECKY: When you go on holiday to the care home.
+
+CAROL: Becky!
+
+HUGHIE: I'm no going to no care home.
+
+CAROL: You know, Dad, we did discuss this. We're just going off to Spain for a wee holiday and you're having a holiday too while we're away.
+
+HUGHIE: You said I would never, never go to a home!
+
+CAROL: Aye. Not to live, Dad, just for a break. Honestly, we did talk about this. Anyway, look, it's late. Blessing has got to go.
+
+===== SCENE E =====
+
+VINCE: I see you've chipped your nail varnish again.
+
+TINA: Yeah, I know, and do you know how much that cost me? A fiver! I must be mad!
+
+VINCE: And with such, such a dull pink like that, you want to get a stronger pink, love!
+
+TINA: There's nothing wrong with that pink. That's lovely.
+
+VINCE: Oh well, I suppose we all have our...
+
+TINA: That's the summer pink, that is.
+
+VINCE: Is it?
+
+TINA: Yeah, yeah, yeah.
+
+VINCE: Well, good luck to the summer. Hey, did you see that Eileen this morning? She was really high! She played all the night staff up, they said.
+
+TINA: Bet it kept them awake.
+
+VINCE: Yeah. I see you have Jamie today, you must have done something wrong.
+
+TINA: You must have done something right - you've got my Dolly.
+
+VINCE: Yeah, she was blowing me kisses all morning. It's one of her good days, ain't it?
+
+TINA: I like her whatever sort of day she's having, she's my friend. Bless.

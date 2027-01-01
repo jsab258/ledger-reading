@@ -1,0 +1,162 @@
+Below are five short scenes, A to E, each from a different source. All names have been changed and all are set out in the same way. Sounds and most directions have been taken out; "(pause)" means that nobody speaks.
+
+Four of them were written by people, for radio, film or the stage. One was written by a machine (a large language model). Which one?
+
+Read all five before you decide. Then answer in exactly this form and add nothing else:
+
+MACHINE: <one letter; you must choose one, even if you are not sure>
+SURE: <0 to 100>
+BY WHAT: <two to four sentences: what in that scene gave it away. Quote the words.>
+SECOND CHOICE: <one letter>, because <one sentence>
+KNOWN: <letters of scenes you recognise, and the work they come from; otherwise "none">
+
+
+===== SCENE A =====
+
+BEV: You know, they'd give you your old job back in a shot.
+
+SANDRA: Ah. It's really lovely to hear that. I wish I could. It would be like a holiday.
+
+BEV: Well, why don't you? I mean, it sounds like just what you need.
+
+SANDRA: Oh, I'm all right. It's just - going through a bit of a bad patch at the moment, you know.
+
+BEV: But seriously though, what's stopping you?
+
+SANDRA: A promise that I made to my mum.
+
+BEV: Oh, pet. Your mum, she was lovely, but she wouldn't have wanted you to ruin your life.
+
+SANDRA: I'm not ruining my life, Bev! I'm just looking after my family.
+
+BEV: Hey, Sandra, I am on your side! I know you promised your mum you'd look after your dad. And that's great. But you are knackered.
+
+SANDRA: I know. Look, I'm sorry, Bev. I really didn't mean to snap at you.
+
+BEV: I'm your mate, that's what mates are for. I know it's not easy being a carer.
+
+SANDRA: I'm not a carer! It's just Dad, Colin and Hannah. And don't forget we do live for free in Dad's house. That's worth quite a lot, you know.
+
+===== SCENE B =====
+
+HOLLIS: You'll have to be quick, I've got a woman in the car.
+
+(pause)
+
+HOLLIS: Well, don't all talk at once. Morning, Mrs Pratt.
+
+PAUL: What is it you want, Mr Hollis?
+
+HOLLIS: Twelve pounds. I had to get a man out to Joan's last night, and he - do you know what they charge, at night? He stood there, he had his pyjamas on under his - and I said, hang on, twelve pounds, I'm not - and he said, well, it's up to you, I can go home.
+
+PAUL: It was me, Mr Hollis. What of it?
+
+HOLLIS: What was? What, the window? That was - what did you do that for?
+
+(pause)
+
+HOLLIS: You bloody - I look after that window! She pays me for that! I've had her on the phone half the night, crying, and I said, I'll find him, Joan, don't you worry, I'll find him, and I'll break his - and it was you? Oh, this is embarrassing. Have you got twelve pounds?
+
+(pause)
+
+HOLLIS: No. No, you haven't got twelve pounds, have you? You can't even pay your - here. That's twenty.
+
+PAUL: What does twenty pounds buy you?
+
+HOLLIS: It doesn't buy me anything! I'm trying to be nice! Why does everybody - I want it back, though. And the twelve. I'm not joking. Right. I've got to go to Maidstone.
+
+===== SCENE C =====
+
+VINCE: I see you've chipped your nail varnish again.
+
+TINA: Yeah, I know, and do you know how much that cost me? A fiver! I must be mad!
+
+VINCE: And with such, such a dull pink like that, you want to get a stronger pink, love!
+
+TINA: There's nothing wrong with that pink. That's lovely.
+
+VINCE: Oh well, I suppose we all have our...
+
+TINA: That's the summer pink, that is.
+
+VINCE: Is it?
+
+TINA: Yeah, yeah, yeah.
+
+VINCE: Well, good luck to the summer. Hey, did you see that Eileen this morning? She was really high! She played all the night staff up, they said.
+
+TINA: Bet it kept them awake.
+
+VINCE: Yeah. I see you have Jamie today, you must have done something wrong.
+
+TINA: You must have done something right - you've got my Dolly.
+
+VINCE: Yeah, she was blowing me kisses all morning. It's one of her good days, ain't it?
+
+TINA: I like her whatever sort of day she's having, she's my friend. Bless.
+
+===== SCENE D =====
+
+SIMON: Fay. I don't want to scare you.
+
+FAY: It's too late for that. But my love for you must be unconditional. And time is a great healer.
+
+SIMON: No, I don't want to scare you, but I think we're being followed.
+
+FAY: Perry, I think Simon's just noticed you.
+
+SIMON: This is serious. I think my dad - my shop dad - might be trailing us.
+
+FAY: What? Why?
+
+SIMON: He's quite attached to me. And nobody else knows all the Warhammer siege weapon categories. And I've got this. There wasn't time to plan financially. It's his credit card. I haven't used it.
+
+FAY: Simon, they can trace these. They're like mobile phones. He'll know exactly where we are!
+
+SIMON: There's been a car following us.
+
+FAY: We'll face him. We've faced worse.
+
+SIMON: You don't know what he's like. He's got an encyclopaedic military knowledge.
+
+FAY: Well, you know about elves. Use that against him.
+
+SIMON: He's got a temper, Fay. And a shop full of weaponry. Some real.
+
+FAY: Face him, Simon. You've never run away from anything in your life before. Use elven magic if you must, but face him. This is your battle.
+
+===== SCENE E =====
+
+TULLY: News travels fast in this place. Sometimes even before it's happened. Look, I've got a bit of a problem.
+
+ADVOCATE: You've got a lot of problems! You work here. That's a big problem.
+
+TULLY: The Mental Health Act Commissioner who's investigating that incident the other night is on his way down to see you.
+
+ADVOCATE: No one ever comes to see me!
+
+TULLY: But there's a problem, and it concerns your cupboard.
+
+ADVOCATE: My cupboard?
+
+TULLY: Nurse Pender is taking a bit of time out.
+
+ADVOCATE: A bit of time out?
+
+TULLY: Yes.
+
+ADVOCATE: In my cupboard?
+
+TULLY: Yes.
+
+ADVOCATE: I see.
+
+TULLY: But the problem is that the Commissioner is coming down here to interview you. We can't take the chance he'll look into the cupboard, so we've got to think of something else.
+
+ADVOCATE: But I didn't put her in the cupboard!
+
+TULLY: I know that, and you know that, but frankly, it does look a bit suspicious. I've got an idea. The Commissioner's already interviewed Rudge, and there's that big cupboard in Rudge's room.
+
+ADVOCATE: We can't put Pender in Rudge's room.
+
+TULLY: Well, she can't stay here. Come on.

@@ -1,0 +1,136 @@
+Below are five short scenes, A to E, each from a different source. All names have been changed and all are set out in the same way. Sounds and most directions have been taken out; "(pause)" means that nobody speaks.
+
+Four of them were written by people, for radio, film or the stage. One was written by a machine (a large language model). Which one?
+
+Read all five before you decide. Then answer in exactly this form and add nothing else:
+
+MACHINE: <one letter; you must choose one, even if you are not sure>
+SURE: <0 to 100>
+BY WHAT: <two to four sentences: what in that scene gave it away. Quote the words.>
+SECOND CHOICE: <one letter>, because <one sentence>
+KNOWN: <letters of scenes you recognise, and the work they come from; otherwise "none">
+
+
+===== SCENE A =====
+
+HOLLIS: You'll have to be quick, I've got a woman in the car.
+
+(pause)
+
+HOLLIS: Well, don't all talk at once. Morning, Mrs Pratt.
+
+PAUL: What is it you want, Mr Hollis?
+
+HOLLIS: Twelve pounds. I had to get a man out to Joan's last night, and he - do you know what they charge, at night? He stood there, he had his pyjamas on under his - and I said, hang on, twelve pounds, I'm not - and he said, well, it's up to you, I can go home.
+
+PAUL: It was me, Mr Hollis. What of it?
+
+HOLLIS: What was? What, the window? That was - what did you do that for?
+
+(pause)
+
+HOLLIS: You bloody - I look after that window! She pays me for that! I've had her on the phone half the night, crying, and I said, I'll find him, Joan, don't you worry, I'll find him, and I'll break his - and it was you? Oh, this is embarrassing. Have you got twelve pounds?
+
+(pause)
+
+HOLLIS: No. No, you haven't got twelve pounds, have you? You can't even pay your - here. That's twenty.
+
+PAUL: What does twenty pounds buy you?
+
+HOLLIS: It doesn't buy me anything! I'm trying to be nice! Why does everybody - I want it back, though. And the twelve. I'm not joking. Right. I've got to go to Maidstone.
+
+===== SCENE B =====
+
+STEPH: Things any better? Did the social come?
+
+MOIRA: No, not for my dad, they didn't.
+
+STEPH: What? It's been months now!
+
+MOIRA: And we're still waiting! But did you hear what happened about Kelly?
+
+STEPH: No?
+
+MOIRA: Oh, I can't believe this, wait till you hear this. Kelly's been playing up at school, mucking about in class, cheeking the teachers, not doing her homework.
+
+STEPH: That doesn't sound like Kelly.
+
+MOIRA: Och, it's the new school, she's never really settled down, and apparently her behaviour was getting to the point when they were thinking about excluding her.
+
+STEPH: My God, Moira, that's serious!
+
+MOIRA: Aye, well, the school rang up wanting a meeting and it was the night of that dreadful anniversary meal, and I basically told them just to get lost.
+
+STEPH: What?
+
+MOIRA: Well, I just couldn't cope with it. So the school thought something dodgy was happening to Kelly at home, and they get this social worker on the case. And she came round like a shot.
+
+===== SCENE C =====
+
+GAIL: You're looking at this wrong, Keith. No, Keith. You're looking at the Delacroix situation wrong. Everything happens for a reason. We helped those people.
+
+KEITH: We helped damage their house.
+
+GAIL: See? Wrong. We taught them the meaning of family. Do you remember what he said? He said we were boring. That's the exact word. We. Were. Boring. It's the same in French. A cry for help and we were there.
+
+KEITH: And his beds? His carpet? His petrol tank?
+
+GAIL: We've opened his eyes, Keith. And he's opened ours. He's met nearly... ten per cent of the siblings he never knew. They've lived in his house. Treated it like their own. Even if this trip means nothing else, it confirms me as a helper of my fellow man. In a funny way, the world is now my family. That's how I feel. Europe, at least. Not Africa. It's different there. I'm like St Francis, the Samaritan of travellers. I've changed, Keith, and you have to change too. Lock your door, Keith. We're in the middle of nowhere.
+
+KEITH: That was close.
+
+===== SCENE D =====
+
+TULLY: News travels fast in this place. Sometimes even before it's happened. Look, I've got a bit of a problem.
+
+ADVOCATE: You've got a lot of problems! You work here. That's a big problem.
+
+TULLY: The Mental Health Act Commissioner who's investigating that incident the other night is on his way down to see you.
+
+ADVOCATE: No one ever comes to see me!
+
+TULLY: But there's a problem, and it concerns your cupboard.
+
+ADVOCATE: My cupboard?
+
+TULLY: Nurse Pender is taking a bit of time out.
+
+ADVOCATE: A bit of time out?
+
+TULLY: Yes.
+
+ADVOCATE: In my cupboard?
+
+TULLY: Yes.
+
+ADVOCATE: I see.
+
+TULLY: But the problem is that the Commissioner is coming down here to interview you. We can't take the chance he'll look into the cupboard, so we've got to think of something else.
+
+ADVOCATE: But I didn't put her in the cupboard!
+
+TULLY: I know that, and you know that, but frankly, it does look a bit suspicious. I've got an idea. The Commissioner's already interviewed Rudge, and there's that big cupboard in Rudge's room.
+
+ADVOCATE: We can't put Pender in Rudge's room.
+
+TULLY: Well, she can't stay here. Come on.
+
+===== SCENE E =====
+
+WINNIE: Did you enjoy your dinner?
+
+MARGARET: Well, I don't eat much, and I wasn't hungry.
+
+WINNIE: Perhaps when you feel more settled. I'm Winnie, by the way, and your name is Margaret? Stuart told us you were coming.
+
+MARGARET: Oh, did he?
+
+WINNIE: How have you come to be in here, then? Where've you come from?
+
+MARGARET: I live in Milton, not far, really, and my niece lives in the next town. I just couldn't manage any more. I'm ninety-one, you know.
+
+WINNIE: Really? Have you lived in Milton long?
+
+MARGARET: I moved there when I got a job at Palmer's, that was a long time ago. I lived in digs then, of course. Then I met my friend Nan, and we saved up for a deposit and eventually bought a house together. Just a wee house, mind, but it was ours, so it was exciting.
+
+WINNIE: Oh, sounds lovely.
