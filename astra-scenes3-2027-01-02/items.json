@@ -1,0 +1,26 @@
+[
+ {
+  "id": "s1",
+  "clips": [
+   "s1_A.mp3",
+   "s1_B.mp3"
+  ],
+  "ask": "You hear scenes spoken for a video game set in a British port town in 1990. Nobody tells you how the clips were made or which is older. Two clips, two different scenes with the same two people: Ada Vane, 78, and Constable Haigh, 50. Mickey, who ran the office across the road, died there alone some weeks ago, with his light on all night. Clip A: in her front room, half past ten at night. Clip B: in the street, ten past four in the morning. Listen as somebody who watches good British television drama. For each clip: would you go on listening after it ends? Do they talk TO each other, does each line come out of the one before, do the pauses mean something, do the feelings change inside the scene, or is it lines read one after the other? Is every voice one and the same living person all through? Anything doubled, cut, metallic, too even, a word said wrongly, give the second. Be strict: 100 is the best scene you know from such a drama, 50 is a decent radio play by amateurs. Answer with JSON only: {\"clips\": [{\"clip\": \"A\", \"points\": 0 to 100, \"go_on\": true or false, \"why\": \"at most 20 words\", \"talk_to_each_other\": 0 to 100, \"voices_alive\": 0 to 100, \"feeling_changes\": 0 to 100, \"best_second\": 12, \"faults\": [{\"second\": 12, \"what\": \"at most 12 words\"}]}], \"better\": \"A\" or \"B\" or \"equal\", \"what_makes_the_difference\": \"at most 30 words\", \"to_make_the_better_one_great\": \"at most 30 words\"}"
+ },
+ {
+  "id": "s2",
+  "clips": [
+   "s2_A.mp3",
+   "s2_B.mp3"
+  ],
+  "ask": "You hear scenes spoken for a video game set in a British port town in 1990. Nobody tells you how the clips were made or which is older. Two clips, the same moment twice: Ron, a docker of 58 who minds the door, has pawned a dead friend's watch and has to say so to Frank, who runs the office now. Ron does not know that it was Frank who took the watch. Frank is NOT spoken: a pause is left where his short line stands on the screen; do not count those pauses as faults. Clip A, Frank at 11, 20 and 24 seconds. Clip B, Frank at 22, 35, 47 and 60 seconds. Listen as somebody who watches good British television drama. For each clip: would you go on listening after it ends? Do they talk TO each other, does each line come out of the one before, do the pauses mean something, do the feelings change inside the scene, or is it lines read one after the other? Is every voice one and the same living person all through? Anything doubled, cut, metallic, too even, a word said wrongly, give the second. Be strict: 100 is the best scene you know from such a drama, 50 is a decent radio play by amateurs. Answer with JSON only: {\"clips\": [{\"clip\": \"A\", \"points\": 0 to 100, \"go_on\": true or false, \"why\": \"at most 20 words\", \"talk_to_each_other\": 0 to 100, \"voices_alive\": 0 to 100, \"feeling_changes\": 0 to 100, \"best_second\": 12, \"faults\": [{\"second\": 12, \"what\": \"at most 12 words\"}]}], \"better\": \"A\" or \"B\" or \"equal\", \"what_makes_the_difference\": \"at most 30 words\", \"to_make_the_better_one_great\": \"at most 30 words\"}"
+ },
+ {
+  "id": "s3",
+  "clips": [
+   "s3_A.mp3",
+   "s3_B.mp3"
+  ],
+  "ask": "You hear scenes spoken for a video game set in a British port town in 1990. Nobody tells you how the clips were made or which is older. Two clips, the same moment twice: Danny Coomber, a cheerful man who wants something, at Frank's counter the morning after a window was broken. He makes jokes, and he means it. Frank is NOT spoken: a pause is left where his short line stands on the screen; do not count those pauses as faults. Clip A, Frank at 8 and 42 seconds. Clip B, Frank at 31 and 38 seconds. Listen as somebody who watches good British television drama. For each clip: would you go on listening after it ends? Do they talk TO each other, does each line come out of the one before, do the pauses mean something, do the feelings change inside the scene, or is it lines read one after the other? Is every voice one and the same living person all through? Anything doubled, cut, metallic, too even, a word said wrongly, give the second. Be strict: 100 is the best scene you know from such a drama, 50 is a decent radio play by amateurs. Answer with JSON only: {\"clips\": [{\"clip\": \"A\", \"points\": 0 to 100, \"go_on\": true or false, \"why\": \"at most 20 words\", \"talk_to_each_other\": 0 to 100, \"voices_alive\": 0 to 100, \"feeling_changes\": 0 to 100, \"best_second\": 12, \"faults\": [{\"second\": 12, \"what\": \"at most 12 words\"}]}], \"better\": \"A\" or \"B\" or \"equal\", \"what_makes_the_difference\": \"at most 30 words\", \"to_make_the_better_one_great\": \"at most 30 words\"}"
+ }
+]
