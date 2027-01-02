@@ -1,0 +1,113 @@
+{
+ "id": "s2",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "points": 55,
+    "go_on": false,
+    "why": "The watch matters to him briefly, but mostly he's delivering information rather than risking Frank's good opinion.",
+    "talk_to_each_other": 46,
+    "voices_alive": 55,
+    "feeling_changes": 51,
+    "best_second": 18,
+    "faults": [
+     {
+      "second": 3,
+      "what": "Oddly emphatic 'has'; sounds like he's correcting somebody."
+     },
+     {
+      "second": 5,
+      "what": "Background hiss comes up abruptly between phrases."
+     },
+     {
+      "second": 6,
+      "what": "Break after 'that' sounds cut rather than caught in his throat."
+     },
+     {
+      "second": 14,
+      "what": "'To him' comes out sounding like 'to E.M.'"
+     },
+     {
+      "second": 16,
+      "what": "Three recollections delivered with much the same measured downward cadence."
+     },
+     {
+      "second": 22,
+      "what": "'Only a watch' surprisingly untroubled after that lovely admission."
+     },
+     {
+      "second": 26,
+      "what": "Voice suddenly fuller and closer on 'Right, boss'."
+     }
+    ]
+   },
+   {
+    "clip": "B",
+    "points": 77,
+    "go_on": true,
+    "why": "He keeps anticipating his dismissal. The indignation when Frank fails to ask is painfully funny and entirely human.",
+    "talk_to_each_other": 82,
+    "voices_alive": 70,
+    "feeling_changes": 85,
+    "best_second": 45,
+    "faults": [
+     {
+      "second": 6,
+      "what": "'Right' sounds considerably deeper and nearer than the opening voice."
+     },
+     {
+      "second": 10,
+      "what": "Keys described in rather evenly spaced, demonstrative beats."
+     },
+     {
+      "second": 15,
+      "what": "Change of vocal weight and room sound on 'Well'."
+     },
+     {
+      "second": 31,
+      "what": "Confession arrives very cleanly; little struggle getting the words out."
+     },
+     {
+      "second": 38,
+      "what": "'Have' in 'didn't have to' sounds oddly like 'ave' in 'pave'."
+     },
+     {
+      "second": 51,
+      "what": "'What for?' sounds briefly like a different, more distant man."
+     },
+     {
+      "second": 62,
+      "what": "'I've shut it' has a conspicuously hard, boxy recorded sound."
+     },
+     {
+      "second": 64,
+      "what": "Another marked change of timbre between 'shut it' and 'Oh'."
+     }
+    ]
+   }
+  ],
+  "better": "B",
+  "what_makes_the_difference": "B lets Ron misunderstand Frank, defend himself against things Frank hasn't said, then slowly realise he's still employed. A scarcely lets Frank alter Ron's thinking.",
+  "to_make_the_better_one_great": "Keep one vocal distance and grain throughout. Let the joke about lateness die on his lips as he works up to admitting he pawned it."
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 2519,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 2516,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 2516,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 886,
+  "output_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "total_tokens": 3405
+ },
+ "seconds": 20.1,
+ "model": "gpt-6.3-astra"
+}

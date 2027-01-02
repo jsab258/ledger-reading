@@ -1,0 +1,125 @@
+{
+ "id": "s1",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "points": 73,
+    "go_on": true,
+    "why": "The nuisance about the van becomes an accusation. Suddenly you understand what both of them have been living with.",
+    "talk_to_each_other": 77,
+    "voices_alive": 65,
+    "feeling_changes": 81,
+    "best_second": 68,
+    "faults": [
+     {
+      "second": 5,
+      "what": "Haigh's emphases feel individually placed rather than prompted by Ada."
+     },
+     {
+      "second": 18,
+      "what": "“It's parked” lands oddly flat, scarcely acknowledging her distress."
+     },
+     {
+      "second": 29,
+      "what": "Audible stumble or splice after “and I” in the statement."
+     },
+     {
+      "second": 35,
+      "what": "Haigh resumes exactly the same measured delivery after being interrupted."
+     },
+     {
+      "second": 49,
+      "what": "“All right” sounds remarkably untouched by what she's just disclosed."
+     },
+     {
+      "second": 65,
+      "what": "The two “I go past” phrases have suspiciously similar contours."
+     },
+     {
+      "second": 71,
+      "what": "“It was locked” sounds suddenly darker, almost another man's voice."
+     },
+     {
+      "second": 81,
+      "what": "“And what about the form?” resets to his familiar reading voice."
+     }
+    ]
+   },
+   {
+    "clip": "B",
+    "points": 54,
+    "go_on": true,
+    "why": "Lovely frightened comedy between them, but an extraordinary change of speaker practically destroys the scene's most important moment.",
+    "talk_to_each_other": 72,
+    "voices_alive": 38,
+    "feeling_changes": 69,
+    "best_second": 39,
+    "faults": [
+     {
+      "second": 3,
+      "what": "Haigh sounds indoors and close despite answering a distant shout."
+     },
+     {
+      "second": 17,
+      "what": "Both explanations about the coat sound rehearsed rather than observed."
+     },
+     {
+      "second": 29,
+      "what": "End of Haigh's explanation sounds cut off and mangled."
+     },
+     {
+      "second": 34,
+      "what": "Conspicuous breaths and very regular breaks give Haigh a mechanical rhythm."
+     },
+     {
+      "second": 42,
+      "what": "“You saw me” has a noticeably thinner, softer vocal identity."
+     },
+     {
+      "second": 54,
+      "what": "Haigh's comic predicament gets much the same delivery as everything else."
+     },
+     {
+      "second": 59,
+      "what": "The beginning of “telephone” sounds clipped against the preceding words."
+     },
+     {
+      "second": 67,
+      "what": "Haigh abruptly becomes a younger woman calling out “Mr Novak”."
+     },
+     {
+      "second": 69,
+      "what": "Entire police announcement remains in that completely different female voice."
+     },
+     {
+      "second": 76,
+      "what": "Male Haigh returns; remarkably little physical release in his relief."
+     }
+    ]
+   }
+  ],
+  "better": "A",
+  "what_makes_the_difference": "Ada's correction about thinking something of it changes the meaning of everything before it. The silence after her accusation earns its length. Both people remain recognisable.",
+  "to_make_the_better_one_great": "Let Haigh actually absorb the nightdress confession. Give him less immaculate diction, some embarrassed haste, and a trace of wounded pride when she mentions last time."
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 3941,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 3938,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 3938,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 1061,
+  "output_tokens_details": {
+   "reasoning_tokens": 240
+  },
+  "total_tokens": 5002
+ },
+ "seconds": 23.7,
+ "model": "gpt-6.3-astra"
+}

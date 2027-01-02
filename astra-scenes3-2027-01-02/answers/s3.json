@@ -1,0 +1,153 @@
+{
+ "id": "s3",
+ "answer": {
+  "clips": [
+   {
+    "clip": "A",
+    "points": 55,
+    "go_on": true,
+    "why": "There's a funny, rather dangerous man in there. Occasionally he disappears and somebody else finishes his sentences.",
+    "talk_to_each_other": 54,
+    "voices_alive": 43,
+    "feeling_changes": 58,
+    "best_second": 28,
+    "faults": [
+     {
+      "second": 2,
+      "what": "Second 'don't get up' barely reacts to the first."
+     },
+     {
+      "second": 10,
+      "what": "Abrupt change of vocal weight and recording texture."
+     },
+     {
+      "second": 15,
+      "what": "Rita's crying gets much the same emphasis as everything else."
+     },
+     {
+      "second": 23,
+      "what": "'Anyway' arrives in a noticeably different, darker voice."
+     },
+     {
+      "second": 32,
+      "what": "Another audible reset of voice and background sound."
+     },
+     {
+      "second": 41,
+      "what": "'Was it you?' sounds like another actor altogether."
+     },
+     {
+      "second": 46,
+      "what": "Voice changes halfway through the retreat from the accusation."
+     },
+     {
+      "second": 50,
+      "what": "Biscuit joke sounds inserted rather than discovered in the silence."
+     },
+     {
+      "second": 57,
+      "what": "'Eleven pounds' sounds read out, not freshly counted."
+     },
+     {
+      "second": 64,
+      "what": "Suddenly breathier, older-sounding Danny for the business about the fire."
+     },
+     {
+      "second": 72,
+      "what": "'Is it hot?' misses the physical comedy of taking it."
+     }
+    ]
+   },
+   {
+    "clip": "B",
+    "points": 41,
+    "go_on": false,
+    "why": "Some lovely insolence in the writing, but the delivery keeps restarting. I seldom imagine anybody standing opposite him.",
+    "talk_to_each_other": 38,
+    "voices_alive": 35,
+    "feeling_changes": 40,
+    "best_second": 25,
+    "faults": [
+     {
+      "second": 0,
+      "what": "'Nephew' sounds isolated, with a conspicuously different room sound."
+     },
+     {
+      "second": 1,
+      "what": "Much younger, brighter voice takes over."
+     },
+     {
+      "second": 8,
+      "what": "'You've put a window in' suddenly close, husky and metallic."
+     },
+     {
+      "second": 10,
+      "what": "Back to the brighter narrator; accusation loses its force."
+     },
+     {
+      "second": 15,
+      "what": "Tray of eggs delivered with very little relish."
+     },
+     {
+      "second": 16,
+      "what": "'Now' sounds cut from a different performance."
+     },
+     {
+      "second": 18,
+      "what": "Another change of resonance between consecutive thoughts."
+     },
+     {
+      "second": 22,
+      "what": "New vocal attack, with no sense of watching Frank."
+     },
+     {
+      "second": 28,
+      "what": "'There's twenty' markedly darker and more muffled."
+     },
+     {
+      "second": 30,
+      "what": "Opening of 'call it an account' sounds clipped."
+     },
+     {
+      "second": 36,
+      "what": "Question changes voice again rather than tightening the pressure."
+     },
+     {
+      "second": 44,
+      "what": "'For about a fortnight' disconnected from the preceding dig."
+     },
+     {
+      "second": 46,
+      "what": "'All right' sounds like a different man accepting the bargain."
+     },
+     {
+      "second": 51,
+      "what": "Farewells come in separate voices with conspicuous changes of texture."
+     }
+    ]
+   }
+  ],
+  "better": "A",
+  "what_makes_the_difference": "A occasionally lets the joke turn into a threat without announcing it. B keeps changing speakers just when Danny ought to be changing tack.",
+  "to_make_the_better_one_great": "Keep one Danny at one counter throughout. Let him enjoy the biscuits, study Frank's face and arrive at taking the fire as a genuinely helpful solution."
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 3070,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 3067,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 3067,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 1163,
+  "output_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "total_tokens": 4233
+ },
+ "seconds": 22.7,
+ "model": "gpt-6.3-astra"
+}
