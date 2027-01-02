@@ -1,0 +1,128 @@
+{
+ "id": "s1",
+ "answer": {
+  "same_person": [
+   {
+    "who": "Ada Vane",
+    "yes": false,
+    "surest_break_second": 7,
+    "why": "Alternates between a thin, quite young woman and a much older, chestier, grainier woman."
+   },
+   {
+    "who": "Constable Haigh",
+    "yes": true,
+    "surest_break_second": null,
+    "why": "Fairly constant male voice and placement, even when he raises his voice across the road."
+   }
+  ],
+  "points": 54,
+  "go_on": true,
+  "voices_alive": 46,
+  "faults": [
+   {
+    "second": 1,
+    "what": "Ada's opening call sounds young, pinched and rather tinny.",
+    "weight": "plain"
+   },
+   {
+    "second": 7,
+    "what": "Suddenly a much older, lower woman in a different acoustic.",
+    "weight": "plain"
+   },
+   {
+    "second": 11,
+    "what": "Ada's background hiss switches on conspicuously with her speech.",
+    "weight": "small"
+   },
+   {
+    "second": 20,
+    "what": "Ada becomes markedly brighter, thinner and younger again.",
+    "weight": "plain"
+   },
+   {
+    "second": 22,
+    "what": "Voice changes weight halfway through 'hand on the end of it'.",
+    "weight": "small"
+   },
+   {
+    "second": 27,
+    "what": "'Why can't we?' sounds like a considerably younger woman.",
+    "weight": "plain"
+   },
+   {
+    "second": 30,
+    "what": "The older, heavier Ada abruptly returns for 'Then I'll go'.",
+    "weight": "plain"
+   },
+   {
+    "second": 33,
+    "what": "Haigh's close, conspicuous breaths suddenly very present between phrases.",
+    "weight": "small"
+   },
+   {
+    "second": 39,
+    "what": "Ada sounds unusually hollow and distant on 'locked last time'.",
+    "weight": "small"
+   },
+   {
+    "second": 43,
+    "what": "Different, sharper female resonance coming back in.",
+    "weight": "small"
+   },
+   {
+    "second": 51,
+    "what": "Dead silence between speeches; no sense of walking together.",
+    "weight": "plain"
+   },
+   {
+    "second": 60,
+    "what": "'He doesn't know that' has the younger woman's voice again.",
+    "weight": "plain"
+   },
+   {
+    "second": 67,
+    "what": "Haigh projects louder but still sounds inches from the microphone.",
+    "weight": "small"
+   },
+   {
+    "second": 71,
+    "what": "Unnaturally empty silence for an exterior street.",
+    "weight": "small"
+   },
+   {
+    "second": 73,
+    "what": "'It moved' has a startlingly thick, almost masculine rasp.",
+    "weight": "plain"
+   },
+   {
+    "second": 76,
+    "what": "Haigh's relief sounds read rather than actually felt.",
+    "weight": "small"
+   },
+   {
+    "second": 78,
+    "what": "Ada returns softer, older and differently miked.",
+    "weight": "small"
+   }
+  ]
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 2051,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 2048,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 2048,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 1098,
+  "output_tokens_details": {
+   "reasoning_tokens": 350
+  },
+  "total_tokens": 3149
+ },
+ "seconds": 33.3,
+ "model": "gpt-6.3-astra"
+}

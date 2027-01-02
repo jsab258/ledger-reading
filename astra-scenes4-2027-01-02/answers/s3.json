@@ -1,0 +1,107 @@
+{
+ "id": "s3",
+ "answer": {
+  "same_person": [
+   {
+    "who": "Danny Coomber",
+    "yes": false,
+    "surest_break_second": 11,
+    "why": "Suddenly a much more projected, nasal man in a conspicuously different acoustic."
+   }
+  ],
+  "points": 47,
+  "go_on": true,
+  "voices_alive": 43,
+  "faults": [
+   {
+    "second": 1,
+    "what": "Opening rather stiff, each phrase delivered separately rather than conversationally.",
+    "weight": "small"
+   },
+   {
+    "second": 11,
+    "what": "Different voice weight and projection; conspicuous rushing background suddenly appears.",
+    "weight": "plain"
+   },
+   {
+    "second": 18,
+    "what": "Rita's story rattled through with remarkably little change of feeling.",
+    "weight": "small"
+   },
+   {
+    "second": 24,
+    "what": "Background noise cuts out very conspicuously after 'tea'.",
+    "weight": "plain"
+   },
+   {
+    "second": 25,
+    "what": "Much quieter, younger, closer-sounding man on 'Anyway'.",
+    "weight": "plain"
+   },
+   {
+    "second": 34,
+    "what": "Suddenly deeper, grainier and more substantial voice on 'sixty pounds'.",
+    "weight": "plain"
+   },
+   {
+    "second": 43,
+    "what": "'Was it you?' sounds unusually isolated, with a different resonance.",
+    "weight": "small"
+   },
+   {
+    "second": 48,
+    "what": "Voice comes back darker and heavier, slightly different room sound.",
+    "weight": "small"
+   },
+   {
+    "second": 53,
+    "what": "Brighter, thinner voice and audible change of background on 'stale'.",
+    "weight": "plain"
+   },
+   {
+    "second": 56,
+    "what": "Fuller, smoother voice again; sounds like another recording.",
+    "weight": "small"
+   },
+   {
+    "second": 62,
+    "what": "'Oh dear' sounds pasted in, oddly airy and theatrically regretful.",
+    "weight": "small"
+   },
+   {
+    "second": 68,
+    "what": "Noticeably darker, drier voice suddenly takes over on 'fire'.",
+    "weight": "plain"
+   },
+   {
+    "second": 70,
+    "what": "Repeated 'nephew' sounds read aloud rather than addressed to someone.",
+    "weight": "small"
+   },
+   {
+    "second": 76,
+    "what": "Lighter, more forward voice again for the last two questions.",
+    "weight": "small"
+   }
+  ]
+ },
+ "reads": [],
+ "usage": {
+  "input_tokens": 1957,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 1954,
+   "cache_write_tokens_details": {
+    "ttl_30m_tokens": 1954,
+    "ttl_12h_tokens": 0
+   }
+  },
+  "output_tokens": 1090,
+  "output_tokens_details": {
+   "reasoning_tokens": 476
+  },
+  "total_tokens": 3047
+ },
+ "seconds": 22.1,
+ "model": "gpt-6.3-astra"
+}
