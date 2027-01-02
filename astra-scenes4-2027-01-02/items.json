@@ -1,0 +1,16 @@
+[
+ {
+  "id": "s1",
+  "clips": [
+   "s1.mp3"
+  ],
+  "ask": "You hear one scene spoken for a video game set in a British port town in 1990. Nobody tells you how it was made. Ada Vane, 78, and Constable Haigh, 50, in the street, ten past four in the morning. Mickey, who ran the office across the road, died there alone some weeks ago, with his light on all night. Near the end the constable shouts across the road. Listen as somebody who watches good British television drama. FIRST QUESTION, the most important: go through the lines of each speaker one after the other: is it one and the same living person all through? Name every second at which a speaker sounds like somebody else (age, sex, weight of voice, room). Somebody who shouts or gets excited may go up; that alone is no fault. Then: would you go on listening after it ends, and what else is wrong (doubled, cut, metallic, a word said wrongly)? Be strict: 100 is the best scene you know from such a drama, 50 is a decent radio play by amateurs. Answer with JSON only: {\"same_person\": [{\"who\": \"name\", \"yes\": true or false, \"surest_break_second\": 12 or null, \"why\": \"at most 15 words\"}], \"points\": 0 to 100, \"go_on\": true or false, \"voices_alive\": 0 to 100, \"faults\": [{\"second\": 12, \"what\": \"at most 12 words\", \"weight\": \"plain\" or \"small\"}]}"
+ },
+ {
+  "id": "s3",
+  "clips": [
+   "s3.mp3"
+  ],
+  "ask": "You hear one scene spoken for a video game set in a British port town in 1990. Nobody tells you how it was made. Danny Coomber, a cheerful man of about 30 who wants something, at Frank's counter the morning after a window was broken. Frank is NOT spoken: a pause is left at 8 and at 45 seconds where his short line stands on the screen; do not count those pauses as faults. Listen as somebody who watches good British television drama. FIRST QUESTION, the most important: go through the lines of each speaker one after the other: is it one and the same living person all through? Name every second at which a speaker sounds like somebody else (age, sex, weight of voice, room). Somebody who shouts or gets excited may go up; that alone is no fault. Then: would you go on listening after it ends, and what else is wrong (doubled, cut, metallic, a word said wrongly)? Be strict: 100 is the best scene you know from such a drama, 50 is a decent radio play by amateurs. Answer with JSON only: {\"same_person\": [{\"who\": \"name\", \"yes\": true or false, \"surest_break_second\": 12 or null, \"why\": \"at most 15 words\"}], \"points\": 0 to 100, \"go_on\": true or false, \"voices_alive\": 0 to 100, \"faults\": [{\"second\": 12, \"what\": \"at most 12 words\", \"weight\": \"plain\" or \"small\"}]}"
+ }
+]
